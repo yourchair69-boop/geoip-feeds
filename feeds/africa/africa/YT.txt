@@ -1,0 +1,4 @@
+# GeoIP Feed: Mayotte (YT)
+# Part 1/1 | 1 CIDRs | Generated: 2026-03-02T18:47:35Z
+# Source: MaxMind GeoLite2 | Aggregated from 1 -> 1 CIDRs
+41.242.116.0/22

@@ -1,0 +1,4 @@
+# GeoIP Feed: Eritrea (ER)
+# Part 1/1 | 1 CIDRs | Generated: 2026-03-02T18:47:21Z
+# Source: MaxMind GeoLite2 | Aggregated from 1 -> 1 CIDRs
+196.200.96.0/20

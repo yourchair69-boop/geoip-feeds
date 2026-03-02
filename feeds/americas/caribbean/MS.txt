@@ -1,0 +1,5 @@
+# GeoIP Feed: Montserrat (MS)
+# Part 1/1 | 2 CIDRs | Generated: 2026-03-02T18:47:24Z
+# Source: MaxMind GeoLite2 | Aggregated from 2 -> 2 CIDRs
+199.7.90.0/24
+208.90.112.0/22

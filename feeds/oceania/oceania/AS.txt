@@ -1,0 +1,5 @@
+# GeoIP Feed: American Samoa (AS)
+# Part 1/1 | 2 CIDRs | Generated: 2026-03-02T18:47:19Z
+# Source: MaxMind GeoLite2 | Aggregated from 2 -> 2 CIDRs
+103.117.168.0/22
+202.70.112.0/20

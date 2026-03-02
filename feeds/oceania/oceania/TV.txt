@@ -1,0 +1,4 @@
+# GeoIP Feed: Tuvalu (TV)
+# Part 1/1 | 1 CIDRs | Generated: 2026-03-02T18:47:26Z
+# Source: MaxMind GeoLite2 | Aggregated from 1 -> 1 CIDRs
+202.2.96.0/19

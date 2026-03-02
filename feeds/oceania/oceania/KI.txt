@@ -1,0 +1,8 @@
+# GeoIP Feed: Kiribati (KI)
+# Part 1/1 | 5 CIDRs | Generated: 2026-03-02T18:47:24Z
+# Source: MaxMind GeoLite2 | Aggregated from 5 -> 5 CIDRs
+103.73.80.0/23
+103.250.0.0/22
+202.1.22.0/23
+202.6.120.0/22
+202.58.248.0/22

@@ -1,0 +1,5 @@
+# GeoIP Feed: British Indian Ocean Territory (IO)
+# Part 1/1 | 2 CIDRs | Generated: 2026-03-02T18:47:23Z
+# Source: MaxMind GeoLite2 | Aggregated from 2 -> 2 CIDRs
+202.44.112.0/22
+203.83.48.0/21

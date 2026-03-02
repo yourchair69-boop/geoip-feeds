@@ -1,0 +1,2617 @@
+{
+  "last_updated": "2026-03-02T18:47:35Z",
+  "source": "MaxMind GeoLite2",
+  "total_countries": 237,
+  "total_files": 238,
+  "raw_url_base": "https://raw.githubusercontent.com/YOUR_USER/YOUR_REPO/main/",
+  "countries": {
+    "AD": {
+      "name": "Andorra",
+      "continent": "europe",
+      "subregion": "southern",
+      "files": [
+        "feeds/europe/southern/AD.txt"
+      ],
+      "raw_cidrs": 38,
+      "total_cidrs": 25,
+      "chunks": 1
+    },
+    "AE": {
+      "name": "United Arab Emirates",
+      "continent": "asia",
+      "subregion": "middle_east",
+      "files": [
+        "feeds/asia/middle_east/AE.txt"
+      ],
+      "raw_cidrs": 5565,
+      "total_cidrs": 1131,
+      "chunks": 1
+    },
+    "AF": {
+      "name": "Afghanistan",
+      "continent": "asia",
+      "subregion": "south",
+      "files": [
+        "feeds/asia/south/AF.txt"
+      ],
+      "raw_cidrs": 134,
+      "total_cidrs": 127,
+      "chunks": 1
+    },
+    "AG": {
+      "name": "Antigua and Barbuda",
+      "continent": "americas",
+      "subregion": "caribbean",
+      "files": [
+        "feeds/americas/caribbean/AG.txt"
+      ],
+      "raw_cidrs": 218,
+      "total_cidrs": 42,
+      "chunks": 1
+    },
+    "AI": {
+      "name": "Anguilla",
+      "continent": "americas",
+      "subregion": "caribbean",
+      "files": [
+        "feeds/americas/caribbean/AI.txt"
+      ],
+      "raw_cidrs": 26,
+      "total_cidrs": 9,
+      "chunks": 1
+    },
+    "AL": {
+      "name": "Albania",
+      "continent": "europe",
+      "subregion": "southern",
+      "files": [
+        "feeds/europe/southern/AL.txt"
+      ],
+      "raw_cidrs": 330,
+      "total_cidrs": 230,
+      "chunks": 1
+    },
+    "AM": {
+      "name": "Armenia",
+      "continent": "asia",
+      "subregion": "middle_east",
+      "files": [
+        "feeds/asia/middle_east/AM.txt"
+      ],
+      "raw_cidrs": 280,
+      "total_cidrs": 183,
+      "chunks": 1
+    },
+    "AO": {
+      "name": "Angola",
+      "continent": "africa",
+      "subregion": "africa",
+      "files": [
+        "feeds/africa/africa/AO.txt"
+      ],
+      "raw_cidrs": 355,
+      "total_cidrs": 141,
+      "chunks": 1
+    },
+    "AR": {
+      "name": "Argentina",
+      "continent": "americas",
+      "subregion": "south",
+      "files": [
+        "feeds/americas/south/AR.txt"
+      ],
+      "raw_cidrs": 3070,
+      "total_cidrs": 1610,
+      "chunks": 1
+    },
+    "AS": {
+      "name": "American Samoa",
+      "continent": "oceania",
+      "subregion": "oceania",
+      "files": [
+        "feeds/oceania/oceania/AS.txt"
+      ],
+      "raw_cidrs": 2,
+      "total_cidrs": 2,
+      "chunks": 1
+    },
+    "AT": {
+      "name": "Austria",
+      "continent": "europe",
+      "subregion": "western",
+      "files": [
+        "feeds/europe/western/AT.txt"
+      ],
+      "raw_cidrs": 3338,
+      "total_cidrs": 1933,
+      "chunks": 1
+    },
+    "AU": {
+      "name": "Australia",
+      "continent": "oceania",
+      "subregion": "oceania",
+      "files": [
+        "feeds/oceania/oceania/AU.txt"
+      ],
+      "raw_cidrs": 7126,
+      "total_cidrs": 5717,
+      "chunks": 1
+    },
+    "AW": {
+      "name": "Aruba",
+      "continent": "americas",
+      "subregion": "caribbean",
+      "files": [
+        "feeds/americas/caribbean/AW.txt"
+      ],
+      "raw_cidrs": 35,
+      "total_cidrs": 12,
+      "chunks": 1
+    },
+    "AX": {
+      "name": "Aland Islands",
+      "continent": "europe",
+      "subregion": "northern",
+      "files": [
+        "feeds/europe/northern/AX.txt"
+      ],
+      "raw_cidrs": 3,
+      "total_cidrs": 3,
+      "chunks": 1
+    },
+    "AZ": {
+      "name": "Azerbaijan",
+      "continent": "asia",
+      "subregion": "middle_east",
+      "files": [
+        "feeds/asia/middle_east/AZ.txt"
+      ],
+      "raw_cidrs": 241,
+      "total_cidrs": 180,
+      "chunks": 1
+    },
+    "BA": {
+      "name": "Bosnia and Herzegovina",
+      "continent": "europe",
+      "subregion": "southern",
+      "files": [
+        "feeds/europe/southern/BA.txt"
+      ],
+      "raw_cidrs": 174,
+      "total_cidrs": 157,
+      "chunks": 1
+    },
+    "BB": {
+      "name": "Barbados",
+      "continent": "americas",
+      "subregion": "caribbean",
+      "files": [
+        "feeds/americas/caribbean/BB.txt"
+      ],
+      "raw_cidrs": 201,
+      "total_cidrs": 30,
+      "chunks": 1
+    },
+    "BD": {
+      "name": "Bangladesh",
+      "continent": "asia",
+      "subregion": "south",
+      "files": [
+        "feeds/asia/south/BD.txt"
+      ],
+      "raw_cidrs": 2221,
+      "total_cidrs": 2100,
+      "chunks": 1
+    },
+    "BE": {
+      "name": "Belgium",
+      "continent": "europe",
+      "subregion": "western",
+      "files": [
+        "feeds/europe/western/BE.txt"
+      ],
+      "raw_cidrs": 1564,
+      "total_cidrs": 914,
+      "chunks": 1
+    },
+    "BF": {
+      "name": "Burkina Faso",
+      "continent": "africa",
+      "subregion": "africa",
+      "files": [
+        "feeds/africa/africa/BF.txt"
+      ],
+      "raw_cidrs": 67,
+      "total_cidrs": 62,
+      "chunks": 1
+    },
+    "BG": {
+      "name": "Bulgaria",
+      "continent": "europe",
+      "subregion": "eastern",
+      "files": [
+        "feeds/europe/eastern/BG.txt"
+      ],
+      "raw_cidrs": 2248,
+      "total_cidrs": 1348,
+      "chunks": 1
+    },
+    "BH": {
+      "name": "Bahrain",
+      "continent": "asia",
+      "subregion": "middle_east",
+      "files": [
+        "feeds/asia/middle_east/BH.txt"
+      ],
+      "raw_cidrs": 56,
+      "total_cidrs": 56,
+      "chunks": 1
+    },
+    "BI": {
+      "name": "Burundi",
+      "continent": "africa",
+      "subregion": "africa",
+      "files": [
+        "feeds/africa/africa/BI.txt"
+      ],
+      "raw_cidrs": 13,
+      "total_cidrs": 13,
+      "chunks": 1
+    },
+    "BJ": {
+      "name": "Benin",
+      "continent": "africa",
+      "subregion": "africa",
+      "files": [
+        "feeds/africa/africa/BJ.txt"
+      ],
+      "raw_cidrs": 36,
+      "total_cidrs": 36,
+      "chunks": 1
+    },
+    "BL": {
+      "name": "Saint Barthelemy",
+      "continent": "americas",
+      "subregion": "caribbean",
+      "files": [
+        "feeds/americas/caribbean/BL.txt"
+      ],
+      "raw_cidrs": 3,
+      "total_cidrs": 3,
+      "chunks": 1
+    },
+    "BM": {
+      "name": "Bermuda",
+      "continent": "americas",
+      "subregion": "caribbean",
+      "files": [
+        "feeds/americas/caribbean/BM.txt"
+      ],
+      "raw_cidrs": 53,
+      "total_cidrs": 48,
+      "chunks": 1
+    },
+    "BN": {
+      "name": "Brunei",
+      "continent": "asia",
+      "subregion": "southeast",
+      "files": [
+        "feeds/asia/southeast/BN.txt"
+      ],
+      "raw_cidrs": 35,
+      "total_cidrs": 35,
+      "chunks": 1
+    },
+    "BO": {
+      "name": "Bolivia",
+      "continent": "americas",
+      "subregion": "south",
+      "files": [
+        "feeds/americas/south/BO.txt"
+      ],
+      "raw_cidrs": 102,
+      "total_cidrs": 102,
+      "chunks": 1
+    },
+    "BQ": {
+      "name": "Bonaire",
+      "continent": "americas",
+      "subregion": "caribbean",
+      "files": [
+        "feeds/americas/caribbean/BQ.txt"
+      ],
+      "raw_cidrs": 16,
+      "total_cidrs": 12,
+      "chunks": 1
+    },
+    "BR": {
+      "name": "Brazil",
+      "continent": "americas",
+      "subregion": "south",
+      "files": [
+        "feeds/americas/south/BR.txt"
+      ],
+      "raw_cidrs": 5500,
+      "total_cidrs": 4896,
+      "chunks": 1
+    },
+    "BS": {
+      "name": "Bahamas",
+      "continent": "americas",
+      "subregion": "caribbean",
+      "files": [
+        "feeds/americas/caribbean/BS.txt"
+      ],
+      "raw_cidrs": 38,
+      "total_cidrs": 26,
+      "chunks": 1
+    },
+    "BT": {
+      "name": "Bhutan",
+      "continent": "asia",
+      "subregion": "south",
+      "files": [
+        "feeds/asia/south/BT.txt"
+      ],
+      "raw_cidrs": 43,
+      "total_cidrs": 43,
+      "chunks": 1
+    },
+    "BW": {
+      "name": "Botswana",
+      "continent": "africa",
+      "subregion": "africa",
+      "files": [
+        "feeds/africa/africa/BW.txt"
+      ],
+      "raw_cidrs": 59,
+      "total_cidrs": 52,
+      "chunks": 1
+    },
+    "BY": {
+      "name": "Belarus",
+      "continent": "europe",
+      "subregion": "eastern",
+      "files": [
+        "feeds/europe/eastern/BY.txt"
+      ],
+      "raw_cidrs": 111,
+      "total_cidrs": 101,
+      "chunks": 1
+    },
+    "BZ": {
+      "name": "Belize",
+      "continent": "americas",
+      "subregion": "north",
+      "files": [
+        "feeds/americas/north/BZ.txt"
+      ],
+      "raw_cidrs": 204,
+      "total_cidrs": 130,
+      "chunks": 1
+    },
+    "CA": {
+      "name": "Canada",
+      "continent": "americas",
+      "subregion": "north",
+      "files": [
+        "feeds/americas/north/CA.txt"
+      ],
+      "raw_cidrs": 11860,
+      "total_cidrs": 6621,
+      "chunks": 1
+    },
+    "CD": {
+      "name": "Congo (DRC)",
+      "continent": "africa",
+      "subregion": "africa",
+      "files": [
+        "feeds/africa/africa/CD.txt"
+      ],
+      "raw_cidrs": 84,
+      "total_cidrs": 82,
+      "chunks": 1
+    },
+    "CF": {
+      "name": "Central African Republic",
+      "continent": "africa",
+      "subregion": "africa",
+      "files": [
+        "feeds/africa/africa/CF.txt"
+      ],
+      "raw_cidrs": 5,
+      "total_cidrs": 5,
+      "chunks": 1
+    },
+    "CG": {
+      "name": "Congo (Republic)",
+      "continent": "africa",
+      "subregion": "africa",
+      "files": [
+        "feeds/africa/africa/CG.txt"
+      ],
+      "raw_cidrs": 34,
+      "total_cidrs": 21,
+      "chunks": 1
+    },
+    "CH": {
+      "name": "Switzerland",
+      "continent": "europe",
+      "subregion": "western",
+      "files": [
+        "feeds/europe/western/CH.txt"
+      ],
+      "raw_cidrs": 8945,
+      "total_cidrs": 2687,
+      "chunks": 1
+    },
+    "CI": {
+      "name": "Cote d'Ivoire",
+      "continent": "africa",
+      "subregion": "africa",
+      "files": [
+        "feeds/africa/africa/CI.txt"
+      ],
+      "raw_cidrs": 260,
+      "total_cidrs": 231,
+      "chunks": 1
+    },
+    "CK": {
+      "name": "Cook Islands",
+      "continent": "oceania",
+      "subregion": "oceania",
+      "files": [
+        "feeds/oceania/oceania/CK.txt"
+      ],
+      "raw_cidrs": 2,
+      "total_cidrs": 2,
+      "chunks": 1
+    },
+    "CL": {
+      "name": "Chile",
+      "continent": "americas",
+      "subregion": "south",
+      "files": [
+        "feeds/americas/south/CL.txt"
+      ],
+      "raw_cidrs": 819,
+      "total_cidrs": 646,
+      "chunks": 1
+    },
+    "CM": {
+      "name": "Cameroon",
+      "continent": "africa",
+      "subregion": "africa",
+      "files": [
+        "feeds/africa/africa/CM.txt"
+      ],
+      "raw_cidrs": 69,
+      "total_cidrs": 63,
+      "chunks": 1
+    },
+    "CN": {
+      "name": "China",
+      "continent": "asia",
+      "subregion": "east",
+      "files": [
+        "feeds/asia/east/CN.txt"
+      ],
+      "raw_cidrs": 7307,
+      "total_cidrs": 5535,
+      "chunks": 1
+    },
+    "CO": {
+      "name": "Colombia",
+      "continent": "americas",
+      "subregion": "south",
+      "files": [
+        "feeds/americas/south/CO.txt"
+      ],
+      "raw_cidrs": 1134,
+      "total_cidrs": 516,
+      "chunks": 1
+    },
+    "CR": {
+      "name": "Costa Rica",
+      "continent": "americas",
+      "subregion": "north",
+      "files": [
+        "feeds/americas/north/CR.txt"
+      ],
+      "raw_cidrs": 226,
+      "total_cidrs": 170,
+      "chunks": 1
+    },
+    "CU": {
+      "name": "Cuba",
+      "continent": "americas",
+      "subregion": "caribbean",
+      "files": [
+        "feeds/americas/caribbean/CU.txt"
+      ],
+      "raw_cidrs": 25,
+      "total_cidrs": 17,
+      "chunks": 1
+    },
+    "CV": {
+      "name": "Cabo Verde",
+      "continent": "africa",
+      "subregion": "africa",
+      "files": [
+        "feeds/africa/africa/CV.txt"
+      ],
+      "raw_cidrs": 23,
+      "total_cidrs": 23,
+      "chunks": 1
+    },
+    "CW": {
+      "name": "Curacao",
+      "continent": "americas",
+      "subregion": "caribbean",
+      "files": [
+        "feeds/americas/caribbean/CW.txt"
+      ],
+      "raw_cidrs": 79,
+      "total_cidrs": 40,
+      "chunks": 1
+    },
+    "CY": {
+      "name": "Cyprus",
+      "continent": "asia",
+      "subregion": "middle_east",
+      "files": [
+        "feeds/asia/middle_east/CY.txt"
+      ],
+      "raw_cidrs": 1132,
+      "total_cidrs": 532,
+      "chunks": 1
+    },
+    "CZ": {
+      "name": "Czech Republic",
+      "continent": "europe",
+      "subregion": "eastern",
+      "files": [
+        "feeds/europe/eastern/CZ.txt"
+      ],
+      "raw_cidrs": 3623,
+      "total_cidrs": 1549,
+      "chunks": 1
+    },
+    "DE": {
+      "name": "Germany",
+      "continent": "europe",
+      "subregion": "western",
+      "files": [
+        "feeds/europe/western/DE.txt"
+      ],
+      "raw_cidrs": 16363,
+      "total_cidrs": 8697,
+      "chunks": 1
+    },
+    "DJ": {
+      "name": "Djibouti",
+      "continent": "africa",
+      "subregion": "africa",
+      "files": [
+        "feeds/africa/africa/DJ.txt"
+      ],
+      "raw_cidrs": 8,
+      "total_cidrs": 8,
+      "chunks": 1
+    },
+    "DK": {
+      "name": "Denmark",
+      "continent": "europe",
+      "subregion": "northern",
+      "files": [
+        "feeds/europe/northern/DK.txt"
+      ],
+      "raw_cidrs": 1856,
+      "total_cidrs": 1257,
+      "chunks": 1
+    },
+    "DM": {
+      "name": "Dominica",
+      "continent": "americas",
+      "subregion": "caribbean",
+      "files": [
+        "feeds/americas/caribbean/DM.txt"
+      ],
+      "raw_cidrs": 27,
+      "total_cidrs": 14,
+      "chunks": 1
+    },
+    "DO": {
+      "name": "Dominican Republic",
+      "continent": "americas",
+      "subregion": "caribbean",
+      "files": [
+        "feeds/americas/caribbean/DO.txt"
+      ],
+      "raw_cidrs": 150,
+      "total_cidrs": 139,
+      "chunks": 1
+    },
+    "DZ": {
+      "name": "Algeria",
+      "continent": "africa",
+      "subregion": "africa",
+      "files": [
+        "feeds/africa/africa/DZ.txt"
+      ],
+      "raw_cidrs": 54,
+      "total_cidrs": 34,
+      "chunks": 1
+    },
+    "EC": {
+      "name": "Ecuador",
+      "continent": "americas",
+      "subregion": "south",
+      "files": [
+        "feeds/americas/south/EC.txt"
+      ],
+      "raw_cidrs": 354,
+      "total_cidrs": 310,
+      "chunks": 1
+    },
+    "EE": {
+      "name": "Estonia",
+      "continent": "europe",
+      "subregion": "northern",
+      "files": [
+        "feeds/europe/northern/EE.txt"
+      ],
+      "raw_cidrs": 615,
+      "total_cidrs": 421,
+      "chunks": 1
+    },
+    "EG": {
+      "name": "Egypt",
+      "continent": "africa",
+      "subregion": "africa",
+      "files": [
+        "feeds/africa/africa/EG.txt"
+      ],
+      "raw_cidrs": 226,
+      "total_cidrs": 175,
+      "chunks": 1
+    },
+    "ER": {
+      "name": "Eritrea",
+      "continent": "africa",
+      "subregion": "africa",
+      "files": [
+        "feeds/africa/africa/ER.txt"
+      ],
+      "raw_cidrs": 1,
+      "total_cidrs": 1,
+      "chunks": 1
+    },
+    "ES": {
+      "name": "Spain",
+      "continent": "europe",
+      "subregion": "western",
+      "files": [
+        "feeds/europe/western/ES.txt"
+      ],
+      "raw_cidrs": 4877,
+      "total_cidrs": 3428,
+      "chunks": 1
+    },
+    "ET": {
+      "name": "Ethiopia",
+      "continent": "africa",
+      "subregion": "africa",
+      "files": [
+        "feeds/africa/africa/ET.txt"
+      ],
+      "raw_cidrs": 27,
+      "total_cidrs": 17,
+      "chunks": 1
+    },
+    "FI": {
+      "name": "Finland",
+      "continent": "europe",
+      "subregion": "northern",
+      "files": [
+        "feeds/europe/northern/FI.txt"
+      ],
+      "raw_cidrs": 1571,
+      "total_cidrs": 1023,
+      "chunks": 1
+    },
+    "FJ": {
+      "name": "Fiji",
+      "continent": "oceania",
+      "subregion": "oceania",
+      "files": [
+        "feeds/oceania/oceania/FJ.txt"
+      ],
+      "raw_cidrs": 38,
+      "total_cidrs": 38,
+      "chunks": 1
+    },
+    "FK": {
+      "name": "Falkland Islands",
+      "continent": "americas",
+      "subregion": "south",
+      "files": [
+        "feeds/americas/south/FK.txt"
+      ],
+      "raw_cidrs": 11,
+      "total_cidrs": 7,
+      "chunks": 1
+    },
+    "FM": {
+      "name": "Micronesia",
+      "continent": "oceania",
+      "subregion": "oceania",
+      "files": [
+        "feeds/oceania/oceania/FM.txt"
+      ],
+      "raw_cidrs": 5,
+      "total_cidrs": 5,
+      "chunks": 1
+    },
+    "FO": {
+      "name": "Faroe Islands",
+      "continent": "europe",
+      "subregion": "northern",
+      "files": [
+        "feeds/europe/northern/FO.txt"
+      ],
+      "raw_cidrs": 14,
+      "total_cidrs": 14,
+      "chunks": 1
+    },
+    "FR": {
+      "name": "France",
+      "continent": "europe",
+      "subregion": "western",
+      "files": [
+        "feeds/europe/western/FR.txt"
+      ],
+      "raw_cidrs": 25639,
+      "total_cidrs": 4226,
+      "chunks": 1
+    },
+    "GA": {
+      "name": "Gabon",
+      "continent": "africa",
+      "subregion": "africa",
+      "files": [
+        "feeds/africa/africa/GA.txt"
+      ],
+      "raw_cidrs": 29,
+      "total_cidrs": 25,
+      "chunks": 1
+    },
+    "GB": {
+      "name": "United Kingdom",
+      "continent": "europe",
+      "subregion": "western",
+      "files": [
+        "feeds/europe/western/GB.txt"
+      ],
+      "raw_cidrs": 38786,
+      "total_cidrs": 8301,
+      "chunks": 1
+    },
+    "GD": {
+      "name": "Grenada",
+      "continent": "americas",
+      "subregion": "caribbean",
+      "files": [
+        "feeds/americas/caribbean/GD.txt"
+      ],
+      "raw_cidrs": 15,
+      "total_cidrs": 15,
+      "chunks": 1
+    },
+    "GE": {
+      "name": "Georgia",
+      "continent": "asia",
+      "subregion": "middle_east",
+      "files": [
+        "feeds/asia/middle_east/GE.txt"
+      ],
+      "raw_cidrs": 394,
+      "total_cidrs": 314,
+      "chunks": 1
+    },
+    "GF": {
+      "name": "French Guiana",
+      "continent": "americas",
+      "subregion": "south",
+      "files": [
+        "feeds/americas/south/GF.txt"
+      ],
+      "raw_cidrs": 6,
+      "total_cidrs": 6,
+      "chunks": 1
+    },
+    "GG": {
+      "name": "Guernsey",
+      "continent": "europe",
+      "subregion": "western",
+      "files": [
+        "feeds/europe/western/GG.txt"
+      ],
+      "raw_cidrs": 41,
+      "total_cidrs": 22,
+      "chunks": 1
+    },
+    "GH": {
+      "name": "Ghana",
+      "continent": "africa",
+      "subregion": "africa",
+      "files": [
+        "feeds/africa/africa/GH.txt"
+      ],
+      "raw_cidrs": 160,
+      "total_cidrs": 147,
+      "chunks": 1
+    },
+    "GI": {
+      "name": "Gibraltar",
+      "continent": "europe",
+      "subregion": "southern",
+      "files": [
+        "feeds/europe/southern/GI.txt"
+      ],
+      "raw_cidrs": 99,
+      "total_cidrs": 71,
+      "chunks": 1
+    },
+    "GL": {
+      "name": "Greenland",
+      "continent": "americas",
+      "subregion": "north",
+      "files": [
+        "feeds/americas/north/GL.txt"
+      ],
+      "raw_cidrs": 25,
+      "total_cidrs": 25,
+      "chunks": 1
+    },
+    "GM": {
+      "name": "Gambia",
+      "continent": "africa",
+      "subregion": "africa",
+      "files": [
+        "feeds/africa/africa/GM.txt"
+      ],
+      "raw_cidrs": 24,
+      "total_cidrs": 24,
+      "chunks": 1
+    },
+    "GN": {
+      "name": "Guinea",
+      "continent": "africa",
+      "subregion": "africa",
+      "files": [
+        "feeds/africa/africa/GN.txt"
+      ],
+      "raw_cidrs": 25,
+      "total_cidrs": 25,
+      "chunks": 1
+    },
+    "GP": {
+      "name": "Guadeloupe",
+      "continent": "americas",
+      "subregion": "caribbean",
+      "files": [
+        "feeds/americas/caribbean/GP.txt"
+      ],
+      "raw_cidrs": 49,
+      "total_cidrs": 16,
+      "chunks": 1
+    },
+    "GQ": {
+      "name": "Equatorial Guinea",
+      "continent": "africa",
+      "subregion": "africa",
+      "files": [
+        "feeds/africa/africa/GQ.txt"
+      ],
+      "raw_cidrs": 10,
+      "total_cidrs": 10,
+      "chunks": 1
+    },
+    "GR": {
+      "name": "Greece",
+      "continent": "europe",
+      "subregion": "southern",
+      "files": [
+        "feeds/europe/southern/GR.txt"
+      ],
+      "raw_cidrs": 577,
+      "total_cidrs": 438,
+      "chunks": 1
+    },
+    "GT": {
+      "name": "Guatemala",
+      "continent": "americas",
+      "subregion": "north",
+      "files": [
+        "feeds/americas/north/GT.txt"
+      ],
+      "raw_cidrs": 244,
+      "total_cidrs": 136,
+      "chunks": 1
+    },
+    "GU": {
+      "name": "Guam",
+      "continent": "oceania",
+      "subregion": "oceania",
+      "files": [
+        "feeds/oceania/oceania/GU.txt"
+      ],
+      "raw_cidrs": 43,
+      "total_cidrs": 27,
+      "chunks": 1
+    },
+    "GW": {
+      "name": "Guinea-Bissau",
+      "continent": "africa",
+      "subregion": "africa",
+      "files": [
+        "feeds/africa/africa/GW.txt"
+      ],
+      "raw_cidrs": 3,
+      "total_cidrs": 3,
+      "chunks": 1
+    },
+    "GY": {
+      "name": "Guyana",
+      "continent": "americas",
+      "subregion": "south",
+      "files": [
+        "feeds/americas/south/GY.txt"
+      ],
+      "raw_cidrs": 13,
+      "total_cidrs": 13,
+      "chunks": 1
+    },
+    "HK": {
+      "name": "Hong Kong",
+      "continent": "asia",
+      "subregion": "east",
+      "files": [
+        "feeds/asia/east/HK.txt"
+      ],
+      "raw_cidrs": 6964,
+      "total_cidrs": 2975,
+      "chunks": 1
+    },
+    "HN": {
+      "name": "Honduras",
+      "continent": "americas",
+      "subregion": "north",
+      "files": [
+        "feeds/americas/north/HN.txt"
+      ],
+      "raw_cidrs": 432,
+      "total_cidrs": 187,
+      "chunks": 1
+    },
+    "HR": {
+      "name": "Croatia",
+      "continent": "europe",
+      "subregion": "southern",
+      "files": [
+        "feeds/europe/southern/HR.txt"
+      ],
+      "raw_cidrs": 297,
+      "total_cidrs": 259,
+      "chunks": 1
+    },
+    "HT": {
+      "name": "Haiti",
+      "continent": "americas",
+      "subregion": "caribbean",
+      "files": [
+        "feeds/americas/caribbean/HT.txt"
+      ],
+      "raw_cidrs": 23,
+      "total_cidrs": 21,
+      "chunks": 1
+    },
+    "HU": {
+      "name": "Hungary",
+      "continent": "europe",
+      "subregion": "eastern",
+      "files": [
+        "feeds/europe/eastern/HU.txt"
+      ],
+      "raw_cidrs": 1088,
+      "total_cidrs": 645,
+      "chunks": 1
+    },
+    "ID": {
+      "name": "Indonesia",
+      "continent": "asia",
+      "subregion": "southeast",
+      "files": [
+        "feeds/asia/southeast/ID.txt"
+      ],
+      "raw_cidrs": 4934,
+      "total_cidrs": 4600,
+      "chunks": 1
+    },
+    "IE": {
+      "name": "Ireland",
+      "continent": "europe",
+      "subregion": "western",
+      "files": [
+        "feeds/europe/western/IE.txt"
+      ],
+      "raw_cidrs": 2796,
+      "total_cidrs": 758,
+      "chunks": 1
+    },
+    "IL": {
+      "name": "Israel",
+      "continent": "asia",
+      "subregion": "middle_east",
+      "files": [
+        "feeds/asia/middle_east/IL.txt"
+      ],
+      "raw_cidrs": 1595,
+      "total_cidrs": 771,
+      "chunks": 1
+    },
+    "IM": {
+      "name": "Isle of Man",
+      "continent": "europe",
+      "subregion": "western",
+      "files": [
+        "feeds/europe/western/IM.txt"
+      ],
+      "raw_cidrs": 144,
+      "total_cidrs": 72,
+      "chunks": 1
+    },
+    "IN": {
+      "name": "India",
+      "continent": "asia",
+      "subregion": "south",
+      "files": [
+        "feeds/asia/south/IN.txt"
+      ],
+      "raw_cidrs": 8499,
+      "total_cidrs": 7082,
+      "chunks": 1
+    },
+    "IO": {
+      "name": "British Indian Ocean Territory",
+      "continent": "asia",
+      "subregion": "south",
+      "files": [
+        "feeds/asia/south/IO.txt"
+      ],
+      "raw_cidrs": 2,
+      "total_cidrs": 2,
+      "chunks": 1
+    },
+    "IQ": {
+      "name": "Iraq",
+      "continent": "asia",
+      "subregion": "middle_east",
+      "files": [
+        "feeds/asia/middle_east/IQ.txt"
+      ],
+      "raw_cidrs": 375,
+      "total_cidrs": 317,
+      "chunks": 1
+    },
+    "IR": {
+      "name": "Iran",
+      "continent": "asia",
+      "subregion": "middle_east",
+      "files": [
+        "feeds/asia/middle_east/IR.txt"
+      ],
+      "raw_cidrs": 2071,
+      "total_cidrs": 1743,
+      "chunks": 1
+    },
+    "IS": {
+      "name": "Iceland",
+      "continent": "europe",
+      "subregion": "northern",
+      "files": [
+        "feeds/europe/northern/IS.txt"
+      ],
+      "raw_cidrs": 213,
+      "total_cidrs": 157,
+      "chunks": 1
+    },
+    "IT": {
+      "name": "Italy",
+      "continent": "europe",
+      "subregion": "southern",
+      "files": [
+        "feeds/europe/southern/IT.txt"
+      ],
+      "raw_cidrs": 4475,
+      "total_cidrs": 3325,
+      "chunks": 1
+    },
+    "JE": {
+      "name": "Jersey",
+      "continent": "europe",
+      "subregion": "western",
+      "files": [
+        "feeds/europe/western/JE.txt"
+      ],
+      "raw_cidrs": 60,
+      "total_cidrs": 42,
+      "chunks": 1
+    },
+    "JM": {
+      "name": "Jamaica",
+      "continent": "americas",
+      "subregion": "caribbean",
+      "files": [
+        "feeds/americas/caribbean/JM.txt"
+      ],
+      "raw_cidrs": 121,
+      "total_cidrs": 50,
+      "chunks": 1
+    },
+    "JO": {
+      "name": "Jordan",
+      "continent": "asia",
+      "subregion": "middle_east",
+      "files": [
+        "feeds/asia/middle_east/JO.txt"
+      ],
+      "raw_cidrs": 187,
+      "total_cidrs": 127,
+      "chunks": 1
+    },
+    "JP": {
+      "name": "Japan",
+      "continent": "asia",
+      "subregion": "east",
+      "files": [
+        "feeds/asia/east/JP.txt"
+      ],
+      "raw_cidrs": 5212,
+      "total_cidrs": 3255,
+      "chunks": 1
+    },
+    "KE": {
+      "name": "Kenya",
+      "continent": "africa",
+      "subregion": "africa",
+      "files": [
+        "feeds/africa/africa/KE.txt"
+      ],
+      "raw_cidrs": 436,
+      "total_cidrs": 339,
+      "chunks": 1
+    },
+    "KG": {
+      "name": "Kyrgyzstan",
+      "continent": "asia",
+      "subregion": "central",
+      "files": [
+        "feeds/asia/central/KG.txt"
+      ],
+      "raw_cidrs": 126,
+      "total_cidrs": 106,
+      "chunks": 1
+    },
+    "KH": {
+      "name": "Cambodia",
+      "continent": "asia",
+      "subregion": "southeast",
+      "files": [
+        "feeds/asia/southeast/KH.txt"
+      ],
+      "raw_cidrs": 298,
+      "total_cidrs": 274,
+      "chunks": 1
+    },
+    "KI": {
+      "name": "Kiribati",
+      "continent": "oceania",
+      "subregion": "oceania",
+      "files": [
+        "feeds/oceania/oceania/KI.txt"
+      ],
+      "raw_cidrs": 5,
+      "total_cidrs": 5,
+      "chunks": 1
+    },
+    "KM": {
+      "name": "Comoros",
+      "continent": "africa",
+      "subregion": "africa",
+      "files": [
+        "feeds/africa/africa/KM.txt"
+      ],
+      "raw_cidrs": 5,
+      "total_cidrs": 5,
+      "chunks": 1
+    },
+    "KN": {
+      "name": "Saint Kitts and Nevis",
+      "continent": "americas",
+      "subregion": "caribbean",
+      "files": [
+        "feeds/americas/caribbean/KN.txt"
+      ],
+      "raw_cidrs": 16,
+      "total_cidrs": 16,
+      "chunks": 1
+    },
+    "KP": {
+      "name": "North Korea",
+      "continent": "asia",
+      "subregion": "east",
+      "files": [
+        "feeds/asia/east/KP.txt"
+      ],
+      "raw_cidrs": 1,
+      "total_cidrs": 1,
+      "chunks": 1
+    },
+    "KR": {
+      "name": "South Korea",
+      "continent": "asia",
+      "subregion": "east",
+      "files": [
+        "feeds/asia/east/KR.txt"
+      ],
+      "raw_cidrs": 1534,
+      "total_cidrs": 1181,
+      "chunks": 1
+    },
+    "KW": {
+      "name": "Kuwait",
+      "continent": "asia",
+      "subregion": "middle_east",
+      "files": [
+        "feeds/asia/middle_east/KW.txt"
+      ],
+      "raw_cidrs": 194,
+      "total_cidrs": 132,
+      "chunks": 1
+    },
+    "KY": {
+      "name": "Cayman Islands",
+      "continent": "americas",
+      "subregion": "caribbean",
+      "files": [
+        "feeds/americas/caribbean/KY.txt"
+      ],
+      "raw_cidrs": 59,
+      "total_cidrs": 42,
+      "chunks": 1
+    },
+    "KZ": {
+      "name": "Kazakhstan",
+      "continent": "asia",
+      "subregion": "central",
+      "files": [
+        "feeds/asia/central/KZ.txt"
+      ],
+      "raw_cidrs": 643,
+      "total_cidrs": 576,
+      "chunks": 1
+    },
+    "LA": {
+      "name": "Laos",
+      "continent": "asia",
+      "subregion": "southeast",
+      "files": [
+        "feeds/asia/southeast/LA.txt"
+      ],
+      "raw_cidrs": 73,
+      "total_cidrs": 61,
+      "chunks": 1
+    },
+    "LB": {
+      "name": "Lebanon",
+      "continent": "asia",
+      "subregion": "middle_east",
+      "files": [
+        "feeds/asia/middle_east/LB.txt"
+      ],
+      "raw_cidrs": 253,
+      "total_cidrs": 226,
+      "chunks": 1
+    },
+    "LC": {
+      "name": "Saint Lucia",
+      "continent": "americas",
+      "subregion": "caribbean",
+      "files": [
+        "feeds/americas/caribbean/LC.txt"
+      ],
+      "raw_cidrs": 35,
+      "total_cidrs": 21,
+      "chunks": 1
+    },
+    "LI": {
+      "name": "Liechtenstein",
+      "continent": "europe",
+      "subregion": "western",
+      "files": [
+        "feeds/europe/western/LI.txt"
+      ],
+      "raw_cidrs": 177,
+      "total_cidrs": 62,
+      "chunks": 1
+    },
+    "LK": {
+      "name": "Sri Lanka",
+      "continent": "asia",
+      "subregion": "south",
+      "files": [
+        "feeds/asia/south/LK.txt"
+      ],
+      "raw_cidrs": 86,
+      "total_cidrs": 69,
+      "chunks": 1
+    },
+    "LR": {
+      "name": "Liberia",
+      "continent": "africa",
+      "subregion": "africa",
+      "files": [
+        "feeds/africa/africa/LR.txt"
+      ],
+      "raw_cidrs": 31,
+      "total_cidrs": 29,
+      "chunks": 1
+    },
+    "LS": {
+      "name": "Lesotho",
+      "continent": "africa",
+      "subregion": "africa",
+      "files": [
+        "feeds/africa/africa/LS.txt"
+      ],
+      "raw_cidrs": 20,
+      "total_cidrs": 20,
+      "chunks": 1
+    },
+    "LT": {
+      "name": "Lithuania",
+      "continent": "europe",
+      "subregion": "northern",
+      "files": [
+        "feeds/europe/northern/LT.txt"
+      ],
+      "raw_cidrs": 2982,
+      "total_cidrs": 899,
+      "chunks": 1
+    },
+    "LU": {
+      "name": "Luxembourg",
+      "continent": "europe",
+      "subregion": "western",
+      "files": [
+        "feeds/europe/western/LU.txt"
+      ],
+      "raw_cidrs": 1339,
+      "total_cidrs": 537,
+      "chunks": 1
+    },
+    "LV": {
+      "name": "Latvia",
+      "continent": "europe",
+      "subregion": "northern",
+      "files": [
+        "feeds/europe/northern/LV.txt"
+      ],
+      "raw_cidrs": 1025,
+      "total_cidrs": 431,
+      "chunks": 1
+    },
+    "LY": {
+      "name": "Libya",
+      "continent": "africa",
+      "subregion": "africa",
+      "files": [
+        "feeds/africa/africa/LY.txt"
+      ],
+      "raw_cidrs": 69,
+      "total_cidrs": 69,
+      "chunks": 1
+    },
+    "MA": {
+      "name": "Morocco",
+      "continent": "africa",
+      "subregion": "africa",
+      "files": [
+        "feeds/africa/africa/MA.txt"
+      ],
+      "raw_cidrs": 292,
+      "total_cidrs": 77,
+      "chunks": 1
+    },
+    "MC": {
+      "name": "Monaco",
+      "continent": "europe",
+      "subregion": "western",
+      "files": [
+        "feeds/europe/western/MC.txt"
+      ],
+      "raw_cidrs": 27,
+      "total_cidrs": 27,
+      "chunks": 1
+    },
+    "MD": {
+      "name": "Moldova",
+      "continent": "europe",
+      "subregion": "eastern",
+      "files": [
+        "feeds/europe/eastern/MD.txt"
+      ],
+      "raw_cidrs": 656,
+      "total_cidrs": 413,
+      "chunks": 1
+    },
+    "ME": {
+      "name": "Montenegro",
+      "continent": "europe",
+      "subregion": "southern",
+      "files": [
+        "feeds/europe/southern/ME.txt"
+      ],
+      "raw_cidrs": 70,
+      "total_cidrs": 48,
+      "chunks": 1
+    },
+    "MF": {
+      "name": "Saint Martin",
+      "continent": "americas",
+      "subregion": "caribbean",
+      "files": [
+        "feeds/americas/caribbean/MF.txt"
+      ],
+      "raw_cidrs": 7,
+      "total_cidrs": 7,
+      "chunks": 1
+    },
+    "MG": {
+      "name": "Madagascar",
+      "continent": "africa",
+      "subregion": "africa",
+      "files": [
+        "feeds/africa/africa/MG.txt"
+      ],
+      "raw_cidrs": 41,
+      "total_cidrs": 27,
+      "chunks": 1
+    },
+    "MH": {
+      "name": "Marshall Islands",
+      "continent": "oceania",
+      "subregion": "oceania",
+      "files": [
+        "feeds/oceania/oceania/MH.txt"
+      ],
+      "raw_cidrs": 9,
+      "total_cidrs": 8,
+      "chunks": 1
+    },
+    "MK": {
+      "name": "North Macedonia",
+      "continent": "europe",
+      "subregion": "southern",
+      "files": [
+        "feeds/europe/southern/MK.txt"
+      ],
+      "raw_cidrs": 106,
+      "total_cidrs": 105,
+      "chunks": 1
+    },
+    "ML": {
+      "name": "Mali",
+      "continent": "africa",
+      "subregion": "africa",
+      "files": [
+        "feeds/africa/africa/ML.txt"
+      ],
+      "raw_cidrs": 27,
+      "total_cidrs": 27,
+      "chunks": 1
+    },
+    "MM": {
+      "name": "Myanmar",
+      "continent": "asia",
+      "subregion": "southeast",
+      "files": [
+        "feeds/asia/southeast/MM.txt"
+      ],
+      "raw_cidrs": 260,
+      "total_cidrs": 235,
+      "chunks": 1
+    },
+    "MN": {
+      "name": "Mongolia",
+      "continent": "asia",
+      "subregion": "east",
+      "files": [
+        "feeds/asia/east/MN.txt"
+      ],
+      "raw_cidrs": 156,
+      "total_cidrs": 131,
+      "chunks": 1
+    },
+    "MO": {
+      "name": "Macao",
+      "continent": "asia",
+      "subregion": "east",
+      "files": [
+        "feeds/asia/east/MO.txt"
+      ],
+      "raw_cidrs": 54,
+      "total_cidrs": 31,
+      "chunks": 1
+    },
+    "MP": {
+      "name": "Northern Mariana Islands",
+      "continent": "oceania",
+      "subregion": "oceania",
+      "files": [
+        "feeds/oceania/oceania/MP.txt"
+      ],
+      "raw_cidrs": 21,
+      "total_cidrs": 5,
+      "chunks": 1
+    },
+    "MQ": {
+      "name": "Martinique",
+      "continent": "americas",
+      "subregion": "caribbean",
+      "files": [
+        "feeds/americas/caribbean/MQ.txt"
+      ],
+      "raw_cidrs": 194,
+      "total_cidrs": 21,
+      "chunks": 1
+    },
+    "MR": {
+      "name": "Mauritania",
+      "continent": "africa",
+      "subregion": "africa",
+      "files": [
+        "feeds/africa/africa/MR.txt"
+      ],
+      "raw_cidrs": 17,
+      "total_cidrs": 17,
+      "chunks": 1
+    },
+    "MS": {
+      "name": "Montserrat",
+      "continent": "americas",
+      "subregion": "caribbean",
+      "files": [
+        "feeds/americas/caribbean/MS.txt"
+      ],
+      "raw_cidrs": 2,
+      "total_cidrs": 2,
+      "chunks": 1
+    },
+    "MT": {
+      "name": "Malta",
+      "continent": "europe",
+      "subregion": "southern",
+      "files": [
+        "feeds/europe/southern/MT.txt"
+      ],
+      "raw_cidrs": 205,
+      "total_cidrs": 137,
+      "chunks": 1
+    },
+    "MU": {
+      "name": "Mauritius",
+      "continent": "africa",
+      "subregion": "africa",
+      "files": [
+        "feeds/africa/africa/MU.txt"
+      ],
+      "raw_cidrs": 477,
+      "total_cidrs": 104,
+      "chunks": 1
+    },
+    "MV": {
+      "name": "Maldives",
+      "continent": "asia",
+      "subregion": "south",
+      "files": [
+        "feeds/asia/south/MV.txt"
+      ],
+      "raw_cidrs": 44,
+      "total_cidrs": 44,
+      "chunks": 1
+    },
+    "MW": {
+      "name": "Malawi",
+      "continent": "africa",
+      "subregion": "africa",
+      "files": [
+        "feeds/africa/africa/MW.txt"
+      ],
+      "raw_cidrs": 58,
+      "total_cidrs": 50,
+      "chunks": 1
+    },
+    "MX": {
+      "name": "Mexico",
+      "continent": "americas",
+      "subregion": "north",
+      "files": [
+        "feeds/americas/north/MX.txt"
+      ],
+      "raw_cidrs": 927,
+      "total_cidrs": 794,
+      "chunks": 1
+    },
+    "MY": {
+      "name": "Malaysia",
+      "continent": "asia",
+      "subregion": "southeast",
+      "files": [
+        "feeds/asia/southeast/MY.txt"
+      ],
+      "raw_cidrs": 904,
+      "total_cidrs": 782,
+      "chunks": 1
+    },
+    "MZ": {
+      "name": "Mozambique",
+      "continent": "africa",
+      "subregion": "africa",
+      "files": [
+        "feeds/africa/africa/MZ.txt"
+      ],
+      "raw_cidrs": 54,
+      "total_cidrs": 54,
+      "chunks": 1
+    },
+    "NA": {
+      "name": "Namibia",
+      "continent": "africa",
+      "subregion": "africa",
+      "files": [
+        "feeds/africa/africa/NA.txt"
+      ],
+      "raw_cidrs": 119,
+      "total_cidrs": 43,
+      "chunks": 1
+    },
+    "NC": {
+      "name": "New Caledonia",
+      "continent": "oceania",
+      "subregion": "oceania",
+      "files": [
+        "feeds/oceania/oceania/NC.txt"
+      ],
+      "raw_cidrs": 55,
+      "total_cidrs": 42,
+      "chunks": 1
+    },
+    "NE": {
+      "name": "Niger",
+      "continent": "africa",
+      "subregion": "africa",
+      "files": [
+        "feeds/africa/africa/NE.txt"
+      ],
+      "raw_cidrs": 12,
+      "total_cidrs": 12,
+      "chunks": 1
+    },
+    "NF": {
+      "name": "Norfolk Island",
+      "continent": "oceania",
+      "subregion": "oceania",
+      "files": [
+        "feeds/oceania/oceania/NF.txt"
+      ],
+      "raw_cidrs": 2,
+      "total_cidrs": 2,
+      "chunks": 1
+    },
+    "NG": {
+      "name": "Nigeria",
+      "continent": "africa",
+      "subregion": "africa",
+      "files": [
+        "feeds/africa/africa/NG.txt"
+      ],
+      "raw_cidrs": 553,
+      "total_cidrs": 383,
+      "chunks": 1
+    },
+    "NI": {
+      "name": "Nicaragua",
+      "continent": "americas",
+      "subregion": "north",
+      "files": [
+        "feeds/americas/north/NI.txt"
+      ],
+      "raw_cidrs": 49,
+      "total_cidrs": 49,
+      "chunks": 1
+    },
+    "NL": {
+      "name": "Netherlands",
+      "continent": "europe",
+      "subregion": "western",
+      "files": [
+        "feeds/europe/western/NL.txt"
+      ],
+      "raw_cidrs": 15528,
+      "total_cidrs": 5663,
+      "chunks": 1
+    },
+    "NO": {
+      "name": "Norway",
+      "continent": "europe",
+      "subregion": "northern",
+      "files": [
+        "feeds/europe/northern/NO.txt"
+      ],
+      "raw_cidrs": 2096,
+      "total_cidrs": 1241,
+      "chunks": 1
+    },
+    "NP": {
+      "name": "Nepal",
+      "continent": "asia",
+      "subregion": "south",
+      "files": [
+        "feeds/asia/south/NP.txt"
+      ],
+      "raw_cidrs": 268,
+      "total_cidrs": 265,
+      "chunks": 1
+    },
+    "NR": {
+      "name": "Nauru",
+      "continent": "oceania",
+      "subregion": "oceania",
+      "files": [
+        "feeds/oceania/oceania/NR.txt"
+      ],
+      "raw_cidrs": 7,
+      "total_cidrs": 7,
+      "chunks": 1
+    },
+    "NU": {
+      "name": "Niue",
+      "continent": "oceania",
+      "subregion": "oceania",
+      "files": [
+        "feeds/oceania/oceania/NU.txt"
+      ],
+      "raw_cidrs": 3,
+      "total_cidrs": 2,
+      "chunks": 1
+    },
+    "NZ": {
+      "name": "New Zealand",
+      "continent": "oceania",
+      "subregion": "oceania",
+      "files": [
+        "feeds/oceania/oceania/NZ.txt"
+      ],
+      "raw_cidrs": 1437,
+      "total_cidrs": 1297,
+      "chunks": 1
+    },
+    "OM": {
+      "name": "Oman",
+      "continent": "asia",
+      "subregion": "middle_east",
+      "files": [
+        "feeds/asia/middle_east/OM.txt"
+      ],
+      "raw_cidrs": 75,
+      "total_cidrs": 75,
+      "chunks": 1
+    },
+    "PA": {
+      "name": "Panama",
+      "continent": "americas",
+      "subregion": "north",
+      "files": [
+        "feeds/americas/north/PA.txt"
+      ],
+      "raw_cidrs": 289,
+      "total_cidrs": 138,
+      "chunks": 1
+    },
+    "PE": {
+      "name": "Peru",
+      "continent": "americas",
+      "subregion": "south",
+      "files": [
+        "feeds/americas/south/PE.txt"
+      ],
+      "raw_cidrs": 265,
+      "total_cidrs": 226,
+      "chunks": 1
+    },
+    "PF": {
+      "name": "French Polynesia",
+      "continent": "oceania",
+      "subregion": "oceania",
+      "files": [
+        "feeds/oceania/oceania/PF.txt"
+      ],
+      "raw_cidrs": 24,
+      "total_cidrs": 19,
+      "chunks": 1
+    },
+    "PG": {
+      "name": "Papua New Guinea",
+      "continent": "oceania",
+      "subregion": "oceania",
+      "files": [
+        "feeds/oceania/oceania/PG.txt"
+      ],
+      "raw_cidrs": 65,
+      "total_cidrs": 64,
+      "chunks": 1
+    },
+    "PH": {
+      "name": "Philippines",
+      "continent": "asia",
+      "subregion": "southeast",
+      "files": [
+        "feeds/asia/southeast/PH.txt"
+      ],
+      "raw_cidrs": 926,
+      "total_cidrs": 802,
+      "chunks": 1
+    },
+    "PK": {
+      "name": "Pakistan",
+      "continent": "asia",
+      "subregion": "south",
+      "files": [
+        "feeds/asia/south/PK.txt"
+      ],
+      "raw_cidrs": 858,
+      "total_cidrs": 736,
+      "chunks": 1
+    },
+    "PL": {
+      "name": "Poland",
+      "continent": "europe",
+      "subregion": "eastern",
+      "files": [
+        "feeds/europe/eastern/PL.txt"
+      ],
+      "raw_cidrs": 4423,
+      "total_cidrs": 3952,
+      "chunks": 1
+    },
+    "PM": {
+      "name": "Saint Pierre and Miquelon",
+      "continent": "americas",
+      "subregion": "north",
+      "files": [
+        "feeds/americas/north/PM.txt"
+      ],
+      "raw_cidrs": 2,
+      "total_cidrs": 2,
+      "chunks": 1
+    },
+    "PR": {
+      "name": "Puerto Rico",
+      "continent": "americas",
+      "subregion": "caribbean",
+      "files": [
+        "feeds/americas/caribbean/PR.txt"
+      ],
+      "raw_cidrs": 256,
+      "total_cidrs": 208,
+      "chunks": 1
+    },
+    "PS": {
+      "name": "Palestine",
+      "continent": "asia",
+      "subregion": "middle_east",
+      "files": [
+        "feeds/asia/middle_east/PS.txt"
+      ],
+      "raw_cidrs": 267,
+      "total_cidrs": 243,
+      "chunks": 1
+    },
+    "PT": {
+      "name": "Portugal",
+      "continent": "europe",
+      "subregion": "western",
+      "files": [
+        "feeds/europe/western/PT.txt"
+      ],
+      "raw_cidrs": 568,
+      "total_cidrs": 419,
+      "chunks": 1
+    },
+    "PW": {
+      "name": "Palau",
+      "continent": "oceania",
+      "subregion": "oceania",
+      "files": [
+        "feeds/oceania/oceania/PW.txt"
+      ],
+      "raw_cidrs": 7,
+      "total_cidrs": 4,
+      "chunks": 1
+    },
+    "PY": {
+      "name": "Paraguay",
+      "continent": "americas",
+      "subregion": "south",
+      "files": [
+        "feeds/americas/south/PY.txt"
+      ],
+      "raw_cidrs": 152,
+      "total_cidrs": 140,
+      "chunks": 1
+    },
+    "QA": {
+      "name": "Qatar",
+      "continent": "asia",
+      "subregion": "middle_east",
+      "files": [
+        "feeds/asia/middle_east/QA.txt"
+      ],
+      "raw_cidrs": 45,
+      "total_cidrs": 45,
+      "chunks": 1
+    },
+    "RE": {
+      "name": "Reunion",
+      "continent": "africa",
+      "subregion": "africa",
+      "files": [
+        "feeds/africa/africa/RE.txt"
+      ],
+      "raw_cidrs": 71,
+      "total_cidrs": 23,
+      "chunks": 1
+    },
+    "RO": {
+      "name": "Romania",
+      "continent": "europe",
+      "subregion": "eastern",
+      "files": [
+        "feeds/europe/eastern/RO.txt"
+      ],
+      "raw_cidrs": 4583,
+      "total_cidrs": 2442,
+      "chunks": 1
+    },
+    "RS": {
+      "name": "Serbia",
+      "continent": "europe",
+      "subregion": "southern",
+      "files": [
+        "feeds/europe/southern/RS.txt"
+      ],
+      "raw_cidrs": 632,
+      "total_cidrs": 383,
+      "chunks": 1
+    },
+    "RU": {
+      "name": "Russia",
+      "continent": "europe",
+      "subregion": "eastern",
+      "files": [
+        "feeds/europe/eastern/RU.txt"
+      ],
+      "raw_cidrs": 12079,
+      "total_cidrs": 8595,
+      "chunks": 1
+    },
+    "RW": {
+      "name": "Rwanda",
+      "continent": "africa",
+      "subregion": "africa",
+      "files": [
+        "feeds/africa/africa/RW.txt"
+      ],
+      "raw_cidrs": 29,
+      "total_cidrs": 29,
+      "chunks": 1
+    },
+    "SA": {
+      "name": "Saudi Arabia",
+      "continent": "asia",
+      "subregion": "middle_east",
+      "files": [
+        "feeds/asia/middle_east/SA.txt"
+      ],
+      "raw_cidrs": 667,
+      "total_cidrs": 577,
+      "chunks": 1
+    },
+    "SB": {
+      "name": "Solomon Islands",
+      "continent": "oceania",
+      "subregion": "oceania",
+      "files": [
+        "feeds/oceania/oceania/SB.txt"
+      ],
+      "raw_cidrs": 12,
+      "total_cidrs": 12,
+      "chunks": 1
+    },
+    "SC": {
+      "name": "Seychelles",
+      "continent": "africa",
+      "subregion": "africa",
+      "files": [
+        "feeds/africa/africa/SC.txt"
+      ],
+      "raw_cidrs": 9921,
+      "total_cidrs": 792,
+      "chunks": 1
+    },
+    "SD": {
+      "name": "Sudan",
+      "continent": "africa",
+      "subregion": "africa",
+      "files": [
+        "feeds/africa/africa/SD.txt"
+      ],
+      "raw_cidrs": 34,
+      "total_cidrs": 34,
+      "chunks": 1
+    },
+    "SE": {
+      "name": "Sweden",
+      "continent": "europe",
+      "subregion": "northern",
+      "files": [
+        "feeds/europe/northern/SE.txt"
+      ],
+      "raw_cidrs": 9884,
+      "total_cidrs": 2014,
+      "chunks": 1
+    },
+    "SG": {
+      "name": "Singapore",
+      "continent": "asia",
+      "subregion": "southeast",
+      "files": [
+        "feeds/asia/southeast/SG.txt"
+      ],
+      "raw_cidrs": 5051,
+      "total_cidrs": 1706,
+      "chunks": 1
+    },
+    "SI": {
+      "name": "Slovenia",
+      "continent": "europe",
+      "subregion": "southern",
+      "files": [
+        "feeds/europe/southern/SI.txt"
+      ],
+      "raw_cidrs": 758,
+      "total_cidrs": 530,
+      "chunks": 1
+    },
+    "SK": {
+      "name": "Slovakia",
+      "continent": "europe",
+      "subregion": "eastern",
+      "files": [
+        "feeds/europe/eastern/SK.txt"
+      ],
+      "raw_cidrs": 515,
+      "total_cidrs": 413,
+      "chunks": 1
+    },
+    "SL": {
+      "name": "Sierra Leone",
+      "continent": "africa",
+      "subregion": "africa",
+      "files": [
+        "feeds/africa/africa/SL.txt"
+      ],
+      "raw_cidrs": 30,
+      "total_cidrs": 30,
+      "chunks": 1
+    },
+    "SM": {
+      "name": "San Marino",
+      "continent": "europe",
+      "subregion": "southern",
+      "files": [
+        "feeds/europe/southern/SM.txt"
+      ],
+      "raw_cidrs": 38,
+      "total_cidrs": 24,
+      "chunks": 1
+    },
+    "SN": {
+      "name": "Senegal",
+      "continent": "africa",
+      "subregion": "africa",
+      "files": [
+        "feeds/africa/africa/SN.txt"
+      ],
+      "raw_cidrs": 33,
+      "total_cidrs": 33,
+      "chunks": 1
+    },
+    "SO": {
+      "name": "Somalia",
+      "continent": "africa",
+      "subregion": "africa",
+      "files": [
+        "feeds/africa/africa/SO.txt"
+      ],
+      "raw_cidrs": 30,
+      "total_cidrs": 30,
+      "chunks": 1
+    },
+    "SR": {
+      "name": "Suriname",
+      "continent": "americas",
+      "subregion": "south",
+      "files": [
+        "feeds/americas/south/SR.txt"
+      ],
+      "raw_cidrs": 11,
+      "total_cidrs": 11,
+      "chunks": 1
+    },
+    "SS": {
+      "name": "South Sudan",
+      "continent": "africa",
+      "subregion": "africa",
+      "files": [
+        "feeds/africa/africa/SS.txt"
+      ],
+      "raw_cidrs": 39,
+      "total_cidrs": 29,
+      "chunks": 1
+    },
+    "ST": {
+      "name": "Sao Tome and Principe",
+      "continent": "africa",
+      "subregion": "africa",
+      "files": [
+        "feeds/africa/africa/ST.txt"
+      ],
+      "raw_cidrs": 3,
+      "total_cidrs": 3,
+      "chunks": 1
+    },
+    "SV": {
+      "name": "El Salvador",
+      "continent": "americas",
+      "subregion": "north",
+      "files": [
+        "feeds/americas/north/SV.txt"
+      ],
+      "raw_cidrs": 98,
+      "total_cidrs": 75,
+      "chunks": 1
+    },
+    "SX": {
+      "name": "Sint Maarten",
+      "continent": "americas",
+      "subregion": "caribbean",
+      "files": [
+        "feeds/americas/caribbean/SX.txt"
+      ],
+      "raw_cidrs": 10,
+      "total_cidrs": 10,
+      "chunks": 1
+    },
+    "SY": {
+      "name": "Syria",
+      "continent": "asia",
+      "subregion": "middle_east",
+      "files": [
+        "feeds/asia/middle_east/SY.txt"
+      ],
+      "raw_cidrs": 203,
+      "total_cidrs": 196,
+      "chunks": 1
+    },
+    "SZ": {
+      "name": "Eswatini",
+      "continent": "africa",
+      "subregion": "africa",
+      "files": [
+        "feeds/africa/africa/SZ.txt"
+      ],
+      "raw_cidrs": 25,
+      "total_cidrs": 25,
+      "chunks": 1
+    },
+    "TC": {
+      "name": "Turks and Caicos Islands",
+      "continent": "americas",
+      "subregion": "caribbean",
+      "files": [
+        "feeds/americas/caribbean/TC.txt"
+      ],
+      "raw_cidrs": 9,
+      "total_cidrs": 7,
+      "chunks": 1
+    },
+    "TD": {
+      "name": "Chad",
+      "continent": "africa",
+      "subregion": "africa",
+      "files": [
+        "feeds/africa/africa/TD.txt"
+      ],
+      "raw_cidrs": 31,
+      "total_cidrs": 20,
+      "chunks": 1
+    },
+    "TG": {
+      "name": "Togo",
+      "continent": "africa",
+      "subregion": "africa",
+      "files": [
+        "feeds/africa/africa/TG.txt"
+      ],
+      "raw_cidrs": 17,
+      "total_cidrs": 17,
+      "chunks": 1
+    },
+    "TH": {
+      "name": "Thailand",
+      "continent": "asia",
+      "subregion": "southeast",
+      "files": [
+        "feeds/asia/southeast/TH.txt"
+      ],
+      "raw_cidrs": 749,
+      "total_cidrs": 661,
+      "chunks": 1
+    },
+    "TJ": {
+      "name": "Tajikistan",
+      "continent": "asia",
+      "subregion": "central",
+      "files": [
+        "feeds/asia/central/TJ.txt"
+      ],
+      "raw_cidrs": 54,
+      "total_cidrs": 54,
+      "chunks": 1
+    },
+    "TK": {
+      "name": "Tokelau",
+      "continent": "oceania",
+      "subregion": "oceania",
+      "files": [
+        "feeds/oceania/oceania/TK.txt"
+      ],
+      "raw_cidrs": 3,
+      "total_cidrs": 3,
+      "chunks": 1
+    },
+    "TL": {
+      "name": "Timor-Leste",
+      "continent": "asia",
+      "subregion": "southeast",
+      "files": [
+        "feeds/asia/southeast/TL.txt"
+      ],
+      "raw_cidrs": 41,
+      "total_cidrs": 35,
+      "chunks": 1
+    },
+    "TM": {
+      "name": "Turkmenistan",
+      "continent": "asia",
+      "subregion": "central",
+      "files": [
+        "feeds/asia/central/TM.txt"
+      ],
+      "raw_cidrs": 11,
+      "total_cidrs": 11,
+      "chunks": 1
+    },
+    "TN": {
+      "name": "Tunisia",
+      "continent": "africa",
+      "subregion": "africa",
+      "files": [
+        "feeds/africa/africa/TN.txt"
+      ],
+      "raw_cidrs": 83,
+      "total_cidrs": 43,
+      "chunks": 1
+    },
+    "TO": {
+      "name": "Tonga",
+      "continent": "oceania",
+      "subregion": "oceania",
+      "files": [
+        "feeds/oceania/oceania/TO.txt"
+      ],
+      "raw_cidrs": 11,
+      "total_cidrs": 11,
+      "chunks": 1
+    },
+    "TR": {
+      "name": "Turkey",
+      "continent": "asia",
+      "subregion": "middle_east",
+      "files": [
+        "feeds/asia/middle_east/TR.txt"
+      ],
+      "raw_cidrs": 2002,
+      "total_cidrs": 1600,
+      "chunks": 1
+    },
+    "TT": {
+      "name": "Trinidad and Tobago",
+      "continent": "americas",
+      "subregion": "caribbean",
+      "files": [
+        "feeds/americas/caribbean/TT.txt"
+      ],
+      "raw_cidrs": 87,
+      "total_cidrs": 51,
+      "chunks": 1
+    },
+    "TV": {
+      "name": "Tuvalu",
+      "continent": "oceania",
+      "subregion": "oceania",
+      "files": [
+        "feeds/oceania/oceania/TV.txt"
+      ],
+      "raw_cidrs": 1,
+      "total_cidrs": 1,
+      "chunks": 1
+    },
+    "TW": {
+      "name": "Taiwan",
+      "continent": "asia",
+      "subregion": "east",
+      "files": [
+        "feeds/asia/east/TW.txt"
+      ],
+      "raw_cidrs": 1057,
+      "total_cidrs": 721,
+      "chunks": 1
+    },
+    "TZ": {
+      "name": "Tanzania",
+      "continent": "africa",
+      "subregion": "africa",
+      "files": [
+        "feeds/africa/africa/TZ.txt"
+      ],
+      "raw_cidrs": 199,
+      "total_cidrs": 188,
+      "chunks": 1
+    },
+    "UA": {
+      "name": "Ukraine",
+      "continent": "europe",
+      "subregion": "eastern",
+      "files": [
+        "feeds/europe/eastern/UA.txt"
+      ],
+      "raw_cidrs": 5295,
+      "total_cidrs": 2659,
+      "chunks": 1
+    },
+    "UG": {
+      "name": "Uganda",
+      "continent": "africa",
+      "subregion": "africa",
+      "files": [
+        "feeds/africa/africa/UG.txt"
+      ],
+      "raw_cidrs": 105,
+      "total_cidrs": 103,
+      "chunks": 1
+    },
+    "US": {
+      "name": "United States",
+      "continent": "americas",
+      "subregion": "north",
+      "files": [
+        "feeds/americas/north/US_1.txt",
+        "feeds/americas/north/US_2.txt"
+      ],
+      "raw_cidrs": 296558,
+      "total_cidrs": 96675,
+      "chunks": 2
+    },
+    "UY": {
+      "name": "Uruguay",
+      "continent": "americas",
+      "subregion": "south",
+      "files": [
+        "feeds/americas/south/UY.txt"
+      ],
+      "raw_cidrs": 70,
+      "total_cidrs": 70,
+      "chunks": 1
+    },
+    "UZ": {
+      "name": "Uzbekistan",
+      "continent": "asia",
+      "subregion": "central",
+      "files": [
+        "feeds/asia/central/UZ.txt"
+      ],
+      "raw_cidrs": 168,
+      "total_cidrs": 156,
+      "chunks": 1
+    },
+    "VA": {
+      "name": "Holy See",
+      "continent": "europe",
+      "subregion": "southern",
+      "files": [
+        "feeds/europe/southern/VA.txt"
+      ],
+      "raw_cidrs": 4,
+      "total_cidrs": 4,
+      "chunks": 1
+    },
+    "VC": {
+      "name": "Saint Vincent and the Grenadines",
+      "continent": "americas",
+      "subregion": "caribbean",
+      "files": [
+        "feeds/americas/caribbean/VC.txt"
+      ],
+      "raw_cidrs": 12,
+      "total_cidrs": 12,
+      "chunks": 1
+    },
+    "VE": {
+      "name": "Venezuela",
+      "continent": "americas",
+      "subregion": "south",
+      "files": [
+        "feeds/americas/south/VE.txt"
+      ],
+      "raw_cidrs": 241,
+      "total_cidrs": 216,
+      "chunks": 1
+    },
+    "VG": {
+      "name": "Virgin Islands (British)",
+      "continent": "americas",
+      "subregion": "caribbean",
+      "files": [
+        "feeds/americas/caribbean/VG.txt"
+      ],
+      "raw_cidrs": 374,
+      "total_cidrs": 205,
+      "chunks": 1
+    },
+    "VI": {
+      "name": "Virgin Islands (US)",
+      "continent": "americas",
+      "subregion": "caribbean",
+      "files": [
+        "feeds/americas/caribbean/VI.txt"
+      ],
+      "raw_cidrs": 30,
+      "total_cidrs": 26,
+      "chunks": 1
+    },
+    "VN": {
+      "name": "Vietnam",
+      "continent": "asia",
+      "subregion": "southeast",
+      "files": [
+        "feeds/asia/southeast/VN.txt"
+      ],
+      "raw_cidrs": 1335,
+      "total_cidrs": 1248,
+      "chunks": 1
+    },
+    "VU": {
+      "name": "Vanuatu",
+      "continent": "oceania",
+      "subregion": "oceania",
+      "files": [
+        "feeds/oceania/oceania/VU.txt"
+      ],
+      "raw_cidrs": 24,
+      "total_cidrs": 20,
+      "chunks": 1
+    },
+    "WF": {
+      "name": "Wallis and Futuna",
+      "continent": "oceania",
+      "subregion": "oceania",
+      "files": [
+        "feeds/oceania/oceania/WF.txt"
+      ],
+      "raw_cidrs": 3,
+      "total_cidrs": 3,
+      "chunks": 1
+    },
+    "WS": {
+      "name": "Samoa",
+      "continent": "oceania",
+      "subregion": "oceania",
+      "files": [
+        "feeds/oceania/oceania/WS.txt"
+      ],
+      "raw_cidrs": 16,
+      "total_cidrs": 16,
+      "chunks": 1
+    },
+    "YE": {
+      "name": "Yemen",
+      "continent": "asia",
+      "subregion": "middle_east",
+      "files": [
+        "feeds/asia/middle_east/YE.txt"
+      ],
+      "raw_cidrs": 29,
+      "total_cidrs": 29,
+      "chunks": 1
+    },
+    "YT": {
+      "name": "Mayotte",
+      "continent": "africa",
+      "subregion": "africa",
+      "files": [
+        "feeds/africa/africa/YT.txt"
+      ],
+      "raw_cidrs": 1,
+      "total_cidrs": 1,
+      "chunks": 1
+    },
+    "ZA": {
+      "name": "South Africa",
+      "continent": "africa",
+      "subregion": "africa",
+      "files": [
+        "feeds/africa/africa/ZA.txt"
+      ],
+      "raw_cidrs": 2763,
+      "total_cidrs": 1583,
+      "chunks": 1
+    },
+    "ZM": {
+      "name": "Zambia",
+      "continent": "africa",
+      "subregion": "africa",
+      "files": [
+        "feeds/africa/africa/ZM.txt"
+      ],
+      "raw_cidrs": 91,
+      "total_cidrs": 41,
+      "chunks": 1
+    },
+    "ZW": {
+      "name": "Zimbabwe",
+      "continent": "africa",
+      "subregion": "africa",
+      "files": [
+        "feeds/africa/africa/ZW.txt"
+      ],
+      "raw_cidrs": 46,
+      "total_cidrs": 43,
+      "chunks": 1
+    }
+  }
+}

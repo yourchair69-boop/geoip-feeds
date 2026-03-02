@@ -1,0 +1,7 @@
+# GeoIP Feed: Holy See (VA)
+# Part 1/1 | 4 CIDRs | Generated: 2026-03-02T18:47:35Z
+# Source: MaxMind GeoLite2 | Aggregated from 4 -> 4 CIDRs
+185.17.220.0/22
+185.152.68.0/22
+193.43.102.0/23
+212.77.0.0/19
