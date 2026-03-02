@@ -1,5 +1,5 @@
 # GeoIP Feed: Tokelau (TK)
-# Part 1/1 | 3 CIDRs | Generated: 2026-03-02T18:49:17Z
+# Part 1/1 | 3 CIDRs | Generated: 2026-03-02T18:52:47Z
 # Source: MaxMind GeoLite2 | Aggregated from 3 -> 3 CIDRs
 27.96.24.0/21
 194.0.38.0/23

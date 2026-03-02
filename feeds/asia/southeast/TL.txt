@@ -1,5 +1,5 @@
 # GeoIP Feed: Timor-Leste (TL)
-# Part 1/1 | 35 CIDRs | Generated: 2026-03-02T18:49:17Z
+# Part 1/1 | 35 CIDRs | Generated: 2026-03-02T18:52:47Z
 # Source: MaxMind GeoLite2 | Aggregated from 41 -> 35 CIDRs
 43.243.120.0/22
 43.243.176.0/22

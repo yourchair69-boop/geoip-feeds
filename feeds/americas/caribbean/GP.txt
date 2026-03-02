@@ -1,5 +1,5 @@
 # GeoIP Feed: Guadeloupe (GP)
-# Part 1/1 | 16 CIDRs | Generated: 2026-03-02T18:49:14Z
+# Part 1/1 | 16 CIDRs | Generated: 2026-03-02T18:52:44Z
 # Source: MaxMind GeoLite2 | Aggregated from 49 -> 16 CIDRs
 5.187.96.0/19
 46.238.128.0/18

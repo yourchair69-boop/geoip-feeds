@@ -1,5 +1,5 @@
 # GeoIP Feed: San Marino (SM)
-# Part 1/1 | 24 CIDRs | Generated: 2026-03-02T18:49:17Z
+# Part 1/1 | 24 CIDRs | Generated: 2026-03-02T18:52:47Z
 # Source: MaxMind GeoLite2 | Aggregated from 38 -> 24 CIDRs
 5.183.163.0/24
 31.193.32.0/21

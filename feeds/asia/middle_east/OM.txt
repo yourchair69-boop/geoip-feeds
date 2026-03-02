@@ -1,5 +1,5 @@
 # GeoIP Feed: Oman (OM)
-# Part 1/1 | 75 CIDRs | Generated: 2026-03-02T18:49:16Z
+# Part 1/1 | 75 CIDRs | Generated: 2026-03-02T18:52:46Z
 # Source: MaxMind GeoLite2 | Aggregated from 75 -> 75 CIDRs
 5.21.0.0/16
 5.32.192.0/18

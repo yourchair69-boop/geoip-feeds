@@ -1,5 +1,5 @@
 # GeoIP Feed: Vanuatu (VU)
-# Part 1/1 | 20 CIDRs | Generated: 2026-03-02T18:49:25Z
+# Part 1/1 | 20 CIDRs | Generated: 2026-03-02T18:52:56Z
 # Source: MaxMind GeoLite2 | Aggregated from 24 -> 20 CIDRs
 103.7.197.0/24
 103.16.15.0/24

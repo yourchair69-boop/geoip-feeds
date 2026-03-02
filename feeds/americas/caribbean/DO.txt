@@ -1,5 +1,5 @@
 # GeoIP Feed: Dominican Republic (DO)
-# Part 1/1 | 139 CIDRs | Generated: 2026-03-02T18:49:12Z
+# Part 1/1 | 139 CIDRs | Generated: 2026-03-02T18:52:42Z
 # Source: MaxMind GeoLite2 | Aggregated from 150 -> 139 CIDRs
 5.183.80.0/22
 24.152.48.0/22

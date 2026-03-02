@@ -1,5 +1,5 @@
 # GeoIP Feed: Bangladesh (BD)
-# Part 1/1 | 2100 CIDRs | Generated: 2026-03-02T18:49:11Z
+# Part 1/1 | 2100 CIDRs | Generated: 2026-03-02T18:52:41Z
 # Source: MaxMind GeoLite2 | Aggregated from 2221 -> 2100 CIDRs
 14.1.100.0/22
 14.128.12.0/22

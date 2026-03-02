@@ -1,5 +1,5 @@
 # GeoIP Feed: Syria (SY)
-# Part 1/1 | 196 CIDRs | Generated: 2026-03-02T18:49:17Z
+# Part 1/1 | 196 CIDRs | Generated: 2026-03-02T18:52:47Z
 # Source: MaxMind GeoLite2 | Aggregated from 203 -> 196 CIDRs
 5.0.0.0/16
 5.104.128.0/21

@@ -1,5 +1,5 @@
 # GeoIP Feed: Brunei (BN)
-# Part 1/1 | 35 CIDRs | Generated: 2026-03-02T18:49:11Z
+# Part 1/1 | 35 CIDRs | Generated: 2026-03-02T18:52:41Z
 # Source: MaxMind GeoLite2 | Aggregated from 35 -> 35 CIDRs
 43.225.40.0/22
 43.225.136.0/22

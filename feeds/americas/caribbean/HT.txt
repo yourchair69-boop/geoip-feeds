@@ -1,5 +1,5 @@
 # GeoIP Feed: Haiti (HT)
-# Part 1/1 | 21 CIDRs | Generated: 2026-03-02T18:49:14Z
+# Part 1/1 | 21 CIDRs | Generated: 2026-03-02T18:52:44Z
 # Source: MaxMind GeoLite2 | Aggregated from 23 -> 21 CIDRs
 148.102.128.0/17
 161.0.128.0/19

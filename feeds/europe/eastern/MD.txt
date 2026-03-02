@@ -1,5 +1,5 @@
 # GeoIP Feed: Moldova (MD)
-# Part 1/1 | 413 CIDRs | Generated: 2026-03-02T18:49:15Z
+# Part 1/1 | 413 CIDRs | Generated: 2026-03-02T18:52:45Z
 # Source: MaxMind GeoLite2 | Aggregated from 656 -> 413 CIDRs
 2.57.152.0/22
 2.59.204.0/22

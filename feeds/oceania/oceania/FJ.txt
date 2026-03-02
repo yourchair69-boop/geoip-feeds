@@ -1,5 +1,5 @@
 # GeoIP Feed: Fiji (FJ)
-# Part 1/1 | 38 CIDRs | Generated: 2026-03-02T18:49:13Z
+# Part 1/1 | 38 CIDRs | Generated: 2026-03-02T18:52:43Z
 # Source: MaxMind GeoLite2 | Aggregated from 38 -> 38 CIDRs
 27.123.128.0/18
 45.112.224.0/22

@@ -1,5 +1,5 @@
 # GeoIP Feed: Czech Republic (CZ)
-# Part 1/1 | 1549 CIDRs | Generated: 2026-03-02T18:49:12Z
+# Part 1/1 | 1549 CIDRs | Generated: 2026-03-02T18:52:42Z
 # Source: MaxMind GeoLite2 | Aggregated from 3623 -> 1549 CIDRs
 2.59.220.0/22
 5.1.56.0/21

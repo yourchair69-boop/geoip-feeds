@@ -1,5 +1,5 @@
 # GeoIP Feed: Seychelles (SC)
-# Part 1/1 | 792 CIDRs | Generated: 2026-03-02T18:49:17Z
+# Part 1/1 | 792 CIDRs | Generated: 2026-03-02T18:52:47Z
 # Source: MaxMind GeoLite2 | Aggregated from 9921 -> 792 CIDRs
 2.56.10.0/24
 2.56.100.0/22

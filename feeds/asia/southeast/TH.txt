@@ -1,5 +1,5 @@
 # GeoIP Feed: Thailand (TH)
-# Part 1/1 | 661 CIDRs | Generated: 2026-03-02T18:49:17Z
+# Part 1/1 | 661 CIDRs | Generated: 2026-03-02T18:52:47Z
 # Source: MaxMind GeoLite2 | Aggregated from 749 -> 661 CIDRs
 1.0.128.0/17
 1.1.128.0/17

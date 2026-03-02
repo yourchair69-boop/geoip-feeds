@@ -1,5 +1,5 @@
 # GeoIP Feed: Vietnam (VN)
-# Part 1/1 | 1248 CIDRs | Generated: 2026-03-02T18:49:25Z
+# Part 1/1 | 1248 CIDRs | Generated: 2026-03-02T18:52:56Z
 # Source: MaxMind GeoLite2 | Aggregated from 1335 -> 1248 CIDRs
 1.52.0.0/14
 14.0.16.0/20

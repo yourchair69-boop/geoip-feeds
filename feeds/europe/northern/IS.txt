@@ -1,5 +1,5 @@
 # GeoIP Feed: Iceland (IS)
-# Part 1/1 | 157 CIDRs | Generated: 2026-03-02T18:49:15Z
+# Part 1/1 | 157 CIDRs | Generated: 2026-03-02T18:52:45Z
 # Source: MaxMind GeoLite2 | Aggregated from 213 -> 157 CIDRs
 5.23.64.0/19
 31.15.112.0/21

@@ -1,5 +1,5 @@
 # GeoIP Feed: Uganda (UG)
-# Part 1/1 | 103 CIDRs | Generated: 2026-03-02T18:49:17Z
+# Part 1/1 | 103 CIDRs | Generated: 2026-03-02T18:52:47Z
 # Source: MaxMind GeoLite2 | Aggregated from 105 -> 103 CIDRs
 41.75.160.0/19
 41.77.72.0/21

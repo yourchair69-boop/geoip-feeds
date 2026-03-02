@@ -1,5 +1,5 @@
 # GeoIP Feed: Belarus (BY)
-# Part 1/1 | 101 CIDRs | Generated: 2026-03-02T18:49:11Z
+# Part 1/1 | 101 CIDRs | Generated: 2026-03-02T18:52:41Z
 # Source: MaxMind GeoLite2 | Aggregated from 111 -> 101 CIDRs
 5.100.192.0/19
 31.24.88.0/21

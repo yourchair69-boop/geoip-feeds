@@ -1,5 +1,5 @@
 # GeoIP Feed: Congo (Republic) (CG)
-# Part 1/1 | 21 CIDRs | Generated: 2026-03-02T18:49:11Z
+# Part 1/1 | 21 CIDRs | Generated: 2026-03-02T18:52:41Z
 # Source: MaxMind GeoLite2 | Aggregated from 34 -> 21 CIDRs
 41.75.64.0/20
 102.64.116.0/22

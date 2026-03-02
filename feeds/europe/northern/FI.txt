@@ -1,5 +1,5 @@
 # GeoIP Feed: Finland (FI)
-# Part 1/1 | 1023 CIDRs | Generated: 2026-03-02T18:49:13Z
+# Part 1/1 | 1023 CIDRs | Generated: 2026-03-02T18:52:43Z
 # Source: MaxMind GeoLite2 | Aggregated from 1571 -> 1023 CIDRs
 2.58.88.0/22
 2.58.220.0/22

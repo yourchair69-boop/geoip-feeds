@@ -1,5 +1,5 @@
 # GeoIP Feed: Cyprus (CY)
-# Part 1/1 | 532 CIDRs | Generated: 2026-03-02T18:49:12Z
+# Part 1/1 | 532 CIDRs | Generated: 2026-03-02T18:52:42Z
 # Source: MaxMind GeoLite2 | Aggregated from 1132 -> 532 CIDRs
 2.56.116.0/22
 2.56.120.0/21

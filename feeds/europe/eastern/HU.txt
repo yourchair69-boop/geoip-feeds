@@ -1,5 +1,5 @@
 # GeoIP Feed: Hungary (HU)
-# Part 1/1 | 645 CIDRs | Generated: 2026-03-02T18:49:14Z
+# Part 1/1 | 645 CIDRs | Generated: 2026-03-02T18:52:44Z
 # Source: MaxMind GeoLite2 | Aggregated from 1088 -> 645 CIDRs
 2.58.168.0/22
 2.59.196.0/22

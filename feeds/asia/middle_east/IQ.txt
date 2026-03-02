@@ -1,5 +1,5 @@
 # GeoIP Feed: Iraq (IQ)
-# Part 1/1 | 317 CIDRs | Generated: 2026-03-02T18:49:15Z
+# Part 1/1 | 317 CIDRs | Generated: 2026-03-02T18:52:45Z
 # Source: MaxMind GeoLite2 | Aggregated from 375 -> 317 CIDRs
 5.1.104.0/21
 5.8.240.0/21

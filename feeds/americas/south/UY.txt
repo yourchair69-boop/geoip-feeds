@@ -1,5 +1,5 @@
 # GeoIP Feed: Uruguay (UY)
-# Part 1/1 | 70 CIDRs | Generated: 2026-03-02T18:49:25Z
+# Part 1/1 | 70 CIDRs | Generated: 2026-03-02T18:52:56Z
 # Source: MaxMind GeoLite2 | Aggregated from 70 -> 70 CIDRs
 45.6.248.0/21
 45.228.64.0/23

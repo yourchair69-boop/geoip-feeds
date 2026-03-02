@@ -1,5 +1,5 @@
 # GeoIP Feed: Colombia (CO)
-# Part 1/1 | 516 CIDRs | Generated: 2026-03-02T18:49:12Z
+# Part 1/1 | 516 CIDRs | Generated: 2026-03-02T18:52:42Z
 # Source: MaxMind GeoLite2 | Aggregated from 1134 -> 516 CIDRs
 24.152.56.0/24
 24.152.58.0/23

@@ -1,5 +1,5 @@
 # GeoIP Feed: Marshall Islands (MH)
-# Part 1/1 | 8 CIDRs | Generated: 2026-03-02T18:49:15Z
+# Part 1/1 | 8 CIDRs | Generated: 2026-03-02T18:52:45Z
 # Source: MaxMind GeoLite2 | Aggregated from 9 -> 8 CIDRs
 23.181.56.0/24
 81.30.106.0/24

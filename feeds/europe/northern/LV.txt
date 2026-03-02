@@ -1,5 +1,5 @@
 # GeoIP Feed: Latvia (LV)
-# Part 1/1 | 431 CIDRs | Generated: 2026-03-02T18:49:15Z
+# Part 1/1 | 431 CIDRs | Generated: 2026-03-02T18:52:45Z
 # Source: MaxMind GeoLite2 | Aggregated from 1025 -> 431 CIDRs
 2.58.16.0/22
 5.44.216.0/21

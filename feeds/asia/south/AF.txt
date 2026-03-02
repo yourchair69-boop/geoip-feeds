@@ -1,5 +1,5 @@
 # GeoIP Feed: Afghanistan (AF)
-# Part 1/1 | 127 CIDRs | Generated: 2026-03-02T18:49:10Z
+# Part 1/1 | 127 CIDRs | Generated: 2026-03-02T18:52:40Z
 # Source: MaxMind GeoLite2 | Aggregated from 134 -> 127 CIDRs
 23.88.192.0/19
 36.50.21.0/24

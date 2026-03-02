@@ -1,5 +1,5 @@
 # GeoIP Feed: Singapore (SG)
-# Part 1/1 | 1706 CIDRs | Generated: 2026-03-02T18:49:17Z
+# Part 1/1 | 1706 CIDRs | Generated: 2026-03-02T18:52:47Z
 # Source: MaxMind GeoLite2 | Aggregated from 5051 -> 1706 CIDRs
 1.21.224.0/19
 1.32.128.0/17

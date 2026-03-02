@@ -1,5 +1,5 @@
 # GeoIP Feed: Anguilla (AI)
-# Part 1/1 | 9 CIDRs | Generated: 2026-03-02T18:49:10Z
+# Part 1/1 | 9 CIDRs | Generated: 2026-03-02T18:52:40Z
 # Source: MaxMind GeoLite2 | Aggregated from 26 -> 9 CIDRs
 104.192.92.0/22
 104.193.196.0/22

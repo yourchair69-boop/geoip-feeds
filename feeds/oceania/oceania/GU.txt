@@ -1,5 +1,5 @@
 # GeoIP Feed: Guam (GU)
-# Part 1/1 | 27 CIDRs | Generated: 2026-03-02T18:49:14Z
+# Part 1/1 | 27 CIDRs | Generated: 2026-03-02T18:52:44Z
 # Source: MaxMind GeoLite2 | Aggregated from 43 -> 27 CIDRs
 43.240.88.0/22
 43.247.60.0/22

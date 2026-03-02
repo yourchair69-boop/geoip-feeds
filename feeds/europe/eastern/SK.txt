@@ -1,5 +1,5 @@
 # GeoIP Feed: Slovakia (SK)
-# Part 1/1 | 413 CIDRs | Generated: 2026-03-02T18:49:17Z
+# Part 1/1 | 413 CIDRs | Generated: 2026-03-02T18:52:47Z
 # Source: MaxMind GeoLite2 | Aggregated from 515 -> 413 CIDRs
 2.57.64.0/22
 5.34.168.0/21

@@ -1,5 +1,5 @@
 # GeoIP Feed: Spain (ES)
-# Part 1/1 | 3428 CIDRs | Generated: 2026-03-02T18:49:12Z
+# Part 1/1 | 3428 CIDRs | Generated: 2026-03-02T18:52:43Z
 # Source: MaxMind GeoLite2 | Aggregated from 4877 -> 3428 CIDRs
 1.178.224.0/19
 2.56.64.0/22

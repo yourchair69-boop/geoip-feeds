@@ -1,5 +1,5 @@
 # GeoIP Feed: Somalia (SO)
-# Part 1/1 | 30 CIDRs | Generated: 2026-03-02T18:49:17Z
+# Part 1/1 | 30 CIDRs | Generated: 2026-03-02T18:52:47Z
 # Source: MaxMind GeoLite2 | Aggregated from 30 -> 30 CIDRs
 41.78.72.0/22
 41.79.196.0/22

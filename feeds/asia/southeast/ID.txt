@@ -1,5 +1,5 @@
 # GeoIP Feed: Indonesia (ID)
-# Part 1/1 | 4600 CIDRs | Generated: 2026-03-02T18:49:14Z
+# Part 1/1 | 4600 CIDRs | Generated: 2026-03-02T18:52:44Z
 # Source: MaxMind GeoLite2 | Aggregated from 4934 -> 4600 CIDRs
 9.154.0.0/16
 14.102.46.0/23

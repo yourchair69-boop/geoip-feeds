@@ -1,5 +1,5 @@
 # GeoIP Feed: Benin (BJ)
-# Part 1/1 | 36 CIDRs | Generated: 2026-03-02T18:49:11Z
+# Part 1/1 | 36 CIDRs | Generated: 2026-03-02T18:52:41Z
 # Source: MaxMind GeoLite2 | Aggregated from 36 -> 36 CIDRs
 41.74.0.0/20
 41.79.216.0/22

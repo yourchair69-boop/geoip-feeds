@@ -1,5 +1,5 @@
 # GeoIP Feed: Kuwait (KW)
-# Part 1/1 | 132 CIDRs | Generated: 2026-03-02T18:49:15Z
+# Part 1/1 | 132 CIDRs | Generated: 2026-03-02T18:52:45Z
 # Source: MaxMind GeoLite2 | Aggregated from 194 -> 132 CIDRs
 5.182.132.0/22
 31.203.0.0/16

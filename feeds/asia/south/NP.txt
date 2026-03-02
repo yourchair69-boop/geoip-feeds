@@ -1,5 +1,5 @@
 # GeoIP Feed: Nepal (NP)
-# Part 1/1 | 265 CIDRs | Generated: 2026-03-02T18:49:16Z
+# Part 1/1 | 265 CIDRs | Generated: 2026-03-02T18:52:46Z
 # Source: MaxMind GeoLite2 | Aggregated from 268 -> 265 CIDRs
 27.34.0.0/17
 27.111.16.0/20

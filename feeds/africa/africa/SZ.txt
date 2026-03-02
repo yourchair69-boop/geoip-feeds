@@ -1,5 +1,5 @@
 # GeoIP Feed: Eswatini (SZ)
-# Part 1/1 | 25 CIDRs | Generated: 2026-03-02T18:49:17Z
+# Part 1/1 | 25 CIDRs | Generated: 2026-03-02T18:52:47Z
 # Source: MaxMind GeoLite2 | Aggregated from 25 -> 25 CIDRs
 41.77.232.0/21
 41.84.224.0/19

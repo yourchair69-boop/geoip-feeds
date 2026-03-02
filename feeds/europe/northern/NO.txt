@@ -1,5 +1,5 @@
 # GeoIP Feed: Norway (NO)
-# Part 1/1 | 1241 CIDRs | Generated: 2026-03-02T18:49:16Z
+# Part 1/1 | 1241 CIDRs | Generated: 2026-03-02T18:52:46Z
 # Source: MaxMind GeoLite2 | Aggregated from 2096 -> 1241 CIDRs
 2.58.24.0/22
 2.148.0.0/14

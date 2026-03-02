@@ -1,5 +1,5 @@
 # GeoIP Feed: Ireland (IE)
-# Part 1/1 | 758 CIDRs | Generated: 2026-03-02T18:49:14Z
+# Part 1/1 | 758 CIDRs | Generated: 2026-03-02T18:52:45Z
 # Source: MaxMind GeoLite2 | Aggregated from 2796 -> 758 CIDRs
 2.57.24.0/22
 2.58.60.0/22

@@ -1,5 +1,5 @@
 # GeoIP Feed: Djibouti (DJ)
-# Part 1/1 | 8 CIDRs | Generated: 2026-03-02T18:49:12Z
+# Part 1/1 | 8 CIDRs | Generated: 2026-03-02T18:52:42Z
 # Source: MaxMind GeoLite2 | Aggregated from 8 -> 8 CIDRs
 41.189.224.0/19
 91.209.83.0/24

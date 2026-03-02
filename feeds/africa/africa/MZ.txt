@@ -1,5 +1,5 @@
 # GeoIP Feed: Mozambique (MZ)
-# Part 1/1 | 54 CIDRs | Generated: 2026-03-02T18:49:15Z
+# Part 1/1 | 54 CIDRs | Generated: 2026-03-02T18:52:45Z
 # Source: MaxMind GeoLite2 | Aggregated from 54 -> 54 CIDRs
 41.76.0.0/21
 41.76.144.0/21

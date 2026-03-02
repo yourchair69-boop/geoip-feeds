@@ -1,5 +1,5 @@
 # GeoIP Feed: Nicaragua (NI)
-# Part 1/1 | 49 CIDRs | Generated: 2026-03-02T18:49:15Z
+# Part 1/1 | 49 CIDRs | Generated: 2026-03-02T18:52:45Z
 # Source: MaxMind GeoLite2 | Aggregated from 49 -> 49 CIDRs
 45.5.216.0/22
 45.170.224.0/22

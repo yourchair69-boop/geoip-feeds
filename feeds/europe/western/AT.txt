@@ -1,5 +1,5 @@
 # GeoIP Feed: Austria (AT)
-# Part 1/1 | 1933 CIDRs | Generated: 2026-03-02T18:49:11Z
+# Part 1/1 | 1933 CIDRs | Generated: 2026-03-02T18:52:41Z
 # Source: MaxMind GeoLite2 | Aggregated from 3338 -> 1933 CIDRs
 2.56.160.0/22
 2.56.208.0/22

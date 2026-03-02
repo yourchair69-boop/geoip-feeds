@@ -1,5 +1,5 @@
 # GeoIP Feed: Netherlands (NL)
-# Part 1/1 | 5663 CIDRs | Generated: 2026-03-02T18:49:16Z
+# Part 1/1 | 5663 CIDRs | Generated: 2026-03-02T18:52:46Z
 # Source: MaxMind GeoLite2 | Aggregated from 15528 -> 5663 CIDRs
 2.16.0.0/13
 2.56.56.0/22

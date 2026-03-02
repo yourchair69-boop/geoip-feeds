@@ -1,5 +1,5 @@
 # GeoIP Feed: Chile (CL)
-# Part 1/1 | 646 CIDRs | Generated: 2026-03-02T18:49:12Z
+# Part 1/1 | 646 CIDRs | Generated: 2026-03-02T18:52:42Z
 # Source: MaxMind GeoLite2 | Aggregated from 819 -> 646 CIDRs
 45.4.0.0/22
 45.4.168.0/22

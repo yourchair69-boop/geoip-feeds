@@ -1,5 +1,5 @@
 # GeoIP Feed: Serbia (RS)
-# Part 1/1 | 383 CIDRs | Generated: 2026-03-02T18:49:16Z
+# Part 1/1 | 383 CIDRs | Generated: 2026-03-02T18:52:46Z
 # Source: MaxMind GeoLite2 | Aggregated from 632 -> 383 CIDRs
 5.22.160.0/19
 5.57.72.0/21

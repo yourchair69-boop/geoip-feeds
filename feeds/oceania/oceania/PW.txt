@@ -1,5 +1,5 @@
 # GeoIP Feed: Palau (PW)
-# Part 1/1 | 4 CIDRs | Generated: 2026-03-02T18:49:16Z
+# Part 1/1 | 4 CIDRs | Generated: 2026-03-02T18:52:46Z
 # Source: MaxMind GeoLite2 | Aggregated from 7 -> 4 CIDRs
 103.30.248.0/22
 103.159.28.0/23

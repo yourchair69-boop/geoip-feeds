@@ -1,5 +1,5 @@
 # GeoIP Feed: Canada (CA)
-# Part 1/1 | 6621 CIDRs | Generated: 2026-03-02T18:49:11Z
+# Part 1/1 | 6621 CIDRs | Generated: 2026-03-02T18:52:41Z
 # Source: MaxMind GeoLite2 | Aggregated from 11860 -> 6621 CIDRs
 2.59.21.0/24
 2.59.22.0/24

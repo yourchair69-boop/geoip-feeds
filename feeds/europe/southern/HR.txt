@@ -1,5 +1,5 @@
 # GeoIP Feed: Croatia (HR)
-# Part 1/1 | 259 CIDRs | Generated: 2026-03-02T18:49:14Z
+# Part 1/1 | 259 CIDRs | Generated: 2026-03-02T18:52:44Z
 # Source: MaxMind GeoLite2 | Aggregated from 297 -> 259 CIDRs
 5.39.128.0/19
 5.43.160.0/19

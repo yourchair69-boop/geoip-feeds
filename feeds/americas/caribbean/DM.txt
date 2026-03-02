@@ -1,5 +1,5 @@
 # GeoIP Feed: Dominica (DM)
-# Part 1/1 | 14 CIDRs | Generated: 2026-03-02T18:49:12Z
+# Part 1/1 | 14 CIDRs | Generated: 2026-03-02T18:52:42Z
 # Source: MaxMind GeoLite2 | Aggregated from 27 -> 14 CIDRs
 23.186.240.0/24
 45.9.148.0/22

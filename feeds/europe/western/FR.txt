@@ -1,5 +1,5 @@
 # GeoIP Feed: France (FR)
-# Part 1/1 | 4226 CIDRs | Generated: 2026-03-02T18:49:13Z
+# Part 1/1 | 4226 CIDRs | Generated: 2026-03-02T18:52:43Z
 # Source: MaxMind GeoLite2 | Aggregated from 25639 -> 4226 CIDRs
 1.179.112.0/20
 2.3.0.0/16

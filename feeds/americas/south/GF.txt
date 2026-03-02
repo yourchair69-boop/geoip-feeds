@@ -1,5 +1,5 @@
 # GeoIP Feed: French Guiana (GF)
-# Part 1/1 | 6 CIDRs | Generated: 2026-03-02T18:49:14Z
+# Part 1/1 | 6 CIDRs | Generated: 2026-03-02T18:52:44Z
 # Source: MaxMind GeoLite2 | Aggregated from 6 -> 6 CIDRs
 45.169.164.0/22
 128.201.88.0/22

@@ -1,5 +1,5 @@
 # GeoIP Feed: Saint Kitts and Nevis (KN)
-# Part 1/1 | 16 CIDRs | Generated: 2026-03-02T18:49:15Z
+# Part 1/1 | 16 CIDRs | Generated: 2026-03-02T18:52:45Z
 # Source: MaxMind GeoLite2 | Aggregated from 16 -> 16 CIDRs
 23.131.208.0/24
 23.137.40.0/24
