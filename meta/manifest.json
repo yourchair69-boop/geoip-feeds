@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-03-02T18:52:56Z",
+  "last_updated": "2026-03-02T19:11:23Z",
   "source": "MaxMind GeoLite2",
-  "total_countries": 237,
-  "total_files": 238,
+  "total_countries": 249,
+  "total_files": 250,
   "raw_url_base": "https://raw.githubusercontent.com/YOUR_USER/YOUR_REPO/main/",
   "countries": {
     "AD": {
@@ -12,8 +12,8 @@
       "files": [
         "feeds/europe/southern/AD.txt"
       ],
-      "raw_cidrs": 38,
-      "total_cidrs": 25,
+      "raw_cidrs": 232,
+      "total_cidrs": 232,
       "chunks": 1
     },
     "AE": {
@@ -23,8 +23,8 @@
       "files": [
         "feeds/asia/middle_east/AE.txt"
       ],
-      "raw_cidrs": 5565,
-      "total_cidrs": 1131,
+      "raw_cidrs": 3156,
+      "total_cidrs": 3156,
       "chunks": 1
     },
     "AF": {
@@ -34,8 +34,8 @@
       "files": [
         "feeds/asia/south/AF.txt"
       ],
-      "raw_cidrs": 134,
-      "total_cidrs": 127,
+      "raw_cidrs": 230,
+      "total_cidrs": 230,
       "chunks": 1
     },
     "AG": {
@@ -45,8 +45,8 @@
       "files": [
         "feeds/americas/caribbean/AG.txt"
       ],
-      "raw_cidrs": 218,
-      "total_cidrs": 42,
+      "raw_cidrs": 124,
+      "total_cidrs": 124,
       "chunks": 1
     },
     "AI": {
@@ -56,8 +56,8 @@
       "files": [
         "feeds/americas/caribbean/AI.txt"
       ],
-      "raw_cidrs": 26,
-      "total_cidrs": 9,
+      "raw_cidrs": 75,
+      "total_cidrs": 75,
       "chunks": 1
     },
     "AL": {
@@ -67,8 +67,8 @@
       "files": [
         "feeds/europe/southern/AL.txt"
       ],
-      "raw_cidrs": 330,
-      "total_cidrs": 230,
+      "raw_cidrs": 400,
+      "total_cidrs": 400,
       "chunks": 1
     },
     "AM": {
@@ -78,8 +78,8 @@
       "files": [
         "feeds/asia/middle_east/AM.txt"
       ],
-      "raw_cidrs": 280,
-      "total_cidrs": 183,
+      "raw_cidrs": 322,
+      "total_cidrs": 322,
       "chunks": 1
     },
     "AO": {
@@ -89,8 +89,19 @@
       "files": [
         "feeds/africa/africa/AO.txt"
       ],
-      "raw_cidrs": 355,
-      "total_cidrs": 141,
+      "raw_cidrs": 395,
+      "total_cidrs": 395,
+      "chunks": 1
+    },
+    "AQ": {
+      "name": "Antarctica",
+      "continent": "oceania",
+      "subregion": "oceania",
+      "files": [
+        "feeds/oceania/oceania/AQ.txt"
+      ],
+      "raw_cidrs": 50,
+      "total_cidrs": 50,
       "chunks": 1
     },
     "AR": {
@@ -100,8 +111,8 @@
       "files": [
         "feeds/americas/south/AR.txt"
       ],
-      "raw_cidrs": 3070,
-      "total_cidrs": 1610,
+      "raw_cidrs": 3467,
+      "total_cidrs": 3465,
       "chunks": 1
     },
     "AS": {
@@ -111,8 +122,8 @@
       "files": [
         "feeds/oceania/oceania/AS.txt"
       ],
-      "raw_cidrs": 2,
-      "total_cidrs": 2,
+      "raw_cidrs": 74,
+      "total_cidrs": 74,
       "chunks": 1
     },
     "AT": {
@@ -122,8 +133,8 @@
       "files": [
         "feeds/europe/western/AT.txt"
       ],
-      "raw_cidrs": 3338,
-      "total_cidrs": 1933,
+      "raw_cidrs": 4715,
+      "total_cidrs": 4703,
       "chunks": 1
     },
     "AU": {
@@ -133,8 +144,8 @@
       "files": [
         "feeds/oceania/oceania/AU.txt"
       ],
-      "raw_cidrs": 7126,
-      "total_cidrs": 5717,
+      "raw_cidrs": 11343,
+      "total_cidrs": 11264,
       "chunks": 1
     },
     "AW": {
@@ -144,8 +155,8 @@
       "files": [
         "feeds/americas/caribbean/AW.txt"
       ],
-      "raw_cidrs": 35,
-      "total_cidrs": 12,
+      "raw_cidrs": 89,
+      "total_cidrs": 89,
       "chunks": 1
     },
     "AX": {
@@ -155,8 +166,8 @@
       "files": [
         "feeds/europe/northern/AX.txt"
       ],
-      "raw_cidrs": 3,
-      "total_cidrs": 3,
+      "raw_cidrs": 70,
+      "total_cidrs": 70,
       "chunks": 1
     },
     "AZ": {
@@ -166,8 +177,8 @@
       "files": [
         "feeds/asia/middle_east/AZ.txt"
       ],
-      "raw_cidrs": 241,
-      "total_cidrs": 180,
+      "raw_cidrs": 455,
+      "total_cidrs": 451,
       "chunks": 1
     },
     "BA": {
@@ -177,8 +188,8 @@
       "files": [
         "feeds/europe/southern/BA.txt"
       ],
-      "raw_cidrs": 174,
-      "total_cidrs": 157,
+      "raw_cidrs": 300,
+      "total_cidrs": 300,
       "chunks": 1
     },
     "BB": {
@@ -188,8 +199,8 @@
       "files": [
         "feeds/americas/caribbean/BB.txt"
       ],
-      "raw_cidrs": 201,
-      "total_cidrs": 30,
+      "raw_cidrs": 197,
+      "total_cidrs": 197,
       "chunks": 1
     },
     "BD": {
@@ -199,8 +210,8 @@
       "files": [
         "feeds/asia/south/BD.txt"
       ],
-      "raw_cidrs": 2221,
-      "total_cidrs": 2100,
+      "raw_cidrs": 2589,
+      "total_cidrs": 2584,
       "chunks": 1
     },
     "BE": {
@@ -210,8 +221,8 @@
       "files": [
         "feeds/europe/western/BE.txt"
       ],
-      "raw_cidrs": 1564,
-      "total_cidrs": 914,
+      "raw_cidrs": 5561,
+      "total_cidrs": 5561,
       "chunks": 1
     },
     "BF": {
@@ -221,8 +232,8 @@
       "files": [
         "feeds/africa/africa/BF.txt"
       ],
-      "raw_cidrs": 67,
-      "total_cidrs": 62,
+      "raw_cidrs": 137,
+      "total_cidrs": 137,
       "chunks": 1
     },
     "BG": {
@@ -232,8 +243,8 @@
       "files": [
         "feeds/europe/eastern/BG.txt"
       ],
-      "raw_cidrs": 2248,
-      "total_cidrs": 1348,
+      "raw_cidrs": 2331,
+      "total_cidrs": 2322,
       "chunks": 1
     },
     "BH": {
@@ -243,8 +254,8 @@
       "files": [
         "feeds/asia/middle_east/BH.txt"
       ],
-      "raw_cidrs": 56,
-      "total_cidrs": 56,
+      "raw_cidrs": 265,
+      "total_cidrs": 265,
       "chunks": 1
     },
     "BI": {
@@ -254,8 +265,8 @@
       "files": [
         "feeds/africa/africa/BI.txt"
       ],
-      "raw_cidrs": 13,
-      "total_cidrs": 13,
+      "raw_cidrs": 71,
+      "total_cidrs": 71,
       "chunks": 1
     },
     "BJ": {
@@ -265,8 +276,8 @@
       "files": [
         "feeds/africa/africa/BJ.txt"
       ],
-      "raw_cidrs": 36,
-      "total_cidrs": 36,
+      "raw_cidrs": 99,
+      "total_cidrs": 99,
       "chunks": 1
     },
     "BL": {
@@ -276,8 +287,8 @@
       "files": [
         "feeds/americas/caribbean/BL.txt"
       ],
-      "raw_cidrs": 3,
-      "total_cidrs": 3,
+      "raw_cidrs": 45,
+      "total_cidrs": 45,
       "chunks": 1
     },
     "BM": {
@@ -287,8 +298,8 @@
       "files": [
         "feeds/americas/caribbean/BM.txt"
       ],
-      "raw_cidrs": 53,
-      "total_cidrs": 48,
+      "raw_cidrs": 149,
+      "total_cidrs": 149,
       "chunks": 1
     },
     "BN": {
@@ -298,8 +309,8 @@
       "files": [
         "feeds/asia/southeast/BN.txt"
       ],
-      "raw_cidrs": 35,
-      "total_cidrs": 35,
+      "raw_cidrs": 120,
+      "total_cidrs": 120,
       "chunks": 1
     },
     "BO": {
@@ -309,8 +320,8 @@
       "files": [
         "feeds/americas/south/BO.txt"
       ],
-      "raw_cidrs": 102,
-      "total_cidrs": 102,
+      "raw_cidrs": 396,
+      "total_cidrs": 396,
       "chunks": 1
     },
     "BQ": {
@@ -320,8 +331,8 @@
       "files": [
         "feeds/americas/caribbean/BQ.txt"
       ],
-      "raw_cidrs": 16,
-      "total_cidrs": 12,
+      "raw_cidrs": 50,
+      "total_cidrs": 50,
       "chunks": 1
     },
     "BR": {
@@ -331,8 +342,8 @@
       "files": [
         "feeds/americas/south/BR.txt"
       ],
-      "raw_cidrs": 5500,
-      "total_cidrs": 4896,
+      "raw_cidrs": 11539,
+      "total_cidrs": 10815,
       "chunks": 1
     },
     "BS": {
@@ -342,8 +353,8 @@
       "files": [
         "feeds/americas/caribbean/BS.txt"
       ],
-      "raw_cidrs": 38,
-      "total_cidrs": 26,
+      "raw_cidrs": 162,
+      "total_cidrs": 162,
       "chunks": 1
     },
     "BT": {
@@ -353,8 +364,19 @@
       "files": [
         "feeds/asia/south/BT.txt"
       ],
-      "raw_cidrs": 43,
-      "total_cidrs": 43,
+      "raw_cidrs": 122,
+      "total_cidrs": 122,
+      "chunks": 1
+    },
+    "BV": {
+      "name": "Bouvet Island",
+      "continent": "africa",
+      "subregion": "africa",
+      "files": [
+        "feeds/africa/africa/BV.txt"
+      ],
+      "raw_cidrs": 16,
+      "total_cidrs": 16,
       "chunks": 1
     },
     "BW": {
@@ -364,8 +386,8 @@
       "files": [
         "feeds/africa/africa/BW.txt"
       ],
-      "raw_cidrs": 59,
-      "total_cidrs": 52,
+      "raw_cidrs": 146,
+      "total_cidrs": 146,
       "chunks": 1
     },
     "BY": {
@@ -375,8 +397,8 @@
       "files": [
         "feeds/europe/eastern/BY.txt"
       ],
-      "raw_cidrs": 111,
-      "total_cidrs": 101,
+      "raw_cidrs": 485,
+      "total_cidrs": 485,
       "chunks": 1
     },
     "BZ": {
@@ -386,8 +408,8 @@
       "files": [
         "feeds/americas/north/BZ.txt"
       ],
-      "raw_cidrs": 204,
-      "total_cidrs": 130,
+      "raw_cidrs": 183,
+      "total_cidrs": 183,
       "chunks": 1
     },
     "CA": {
@@ -397,8 +419,19 @@
       "files": [
         "feeds/americas/north/CA.txt"
       ],
-      "raw_cidrs": 11860,
-      "total_cidrs": 6621,
+      "raw_cidrs": 16752,
+      "total_cidrs": 16621,
+      "chunks": 1
+    },
+    "CC": {
+      "name": "Cocos Islands",
+      "continent": "oceania",
+      "subregion": "oceania",
+      "files": [
+        "feeds/oceania/oceania/CC.txt"
+      ],
+      "raw_cidrs": 22,
+      "total_cidrs": 22,
       "chunks": 1
     },
     "CD": {
@@ -408,8 +441,8 @@
       "files": [
         "feeds/africa/africa/CD.txt"
       ],
-      "raw_cidrs": 84,
-      "total_cidrs": 82,
+      "raw_cidrs": 235,
+      "total_cidrs": 235,
       "chunks": 1
     },
     "CF": {
@@ -419,8 +452,8 @@
       "files": [
         "feeds/africa/africa/CF.txt"
       ],
-      "raw_cidrs": 5,
-      "total_cidrs": 5,
+      "raw_cidrs": 60,
+      "total_cidrs": 60,
       "chunks": 1
     },
     "CG": {
@@ -430,8 +463,8 @@
       "files": [
         "feeds/africa/africa/CG.txt"
       ],
-      "raw_cidrs": 34,
-      "total_cidrs": 21,
+      "raw_cidrs": 94,
+      "total_cidrs": 94,
       "chunks": 1
     },
     "CH": {
@@ -441,8 +474,8 @@
       "files": [
         "feeds/europe/western/CH.txt"
       ],
-      "raw_cidrs": 8945,
-      "total_cidrs": 2687,
+      "raw_cidrs": 6457,
+      "total_cidrs": 6301,
       "chunks": 1
     },
     "CI": {
@@ -452,8 +485,8 @@
       "files": [
         "feeds/africa/africa/CI.txt"
       ],
-      "raw_cidrs": 260,
-      "total_cidrs": 231,
+      "raw_cidrs": 344,
+      "total_cidrs": 344,
       "chunks": 1
     },
     "CK": {
@@ -463,8 +496,8 @@
       "files": [
         "feeds/oceania/oceania/CK.txt"
       ],
-      "raw_cidrs": 2,
-      "total_cidrs": 2,
+      "raw_cidrs": 53,
+      "total_cidrs": 53,
       "chunks": 1
     },
     "CL": {
@@ -474,8 +507,8 @@
       "files": [
         "feeds/americas/south/CL.txt"
       ],
-      "raw_cidrs": 819,
-      "total_cidrs": 646,
+      "raw_cidrs": 1882,
+      "total_cidrs": 1882,
       "chunks": 1
     },
     "CM": {
@@ -485,8 +518,8 @@
       "files": [
         "feeds/africa/africa/CM.txt"
       ],
-      "raw_cidrs": 69,
-      "total_cidrs": 63,
+      "raw_cidrs": 182,
+      "total_cidrs": 182,
       "chunks": 1
     },
     "CN": {
@@ -496,8 +529,8 @@
       "files": [
         "feeds/asia/east/CN.txt"
       ],
-      "raw_cidrs": 7307,
-      "total_cidrs": 5535,
+      "raw_cidrs": 7746,
+      "total_cidrs": 7735,
       "chunks": 1
     },
     "CO": {
@@ -507,8 +540,8 @@
       "files": [
         "feeds/americas/south/CO.txt"
       ],
-      "raw_cidrs": 1134,
-      "total_cidrs": 516,
+      "raw_cidrs": 2222,
+      "total_cidrs": 2222,
       "chunks": 1
     },
     "CR": {
@@ -518,8 +551,8 @@
       "files": [
         "feeds/americas/north/CR.txt"
       ],
-      "raw_cidrs": 226,
-      "total_cidrs": 170,
+      "raw_cidrs": 592,
+      "total_cidrs": 592,
       "chunks": 1
     },
     "CU": {
@@ -529,8 +562,8 @@
       "files": [
         "feeds/americas/caribbean/CU.txt"
       ],
-      "raw_cidrs": 25,
-      "total_cidrs": 17,
+      "raw_cidrs": 94,
+      "total_cidrs": 94,
       "chunks": 1
     },
     "CV": {
@@ -540,8 +573,8 @@
       "files": [
         "feeds/africa/africa/CV.txt"
       ],
-      "raw_cidrs": 23,
-      "total_cidrs": 23,
+      "raw_cidrs": 98,
+      "total_cidrs": 98,
       "chunks": 1
     },
     "CW": {
@@ -551,8 +584,19 @@
       "files": [
         "feeds/americas/caribbean/CW.txt"
       ],
-      "raw_cidrs": 79,
-      "total_cidrs": 40,
+      "raw_cidrs": 107,
+      "total_cidrs": 107,
+      "chunks": 1
+    },
+    "CX": {
+      "name": "Christmas Island",
+      "continent": "oceania",
+      "subregion": "oceania",
+      "files": [
+        "feeds/oceania/oceania/CX.txt"
+      ],
+      "raw_cidrs": 21,
+      "total_cidrs": 21,
       "chunks": 1
     },
     "CY": {
@@ -562,8 +606,8 @@
       "files": [
         "feeds/asia/middle_east/CY.txt"
       ],
-      "raw_cidrs": 1132,
-      "total_cidrs": 532,
+      "raw_cidrs": 794,
+      "total_cidrs": 794,
       "chunks": 1
     },
     "CZ": {
@@ -573,8 +617,8 @@
       "files": [
         "feeds/europe/eastern/CZ.txt"
       ],
-      "raw_cidrs": 3623,
-      "total_cidrs": 1549,
+      "raw_cidrs": 3551,
+      "total_cidrs": 3550,
       "chunks": 1
     },
     "DE": {
@@ -584,8 +628,8 @@
       "files": [
         "feeds/europe/western/DE.txt"
       ],
-      "raw_cidrs": 16363,
-      "total_cidrs": 8697,
+      "raw_cidrs": 28037,
+      "total_cidrs": 27936,
       "chunks": 1
     },
     "DJ": {
@@ -595,8 +639,8 @@
       "files": [
         "feeds/africa/africa/DJ.txt"
       ],
-      "raw_cidrs": 8,
-      "total_cidrs": 8,
+      "raw_cidrs": 76,
+      "total_cidrs": 76,
       "chunks": 1
     },
     "DK": {
@@ -606,8 +650,8 @@
       "files": [
         "feeds/europe/northern/DK.txt"
       ],
-      "raw_cidrs": 1856,
-      "total_cidrs": 1257,
+      "raw_cidrs": 3720,
+      "total_cidrs": 3715,
       "chunks": 1
     },
     "DM": {
@@ -617,8 +661,8 @@
       "files": [
         "feeds/americas/caribbean/DM.txt"
       ],
-      "raw_cidrs": 27,
-      "total_cidrs": 14,
+      "raw_cidrs": 106,
+      "total_cidrs": 106,
       "chunks": 1
     },
     "DO": {
@@ -628,8 +672,8 @@
       "files": [
         "feeds/americas/caribbean/DO.txt"
       ],
-      "raw_cidrs": 150,
-      "total_cidrs": 139,
+      "raw_cidrs": 590,
+      "total_cidrs": 590,
       "chunks": 1
     },
     "DZ": {
@@ -639,8 +683,8 @@
       "files": [
         "feeds/africa/africa/DZ.txt"
       ],
-      "raw_cidrs": 54,
-      "total_cidrs": 34,
+      "raw_cidrs": 226,
+      "total_cidrs": 226,
       "chunks": 1
     },
     "EC": {
@@ -650,8 +694,8 @@
       "files": [
         "feeds/americas/south/EC.txt"
       ],
-      "raw_cidrs": 354,
-      "total_cidrs": 310,
+      "raw_cidrs": 756,
+      "total_cidrs": 756,
       "chunks": 1
     },
     "EE": {
@@ -661,8 +705,8 @@
       "files": [
         "feeds/europe/northern/EE.txt"
       ],
-      "raw_cidrs": 615,
-      "total_cidrs": 421,
+      "raw_cidrs": 1030,
+      "total_cidrs": 1030,
       "chunks": 1
     },
     "EG": {
@@ -672,8 +716,19 @@
       "files": [
         "feeds/africa/africa/EG.txt"
       ],
-      "raw_cidrs": 226,
-      "total_cidrs": 175,
+      "raw_cidrs": 726,
+      "total_cidrs": 726,
+      "chunks": 1
+    },
+    "EH": {
+      "name": "Western Sahara",
+      "continent": "africa",
+      "subregion": "africa",
+      "files": [
+        "feeds/africa/africa/EH.txt"
+      ],
+      "raw_cidrs": 19,
+      "total_cidrs": 19,
       "chunks": 1
     },
     "ER": {
@@ -683,8 +738,8 @@
       "files": [
         "feeds/africa/africa/ER.txt"
       ],
-      "raw_cidrs": 1,
-      "total_cidrs": 1,
+      "raw_cidrs": 67,
+      "total_cidrs": 67,
       "chunks": 1
     },
     "ES": {
@@ -694,8 +749,8 @@
       "files": [
         "feeds/europe/western/ES.txt"
       ],
-      "raw_cidrs": 4877,
-      "total_cidrs": 3428,
+      "raw_cidrs": 11215,
+      "total_cidrs": 11208,
       "chunks": 1
     },
     "ET": {
@@ -705,8 +760,8 @@
       "files": [
         "feeds/africa/africa/ET.txt"
       ],
-      "raw_cidrs": 27,
-      "total_cidrs": 17,
+      "raw_cidrs": 102,
+      "total_cidrs": 102,
       "chunks": 1
     },
     "FI": {
@@ -716,8 +771,8 @@
       "files": [
         "feeds/europe/northern/FI.txt"
       ],
-      "raw_cidrs": 1571,
-      "total_cidrs": 1023,
+      "raw_cidrs": 3321,
+      "total_cidrs": 3319,
       "chunks": 1
     },
     "FJ": {
@@ -727,8 +782,8 @@
       "files": [
         "feeds/oceania/oceania/FJ.txt"
       ],
-      "raw_cidrs": 38,
-      "total_cidrs": 38,
+      "raw_cidrs": 129,
+      "total_cidrs": 129,
       "chunks": 1
     },
     "FK": {
@@ -738,8 +793,8 @@
       "files": [
         "feeds/americas/south/FK.txt"
       ],
-      "raw_cidrs": 11,
-      "total_cidrs": 7,
+      "raw_cidrs": 45,
+      "total_cidrs": 45,
       "chunks": 1
     },
     "FM": {
@@ -749,8 +804,8 @@
       "files": [
         "feeds/oceania/oceania/FM.txt"
       ],
-      "raw_cidrs": 5,
-      "total_cidrs": 5,
+      "raw_cidrs": 80,
+      "total_cidrs": 80,
       "chunks": 1
     },
     "FO": {
@@ -760,8 +815,8 @@
       "files": [
         "feeds/europe/northern/FO.txt"
       ],
-      "raw_cidrs": 14,
-      "total_cidrs": 14,
+      "raw_cidrs": 60,
+      "total_cidrs": 60,
       "chunks": 1
     },
     "FR": {
@@ -771,8 +826,8 @@
       "files": [
         "feeds/europe/western/FR.txt"
       ],
-      "raw_cidrs": 25639,
-      "total_cidrs": 4226,
+      "raw_cidrs": 31744,
+      "total_cidrs": 31719,
       "chunks": 1
     },
     "GA": {
@@ -782,8 +837,8 @@
       "files": [
         "feeds/africa/africa/GA.txt"
       ],
-      "raw_cidrs": 29,
-      "total_cidrs": 25,
+      "raw_cidrs": 90,
+      "total_cidrs": 90,
       "chunks": 1
     },
     "GB": {
@@ -793,8 +848,8 @@
       "files": [
         "feeds/europe/western/GB.txt"
       ],
-      "raw_cidrs": 38786,
-      "total_cidrs": 8301,
+      "raw_cidrs": 33936,
+      "total_cidrs": 33761,
       "chunks": 1
     },
     "GD": {
@@ -804,8 +859,8 @@
       "files": [
         "feeds/americas/caribbean/GD.txt"
       ],
-      "raw_cidrs": 15,
-      "total_cidrs": 15,
+      "raw_cidrs": 114,
+      "total_cidrs": 114,
       "chunks": 1
     },
     "GE": {
@@ -815,8 +870,8 @@
       "files": [
         "feeds/asia/middle_east/GE.txt"
       ],
-      "raw_cidrs": 394,
-      "total_cidrs": 314,
+      "raw_cidrs": 450,
+      "total_cidrs": 449,
       "chunks": 1
     },
     "GF": {
@@ -826,8 +881,8 @@
       "files": [
         "feeds/americas/south/GF.txt"
       ],
-      "raw_cidrs": 6,
-      "total_cidrs": 6,
+      "raw_cidrs": 112,
+      "total_cidrs": 112,
       "chunks": 1
     },
     "GG": {
@@ -837,8 +892,8 @@
       "files": [
         "feeds/europe/western/GG.txt"
       ],
-      "raw_cidrs": 41,
-      "total_cidrs": 22,
+      "raw_cidrs": 110,
+      "total_cidrs": 110,
       "chunks": 1
     },
     "GH": {
@@ -848,8 +903,8 @@
       "files": [
         "feeds/africa/africa/GH.txt"
       ],
-      "raw_cidrs": 160,
-      "total_cidrs": 147,
+      "raw_cidrs": 337,
+      "total_cidrs": 337,
       "chunks": 1
     },
     "GI": {
@@ -859,8 +914,8 @@
       "files": [
         "feeds/europe/southern/GI.txt"
       ],
-      "raw_cidrs": 99,
-      "total_cidrs": 71,
+      "raw_cidrs": 154,
+      "total_cidrs": 154,
       "chunks": 1
     },
     "GL": {
@@ -870,8 +925,8 @@
       "files": [
         "feeds/americas/north/GL.txt"
       ],
-      "raw_cidrs": 25,
-      "total_cidrs": 25,
+      "raw_cidrs": 113,
+      "total_cidrs": 113,
       "chunks": 1
     },
     "GM": {
@@ -881,8 +936,8 @@
       "files": [
         "feeds/africa/africa/GM.txt"
       ],
-      "raw_cidrs": 24,
-      "total_cidrs": 24,
+      "raw_cidrs": 88,
+      "total_cidrs": 88,
       "chunks": 1
     },
     "GN": {
@@ -892,8 +947,8 @@
       "files": [
         "feeds/africa/africa/GN.txt"
       ],
-      "raw_cidrs": 25,
-      "total_cidrs": 25,
+      "raw_cidrs": 87,
+      "total_cidrs": 87,
       "chunks": 1
     },
     "GP": {
@@ -903,8 +958,8 @@
       "files": [
         "feeds/americas/caribbean/GP.txt"
       ],
-      "raw_cidrs": 49,
-      "total_cidrs": 16,
+      "raw_cidrs": 261,
+      "total_cidrs": 261,
       "chunks": 1
     },
     "GQ": {
@@ -914,8 +969,8 @@
       "files": [
         "feeds/africa/africa/GQ.txt"
       ],
-      "raw_cidrs": 10,
-      "total_cidrs": 10,
+      "raw_cidrs": 71,
+      "total_cidrs": 71,
       "chunks": 1
     },
     "GR": {
@@ -925,8 +980,19 @@
       "files": [
         "feeds/europe/southern/GR.txt"
       ],
-      "raw_cidrs": 577,
-      "total_cidrs": 438,
+      "raw_cidrs": 1528,
+      "total_cidrs": 1525,
+      "chunks": 1
+    },
+    "GS": {
+      "name": "South Georgia",
+      "continent": "americas",
+      "subregion": "south",
+      "files": [
+        "feeds/americas/south/GS.txt"
+      ],
+      "raw_cidrs": 15,
+      "total_cidrs": 15,
       "chunks": 1
     },
     "GT": {
@@ -936,8 +1002,8 @@
       "files": [
         "feeds/americas/north/GT.txt"
       ],
-      "raw_cidrs": 244,
-      "total_cidrs": 136,
+      "raw_cidrs": 496,
+      "total_cidrs": 496,
       "chunks": 1
     },
     "GU": {
@@ -947,8 +1013,8 @@
       "files": [
         "feeds/oceania/oceania/GU.txt"
       ],
-      "raw_cidrs": 43,
-      "total_cidrs": 27,
+      "raw_cidrs": 170,
+      "total_cidrs": 170,
       "chunks": 1
     },
     "GW": {
@@ -958,8 +1024,8 @@
       "files": [
         "feeds/africa/africa/GW.txt"
       ],
-      "raw_cidrs": 3,
-      "total_cidrs": 3,
+      "raw_cidrs": 64,
+      "total_cidrs": 64,
       "chunks": 1
     },
     "GY": {
@@ -969,8 +1035,8 @@
       "files": [
         "feeds/americas/south/GY.txt"
       ],
-      "raw_cidrs": 13,
-      "total_cidrs": 13,
+      "raw_cidrs": 76,
+      "total_cidrs": 76,
       "chunks": 1
     },
     "HK": {
@@ -980,8 +1046,19 @@
       "files": [
         "feeds/asia/east/HK.txt"
       ],
-      "raw_cidrs": 6964,
-      "total_cidrs": 2975,
+      "raw_cidrs": 10177,
+      "total_cidrs": 10157,
+      "chunks": 1
+    },
+    "HM": {
+      "name": "Heard Island",
+      "continent": "oceania",
+      "subregion": "oceania",
+      "files": [
+        "feeds/oceania/oceania/HM.txt"
+      ],
+      "raw_cidrs": 16,
+      "total_cidrs": 16,
       "chunks": 1
     },
     "HN": {
@@ -991,8 +1068,8 @@
       "files": [
         "feeds/americas/north/HN.txt"
       ],
-      "raw_cidrs": 432,
-      "total_cidrs": 187,
+      "raw_cidrs": 352,
+      "total_cidrs": 352,
       "chunks": 1
     },
     "HR": {
@@ -1002,8 +1079,8 @@
       "files": [
         "feeds/europe/southern/HR.txt"
       ],
-      "raw_cidrs": 297,
-      "total_cidrs": 259,
+      "raw_cidrs": 813,
+      "total_cidrs": 813,
       "chunks": 1
     },
     "HT": {
@@ -1013,8 +1090,8 @@
       "files": [
         "feeds/americas/caribbean/HT.txt"
       ],
-      "raw_cidrs": 23,
-      "total_cidrs": 21,
+      "raw_cidrs": 103,
+      "total_cidrs": 103,
       "chunks": 1
     },
     "HU": {
@@ -1024,8 +1101,8 @@
       "files": [
         "feeds/europe/eastern/HU.txt"
       ],
-      "raw_cidrs": 1088,
-      "total_cidrs": 645,
+      "raw_cidrs": 1810,
+      "total_cidrs": 1809,
       "chunks": 1
     },
     "ID": {
@@ -1035,8 +1112,8 @@
       "files": [
         "feeds/asia/southeast/ID.txt"
       ],
-      "raw_cidrs": 4934,
-      "total_cidrs": 4600,
+      "raw_cidrs": 6390,
+      "total_cidrs": 6369,
       "chunks": 1
     },
     "IE": {
@@ -1046,8 +1123,8 @@
       "files": [
         "feeds/europe/western/IE.txt"
       ],
-      "raw_cidrs": 2796,
-      "total_cidrs": 758,
+      "raw_cidrs": 5181,
+      "total_cidrs": 5180,
       "chunks": 1
     },
     "IL": {
@@ -1057,8 +1134,8 @@
       "files": [
         "feeds/asia/middle_east/IL.txt"
       ],
-      "raw_cidrs": 1595,
-      "total_cidrs": 771,
+      "raw_cidrs": 2155,
+      "total_cidrs": 2152,
       "chunks": 1
     },
     "IM": {
@@ -1068,8 +1145,8 @@
       "files": [
         "feeds/europe/western/IM.txt"
       ],
-      "raw_cidrs": 144,
-      "total_cidrs": 72,
+      "raw_cidrs": 200,
+      "total_cidrs": 200,
       "chunks": 1
     },
     "IN": {
@@ -1079,8 +1156,8 @@
       "files": [
         "feeds/asia/south/IN.txt"
       ],
-      "raw_cidrs": 8499,
-      "total_cidrs": 7082,
+      "raw_cidrs": 12766,
+      "total_cidrs": 12740,
       "chunks": 1
     },
     "IO": {
@@ -1090,8 +1167,8 @@
       "files": [
         "feeds/asia/south/IO.txt"
       ],
-      "raw_cidrs": 2,
-      "total_cidrs": 2,
+      "raw_cidrs": 40,
+      "total_cidrs": 40,
       "chunks": 1
     },
     "IQ": {
@@ -1101,8 +1178,8 @@
       "files": [
         "feeds/asia/middle_east/IQ.txt"
       ],
-      "raw_cidrs": 375,
-      "total_cidrs": 317,
+      "raw_cidrs": 668,
+      "total_cidrs": 668,
       "chunks": 1
     },
     "IR": {
@@ -1112,8 +1189,8 @@
       "files": [
         "feeds/asia/middle_east/IR.txt"
       ],
-      "raw_cidrs": 2071,
-      "total_cidrs": 1743,
+      "raw_cidrs": 2028,
+      "total_cidrs": 2027,
       "chunks": 1
     },
     "IS": {
@@ -1123,8 +1200,8 @@
       "files": [
         "feeds/europe/northern/IS.txt"
       ],
-      "raw_cidrs": 213,
-      "total_cidrs": 157,
+      "raw_cidrs": 368,
+      "total_cidrs": 368,
       "chunks": 1
     },
     "IT": {
@@ -1134,8 +1211,8 @@
       "files": [
         "feeds/europe/southern/IT.txt"
       ],
-      "raw_cidrs": 4475,
-      "total_cidrs": 3325,
+      "raw_cidrs": 9499,
+      "total_cidrs": 9471,
       "chunks": 1
     },
     "JE": {
@@ -1145,8 +1222,8 @@
       "files": [
         "feeds/europe/western/JE.txt"
       ],
-      "raw_cidrs": 60,
-      "total_cidrs": 42,
+      "raw_cidrs": 122,
+      "total_cidrs": 122,
       "chunks": 1
     },
     "JM": {
@@ -1156,8 +1233,8 @@
       "files": [
         "feeds/americas/caribbean/JM.txt"
       ],
-      "raw_cidrs": 121,
-      "total_cidrs": 50,
+      "raw_cidrs": 231,
+      "total_cidrs": 231,
       "chunks": 1
     },
     "JO": {
@@ -1167,8 +1244,8 @@
       "files": [
         "feeds/asia/middle_east/JO.txt"
       ],
-      "raw_cidrs": 187,
-      "total_cidrs": 127,
+      "raw_cidrs": 433,
+      "total_cidrs": 433,
       "chunks": 1
     },
     "JP": {
@@ -1178,8 +1255,8 @@
       "files": [
         "feeds/asia/east/JP.txt"
       ],
-      "raw_cidrs": 5212,
-      "total_cidrs": 3255,
+      "raw_cidrs": 11993,
+      "total_cidrs": 11990,
       "chunks": 1
     },
     "KE": {
@@ -1189,8 +1266,8 @@
       "files": [
         "feeds/africa/africa/KE.txt"
       ],
-      "raw_cidrs": 436,
-      "total_cidrs": 339,
+      "raw_cidrs": 850,
+      "total_cidrs": 849,
       "chunks": 1
     },
     "KG": {
@@ -1200,8 +1277,8 @@
       "files": [
         "feeds/asia/central/KG.txt"
       ],
-      "raw_cidrs": 126,
-      "total_cidrs": 106,
+      "raw_cidrs": 220,
+      "total_cidrs": 220,
       "chunks": 1
     },
     "KH": {
@@ -1211,8 +1288,8 @@
       "files": [
         "feeds/asia/southeast/KH.txt"
       ],
-      "raw_cidrs": 298,
-      "total_cidrs": 274,
+      "raw_cidrs": 528,
+      "total_cidrs": 528,
       "chunks": 1
     },
     "KI": {
@@ -1222,8 +1299,8 @@
       "files": [
         "feeds/oceania/oceania/KI.txt"
       ],
-      "raw_cidrs": 5,
-      "total_cidrs": 5,
+      "raw_cidrs": 88,
+      "total_cidrs": 88,
       "chunks": 1
     },
     "KM": {
@@ -1233,8 +1310,8 @@
       "files": [
         "feeds/africa/africa/KM.txt"
       ],
-      "raw_cidrs": 5,
-      "total_cidrs": 5,
+      "raw_cidrs": 58,
+      "total_cidrs": 58,
       "chunks": 1
     },
     "KN": {
@@ -1244,8 +1321,8 @@
       "files": [
         "feeds/americas/caribbean/KN.txt"
       ],
-      "raw_cidrs": 16,
-      "total_cidrs": 16,
+      "raw_cidrs": 110,
+      "total_cidrs": 110,
       "chunks": 1
     },
     "KP": {
@@ -1255,8 +1332,8 @@
       "files": [
         "feeds/asia/east/KP.txt"
       ],
-      "raw_cidrs": 1,
-      "total_cidrs": 1,
+      "raw_cidrs": 14,
+      "total_cidrs": 14,
       "chunks": 1
     },
     "KR": {
@@ -1266,8 +1343,8 @@
       "files": [
         "feeds/asia/east/KR.txt"
       ],
-      "raw_cidrs": 1534,
-      "total_cidrs": 1181,
+      "raw_cidrs": 4019,
+      "total_cidrs": 4018,
       "chunks": 1
     },
     "KW": {
@@ -1277,8 +1354,8 @@
       "files": [
         "feeds/asia/middle_east/KW.txt"
       ],
-      "raw_cidrs": 194,
-      "total_cidrs": 132,
+      "raw_cidrs": 483,
+      "total_cidrs": 483,
       "chunks": 1
     },
     "KY": {
@@ -1288,8 +1365,8 @@
       "files": [
         "feeds/americas/caribbean/KY.txt"
       ],
-      "raw_cidrs": 59,
-      "total_cidrs": 42,
+      "raw_cidrs": 178,
+      "total_cidrs": 178,
       "chunks": 1
     },
     "KZ": {
@@ -1299,8 +1376,8 @@
       "files": [
         "feeds/asia/central/KZ.txt"
       ],
-      "raw_cidrs": 643,
-      "total_cidrs": 576,
+      "raw_cidrs": 1355,
+      "total_cidrs": 1354,
       "chunks": 1
     },
     "LA": {
@@ -1310,8 +1387,8 @@
       "files": [
         "feeds/asia/southeast/LA.txt"
       ],
-      "raw_cidrs": 73,
-      "total_cidrs": 61,
+      "raw_cidrs": 146,
+      "total_cidrs": 146,
       "chunks": 1
     },
     "LB": {
@@ -1321,8 +1398,8 @@
       "files": [
         "feeds/asia/middle_east/LB.txt"
       ],
-      "raw_cidrs": 253,
-      "total_cidrs": 226,
+      "raw_cidrs": 380,
+      "total_cidrs": 380,
       "chunks": 1
     },
     "LC": {
@@ -1332,8 +1409,8 @@
       "files": [
         "feeds/americas/caribbean/LC.txt"
       ],
-      "raw_cidrs": 35,
-      "total_cidrs": 21,
+      "raw_cidrs": 109,
+      "total_cidrs": 109,
       "chunks": 1
     },
     "LI": {
@@ -1343,8 +1420,8 @@
       "files": [
         "feeds/europe/western/LI.txt"
       ],
-      "raw_cidrs": 177,
-      "total_cidrs": 62,
+      "raw_cidrs": 382,
+      "total_cidrs": 382,
       "chunks": 1
     },
     "LK": {
@@ -1354,8 +1431,8 @@
       "files": [
         "feeds/asia/south/LK.txt"
       ],
-      "raw_cidrs": 86,
-      "total_cidrs": 69,
+      "raw_cidrs": 237,
+      "total_cidrs": 237,
       "chunks": 1
     },
     "LR": {
@@ -1365,8 +1442,8 @@
       "files": [
         "feeds/africa/africa/LR.txt"
       ],
-      "raw_cidrs": 31,
-      "total_cidrs": 29,
+      "raw_cidrs": 100,
+      "total_cidrs": 100,
       "chunks": 1
     },
     "LS": {
@@ -1376,8 +1453,8 @@
       "files": [
         "feeds/africa/africa/LS.txt"
       ],
-      "raw_cidrs": 20,
-      "total_cidrs": 20,
+      "raw_cidrs": 81,
+      "total_cidrs": 81,
       "chunks": 1
     },
     "LT": {
@@ -1387,8 +1464,8 @@
       "files": [
         "feeds/europe/northern/LT.txt"
       ],
-      "raw_cidrs": 2982,
-      "total_cidrs": 899,
+      "raw_cidrs": 1627,
+      "total_cidrs": 1626,
       "chunks": 1
     },
     "LU": {
@@ -1398,8 +1475,8 @@
       "files": [
         "feeds/europe/western/LU.txt"
       ],
-      "raw_cidrs": 1339,
-      "total_cidrs": 537,
+      "raw_cidrs": 1586,
+      "total_cidrs": 1586,
       "chunks": 1
     },
     "LV": {
@@ -1409,8 +1486,8 @@
       "files": [
         "feeds/europe/northern/LV.txt"
       ],
-      "raw_cidrs": 1025,
-      "total_cidrs": 431,
+      "raw_cidrs": 1178,
+      "total_cidrs": 1178,
       "chunks": 1
     },
     "LY": {
@@ -1420,8 +1497,8 @@
       "files": [
         "feeds/africa/africa/LY.txt"
       ],
-      "raw_cidrs": 69,
-      "total_cidrs": 69,
+      "raw_cidrs": 153,
+      "total_cidrs": 153,
       "chunks": 1
     },
     "MA": {
@@ -1431,8 +1508,8 @@
       "files": [
         "feeds/africa/africa/MA.txt"
       ],
-      "raw_cidrs": 292,
-      "total_cidrs": 77,
+      "raw_cidrs": 516,
+      "total_cidrs": 516,
       "chunks": 1
     },
     "MC": {
@@ -1442,8 +1519,8 @@
       "files": [
         "feeds/europe/western/MC.txt"
       ],
-      "raw_cidrs": 27,
-      "total_cidrs": 27,
+      "raw_cidrs": 247,
+      "total_cidrs": 247,
       "chunks": 1
     },
     "MD": {
@@ -1453,8 +1530,8 @@
       "files": [
         "feeds/europe/eastern/MD.txt"
       ],
-      "raw_cidrs": 656,
-      "total_cidrs": 413,
+      "raw_cidrs": 848,
+      "total_cidrs": 847,
       "chunks": 1
     },
     "ME": {
@@ -1464,8 +1541,8 @@
       "files": [
         "feeds/europe/southern/ME.txt"
       ],
-      "raw_cidrs": 70,
-      "total_cidrs": 48,
+      "raw_cidrs": 144,
+      "total_cidrs": 144,
       "chunks": 1
     },
     "MF": {
@@ -1475,8 +1552,8 @@
       "files": [
         "feeds/americas/caribbean/MF.txt"
       ],
-      "raw_cidrs": 7,
-      "total_cidrs": 7,
+      "raw_cidrs": 84,
+      "total_cidrs": 84,
       "chunks": 1
     },
     "MG": {
@@ -1486,8 +1563,8 @@
       "files": [
         "feeds/africa/africa/MG.txt"
       ],
-      "raw_cidrs": 41,
-      "total_cidrs": 27,
+      "raw_cidrs": 119,
+      "total_cidrs": 119,
       "chunks": 1
     },
     "MH": {
@@ -1497,8 +1574,8 @@
       "files": [
         "feeds/oceania/oceania/MH.txt"
       ],
-      "raw_cidrs": 9,
-      "total_cidrs": 8,
+      "raw_cidrs": 55,
+      "total_cidrs": 55,
       "chunks": 1
     },
     "MK": {
@@ -1508,8 +1585,8 @@
       "files": [
         "feeds/europe/southern/MK.txt"
       ],
-      "raw_cidrs": 106,
-      "total_cidrs": 105,
+      "raw_cidrs": 257,
+      "total_cidrs": 253,
       "chunks": 1
     },
     "ML": {
@@ -1519,8 +1596,8 @@
       "files": [
         "feeds/africa/africa/ML.txt"
       ],
-      "raw_cidrs": 27,
-      "total_cidrs": 27,
+      "raw_cidrs": 90,
+      "total_cidrs": 90,
       "chunks": 1
     },
     "MM": {
@@ -1530,8 +1607,8 @@
       "files": [
         "feeds/asia/southeast/MM.txt"
       ],
-      "raw_cidrs": 260,
-      "total_cidrs": 235,
+      "raw_cidrs": 438,
+      "total_cidrs": 438,
       "chunks": 1
     },
     "MN": {
@@ -1541,8 +1618,8 @@
       "files": [
         "feeds/asia/east/MN.txt"
       ],
-      "raw_cidrs": 156,
-      "total_cidrs": 131,
+      "raw_cidrs": 253,
+      "total_cidrs": 253,
       "chunks": 1
     },
     "MO": {
@@ -1552,8 +1629,8 @@
       "files": [
         "feeds/asia/east/MO.txt"
       ],
-      "raw_cidrs": 54,
-      "total_cidrs": 31,
+      "raw_cidrs": 122,
+      "total_cidrs": 122,
       "chunks": 1
     },
     "MP": {
@@ -1563,8 +1640,8 @@
       "files": [
         "feeds/oceania/oceania/MP.txt"
       ],
-      "raw_cidrs": 21,
-      "total_cidrs": 5,
+      "raw_cidrs": 49,
+      "total_cidrs": 49,
       "chunks": 1
     },
     "MQ": {
@@ -1574,8 +1651,8 @@
       "files": [
         "feeds/americas/caribbean/MQ.txt"
       ],
-      "raw_cidrs": 194,
-      "total_cidrs": 21,
+      "raw_cidrs": 190,
+      "total_cidrs": 190,
       "chunks": 1
     },
     "MR": {
@@ -1585,8 +1662,8 @@
       "files": [
         "feeds/africa/africa/MR.txt"
       ],
-      "raw_cidrs": 17,
-      "total_cidrs": 17,
+      "raw_cidrs": 87,
+      "total_cidrs": 87,
       "chunks": 1
     },
     "MS": {
@@ -1596,8 +1673,8 @@
       "files": [
         "feeds/americas/caribbean/MS.txt"
       ],
-      "raw_cidrs": 2,
-      "total_cidrs": 2,
+      "raw_cidrs": 44,
+      "total_cidrs": 44,
       "chunks": 1
     },
     "MT": {
@@ -1607,8 +1684,8 @@
       "files": [
         "feeds/europe/southern/MT.txt"
       ],
-      "raw_cidrs": 205,
-      "total_cidrs": 137,
+      "raw_cidrs": 324,
+      "total_cidrs": 324,
       "chunks": 1
     },
     "MU": {
@@ -1618,8 +1695,8 @@
       "files": [
         "feeds/africa/africa/MU.txt"
       ],
-      "raw_cidrs": 477,
-      "total_cidrs": 104,
+      "raw_cidrs": 349,
+      "total_cidrs": 349,
       "chunks": 1
     },
     "MV": {
@@ -1629,8 +1706,8 @@
       "files": [
         "feeds/asia/south/MV.txt"
       ],
-      "raw_cidrs": 44,
-      "total_cidrs": 44,
+      "raw_cidrs": 141,
+      "total_cidrs": 141,
       "chunks": 1
     },
     "MW": {
@@ -1640,8 +1717,8 @@
       "files": [
         "feeds/africa/africa/MW.txt"
       ],
-      "raw_cidrs": 58,
-      "total_cidrs": 50,
+      "raw_cidrs": 130,
+      "total_cidrs": 130,
       "chunks": 1
     },
     "MX": {
@@ -1651,8 +1728,8 @@
       "files": [
         "feeds/americas/north/MX.txt"
       ],
-      "raw_cidrs": 927,
-      "total_cidrs": 794,
+      "raw_cidrs": 4179,
+      "total_cidrs": 4175,
       "chunks": 1
     },
     "MY": {
@@ -1662,8 +1739,8 @@
       "files": [
         "feeds/asia/southeast/MY.txt"
       ],
-      "raw_cidrs": 904,
-      "total_cidrs": 782,
+      "raw_cidrs": 2471,
+      "total_cidrs": 2471,
       "chunks": 1
     },
     "MZ": {
@@ -1673,8 +1750,8 @@
       "files": [
         "feeds/africa/africa/MZ.txt"
       ],
-      "raw_cidrs": 54,
-      "total_cidrs": 54,
+      "raw_cidrs": 164,
+      "total_cidrs": 164,
       "chunks": 1
     },
     "NA": {
@@ -1684,8 +1761,8 @@
       "files": [
         "feeds/africa/africa/NA.txt"
       ],
-      "raw_cidrs": 119,
-      "total_cidrs": 43,
+      "raw_cidrs": 144,
+      "total_cidrs": 144,
       "chunks": 1
     },
     "NC": {
@@ -1695,8 +1772,8 @@
       "files": [
         "feeds/oceania/oceania/NC.txt"
       ],
-      "raw_cidrs": 55,
-      "total_cidrs": 42,
+      "raw_cidrs": 100,
+      "total_cidrs": 100,
       "chunks": 1
     },
     "NE": {
@@ -1706,8 +1783,8 @@
       "files": [
         "feeds/africa/africa/NE.txt"
       ],
-      "raw_cidrs": 12,
-      "total_cidrs": 12,
+      "raw_cidrs": 68,
+      "total_cidrs": 68,
       "chunks": 1
     },
     "NF": {
@@ -1717,8 +1794,8 @@
       "files": [
         "feeds/oceania/oceania/NF.txt"
       ],
-      "raw_cidrs": 2,
-      "total_cidrs": 2,
+      "raw_cidrs": 50,
+      "total_cidrs": 50,
       "chunks": 1
     },
     "NG": {
@@ -1728,8 +1805,8 @@
       "files": [
         "feeds/africa/africa/NG.txt"
       ],
-      "raw_cidrs": 553,
-      "total_cidrs": 383,
+      "raw_cidrs": 1075,
+      "total_cidrs": 1075,
       "chunks": 1
     },
     "NI": {
@@ -1739,8 +1816,8 @@
       "files": [
         "feeds/americas/north/NI.txt"
       ],
-      "raw_cidrs": 49,
-      "total_cidrs": 49,
+      "raw_cidrs": 189,
+      "total_cidrs": 189,
       "chunks": 1
     },
     "NL": {
@@ -1750,8 +1827,8 @@
       "files": [
         "feeds/europe/western/NL.txt"
       ],
-      "raw_cidrs": 15528,
-      "total_cidrs": 5663,
+      "raw_cidrs": 18389,
+      "total_cidrs": 18283,
       "chunks": 1
     },
     "NO": {
@@ -1761,8 +1838,8 @@
       "files": [
         "feeds/europe/northern/NO.txt"
       ],
-      "raw_cidrs": 2096,
-      "total_cidrs": 1241,
+      "raw_cidrs": 3029,
+      "total_cidrs": 3028,
       "chunks": 1
     },
     "NP": {
@@ -1772,8 +1849,8 @@
       "files": [
         "feeds/asia/south/NP.txt"
       ],
-      "raw_cidrs": 268,
-      "total_cidrs": 265,
+      "raw_cidrs": 455,
+      "total_cidrs": 455,
       "chunks": 1
     },
     "NR": {
@@ -1783,8 +1860,8 @@
       "files": [
         "feeds/oceania/oceania/NR.txt"
       ],
-      "raw_cidrs": 7,
-      "total_cidrs": 7,
+      "raw_cidrs": 55,
+      "total_cidrs": 55,
       "chunks": 1
     },
     "NU": {
@@ -1794,8 +1871,8 @@
       "files": [
         "feeds/oceania/oceania/NU.txt"
       ],
-      "raw_cidrs": 3,
-      "total_cidrs": 2,
+      "raw_cidrs": 44,
+      "total_cidrs": 44,
       "chunks": 1
     },
     "NZ": {
@@ -1805,8 +1882,8 @@
       "files": [
         "feeds/oceania/oceania/NZ.txt"
       ],
-      "raw_cidrs": 1437,
-      "total_cidrs": 1297,
+      "raw_cidrs": 2334,
+      "total_cidrs": 2317,
       "chunks": 1
     },
     "OM": {
@@ -1816,8 +1893,8 @@
       "files": [
         "feeds/asia/middle_east/OM.txt"
       ],
-      "raw_cidrs": 75,
-      "total_cidrs": 75,
+      "raw_cidrs": 317,
+      "total_cidrs": 317,
       "chunks": 1
     },
     "PA": {
@@ -1827,8 +1904,8 @@
       "files": [
         "feeds/americas/north/PA.txt"
       ],
-      "raw_cidrs": 289,
-      "total_cidrs": 138,
+      "raw_cidrs": 605,
+      "total_cidrs": 605,
       "chunks": 1
     },
     "PE": {
@@ -1838,8 +1915,8 @@
       "files": [
         "feeds/americas/south/PE.txt"
       ],
-      "raw_cidrs": 265,
-      "total_cidrs": 226,
+      "raw_cidrs": 1114,
+      "total_cidrs": 1113,
       "chunks": 1
     },
     "PF": {
@@ -1849,8 +1926,8 @@
       "files": [
         "feeds/oceania/oceania/PF.txt"
       ],
-      "raw_cidrs": 24,
-      "total_cidrs": 19,
+      "raw_cidrs": 106,
+      "total_cidrs": 106,
       "chunks": 1
     },
     "PG": {
@@ -1860,8 +1937,8 @@
       "files": [
         "feeds/oceania/oceania/PG.txt"
       ],
-      "raw_cidrs": 65,
-      "total_cidrs": 64,
+      "raw_cidrs": 228,
+      "total_cidrs": 220,
       "chunks": 1
     },
     "PH": {
@@ -1871,8 +1948,8 @@
       "files": [
         "feeds/asia/southeast/PH.txt"
       ],
-      "raw_cidrs": 926,
-      "total_cidrs": 802,
+      "raw_cidrs": 2036,
+      "total_cidrs": 2036,
       "chunks": 1
     },
     "PK": {
@@ -1882,8 +1959,8 @@
       "files": [
         "feeds/asia/south/PK.txt"
       ],
-      "raw_cidrs": 858,
-      "total_cidrs": 736,
+      "raw_cidrs": 1300,
+      "total_cidrs": 1298,
       "chunks": 1
     },
     "PL": {
@@ -1893,8 +1970,8 @@
       "files": [
         "feeds/europe/eastern/PL.txt"
       ],
-      "raw_cidrs": 4423,
-      "total_cidrs": 3952,
+      "raw_cidrs": 7883,
+      "total_cidrs": 7853,
       "chunks": 1
     },
     "PM": {
@@ -1904,8 +1981,19 @@
       "files": [
         "feeds/americas/north/PM.txt"
       ],
-      "raw_cidrs": 2,
-      "total_cidrs": 2,
+      "raw_cidrs": 56,
+      "total_cidrs": 56,
+      "chunks": 1
+    },
+    "PN": {
+      "name": "Pitcairn",
+      "continent": "oceania",
+      "subregion": "oceania",
+      "files": [
+        "feeds/oceania/oceania/PN.txt"
+      ],
+      "raw_cidrs": 19,
+      "total_cidrs": 19,
       "chunks": 1
     },
     "PR": {
@@ -1915,8 +2003,8 @@
       "files": [
         "feeds/americas/caribbean/PR.txt"
       ],
-      "raw_cidrs": 256,
-      "total_cidrs": 208,
+      "raw_cidrs": 737,
+      "total_cidrs": 721,
       "chunks": 1
     },
     "PS": {
@@ -1926,8 +2014,8 @@
       "files": [
         "feeds/asia/middle_east/PS.txt"
       ],
-      "raw_cidrs": 267,
-      "total_cidrs": 243,
+      "raw_cidrs": 301,
+      "total_cidrs": 301,
       "chunks": 1
     },
     "PT": {
@@ -1937,8 +2025,8 @@
       "files": [
         "feeds/europe/western/PT.txt"
       ],
-      "raw_cidrs": 568,
-      "total_cidrs": 419,
+      "raw_cidrs": 1897,
+      "total_cidrs": 1895,
       "chunks": 1
     },
     "PW": {
@@ -1948,8 +2036,8 @@
       "files": [
         "feeds/oceania/oceania/PW.txt"
       ],
-      "raw_cidrs": 7,
-      "total_cidrs": 4,
+      "raw_cidrs": 65,
+      "total_cidrs": 65,
       "chunks": 1
     },
     "PY": {
@@ -1959,8 +2047,8 @@
       "files": [
         "feeds/americas/south/PY.txt"
       ],
-      "raw_cidrs": 152,
-      "total_cidrs": 140,
+      "raw_cidrs": 463,
+      "total_cidrs": 459,
       "chunks": 1
     },
     "QA": {
@@ -1970,8 +2058,8 @@
       "files": [
         "feeds/asia/middle_east/QA.txt"
       ],
-      "raw_cidrs": 45,
-      "total_cidrs": 45,
+      "raw_cidrs": 492,
+      "total_cidrs": 492,
       "chunks": 1
     },
     "RE": {
@@ -1981,8 +2069,8 @@
       "files": [
         "feeds/africa/africa/RE.txt"
       ],
-      "raw_cidrs": 71,
-      "total_cidrs": 23,
+      "raw_cidrs": 191,
+      "total_cidrs": 191,
       "chunks": 1
     },
     "RO": {
@@ -1992,8 +2080,8 @@
       "files": [
         "feeds/europe/eastern/RO.txt"
       ],
-      "raw_cidrs": 4583,
-      "total_cidrs": 2442,
+      "raw_cidrs": 3898,
+      "total_cidrs": 3890,
       "chunks": 1
     },
     "RS": {
@@ -2003,8 +2091,8 @@
       "files": [
         "feeds/europe/southern/RS.txt"
       ],
-      "raw_cidrs": 632,
-      "total_cidrs": 383,
+      "raw_cidrs": 954,
+      "total_cidrs": 954,
       "chunks": 1
     },
     "RU": {
@@ -2014,8 +2102,8 @@
       "files": [
         "feeds/europe/eastern/RU.txt"
       ],
-      "raw_cidrs": 12079,
-      "total_cidrs": 8595,
+      "raw_cidrs": 13130,
+      "total_cidrs": 12892,
       "chunks": 1
     },
     "RW": {
@@ -2025,8 +2113,8 @@
       "files": [
         "feeds/africa/africa/RW.txt"
       ],
-      "raw_cidrs": 29,
-      "total_cidrs": 29,
+      "raw_cidrs": 114,
+      "total_cidrs": 114,
       "chunks": 1
     },
     "SA": {
@@ -2036,8 +2124,8 @@
       "files": [
         "feeds/asia/middle_east/SA.txt"
       ],
-      "raw_cidrs": 667,
-      "total_cidrs": 577,
+      "raw_cidrs": 1649,
+      "total_cidrs": 1649,
       "chunks": 1
     },
     "SB": {
@@ -2047,8 +2135,8 @@
       "files": [
         "feeds/oceania/oceania/SB.txt"
       ],
-      "raw_cidrs": 12,
-      "total_cidrs": 12,
+      "raw_cidrs": 67,
+      "total_cidrs": 67,
       "chunks": 1
     },
     "SC": {
@@ -2058,8 +2146,8 @@
       "files": [
         "feeds/africa/africa/SC.txt"
       ],
-      "raw_cidrs": 9921,
-      "total_cidrs": 792,
+      "raw_cidrs": 1997,
+      "total_cidrs": 1997,
       "chunks": 1
     },
     "SD": {
@@ -2069,8 +2157,8 @@
       "files": [
         "feeds/africa/africa/SD.txt"
       ],
-      "raw_cidrs": 34,
-      "total_cidrs": 34,
+      "raw_cidrs": 123,
+      "total_cidrs": 123,
       "chunks": 1
     },
     "SE": {
@@ -2080,8 +2168,8 @@
       "files": [
         "feeds/europe/northern/SE.txt"
       ],
-      "raw_cidrs": 9884,
-      "total_cidrs": 2014,
+      "raw_cidrs": 9790,
+      "total_cidrs": 9785,
       "chunks": 1
     },
     "SG": {
@@ -2091,8 +2179,19 @@
       "files": [
         "feeds/asia/southeast/SG.txt"
       ],
-      "raw_cidrs": 5051,
-      "total_cidrs": 1706,
+      "raw_cidrs": 9173,
+      "total_cidrs": 9163,
+      "chunks": 1
+    },
+    "SH": {
+      "name": "Saint Helena",
+      "continent": "africa",
+      "subregion": "africa",
+      "files": [
+        "feeds/africa/africa/SH.txt"
+      ],
+      "raw_cidrs": 20,
+      "total_cidrs": 20,
       "chunks": 1
     },
     "SI": {
@@ -2102,8 +2201,19 @@
       "files": [
         "feeds/europe/southern/SI.txt"
       ],
-      "raw_cidrs": 758,
-      "total_cidrs": 530,
+      "raw_cidrs": 1030,
+      "total_cidrs": 1030,
+      "chunks": 1
+    },
+    "SJ": {
+      "name": "Svalbard and Jan Mayen",
+      "continent": "europe",
+      "subregion": "northern",
+      "files": [
+        "feeds/europe/northern/SJ.txt"
+      ],
+      "raw_cidrs": 20,
+      "total_cidrs": 20,
       "chunks": 1
     },
     "SK": {
@@ -2113,8 +2223,8 @@
       "files": [
         "feeds/europe/eastern/SK.txt"
       ],
-      "raw_cidrs": 515,
-      "total_cidrs": 413,
+      "raw_cidrs": 1192,
+      "total_cidrs": 1190,
       "chunks": 1
     },
     "SL": {
@@ -2124,8 +2234,8 @@
       "files": [
         "feeds/africa/africa/SL.txt"
       ],
-      "raw_cidrs": 30,
-      "total_cidrs": 30,
+      "raw_cidrs": 98,
+      "total_cidrs": 98,
       "chunks": 1
     },
     "SM": {
@@ -2135,8 +2245,8 @@
       "files": [
         "feeds/europe/southern/SM.txt"
       ],
-      "raw_cidrs": 38,
-      "total_cidrs": 24,
+      "raw_cidrs": 88,
+      "total_cidrs": 88,
       "chunks": 1
     },
     "SN": {
@@ -2146,8 +2256,8 @@
       "files": [
         "feeds/africa/africa/SN.txt"
       ],
-      "raw_cidrs": 33,
-      "total_cidrs": 33,
+      "raw_cidrs": 128,
+      "total_cidrs": 128,
       "chunks": 1
     },
     "SO": {
@@ -2157,8 +2267,8 @@
       "files": [
         "feeds/africa/africa/SO.txt"
       ],
-      "raw_cidrs": 30,
-      "total_cidrs": 30,
+      "raw_cidrs": 87,
+      "total_cidrs": 87,
       "chunks": 1
     },
     "SR": {
@@ -2168,8 +2278,8 @@
       "files": [
         "feeds/americas/south/SR.txt"
       ],
-      "raw_cidrs": 11,
-      "total_cidrs": 11,
+      "raw_cidrs": 69,
+      "total_cidrs": 69,
       "chunks": 1
     },
     "SS": {
@@ -2179,8 +2289,8 @@
       "files": [
         "feeds/africa/africa/SS.txt"
       ],
-      "raw_cidrs": 39,
-      "total_cidrs": 29,
+      "raw_cidrs": 105,
+      "total_cidrs": 105,
       "chunks": 1
     },
     "ST": {
@@ -2190,8 +2300,8 @@
       "files": [
         "feeds/africa/africa/ST.txt"
       ],
-      "raw_cidrs": 3,
-      "total_cidrs": 3,
+      "raw_cidrs": 64,
+      "total_cidrs": 64,
       "chunks": 1
     },
     "SV": {
@@ -2201,8 +2311,8 @@
       "files": [
         "feeds/americas/north/SV.txt"
       ],
-      "raw_cidrs": 98,
-      "total_cidrs": 75,
+      "raw_cidrs": 289,
+      "total_cidrs": 289,
       "chunks": 1
     },
     "SX": {
@@ -2212,8 +2322,8 @@
       "files": [
         "feeds/americas/caribbean/SX.txt"
       ],
-      "raw_cidrs": 10,
-      "total_cidrs": 10,
+      "raw_cidrs": 55,
+      "total_cidrs": 55,
       "chunks": 1
     },
     "SY": {
@@ -2223,8 +2333,8 @@
       "files": [
         "feeds/asia/middle_east/SY.txt"
       ],
-      "raw_cidrs": 203,
-      "total_cidrs": 196,
+      "raw_cidrs": 291,
+      "total_cidrs": 291,
       "chunks": 1
     },
     "SZ": {
@@ -2234,8 +2344,8 @@
       "files": [
         "feeds/africa/africa/SZ.txt"
       ],
-      "raw_cidrs": 25,
-      "total_cidrs": 25,
+      "raw_cidrs": 78,
+      "total_cidrs": 78,
       "chunks": 1
     },
     "TC": {
@@ -2245,8 +2355,8 @@
       "files": [
         "feeds/americas/caribbean/TC.txt"
       ],
-      "raw_cidrs": 9,
-      "total_cidrs": 7,
+      "raw_cidrs": 67,
+      "total_cidrs": 67,
       "chunks": 1
     },
     "TD": {
@@ -2256,8 +2366,19 @@
       "files": [
         "feeds/africa/africa/TD.txt"
       ],
-      "raw_cidrs": 31,
-      "total_cidrs": 20,
+      "raw_cidrs": 101,
+      "total_cidrs": 101,
+      "chunks": 1
+    },
+    "TF": {
+      "name": "French Southern Territories",
+      "continent": "africa",
+      "subregion": "africa",
+      "files": [
+        "feeds/africa/africa/TF.txt"
+      ],
+      "raw_cidrs": 17,
+      "total_cidrs": 17,
       "chunks": 1
     },
     "TG": {
@@ -2267,8 +2388,8 @@
       "files": [
         "feeds/africa/africa/TG.txt"
       ],
-      "raw_cidrs": 17,
-      "total_cidrs": 17,
+      "raw_cidrs": 88,
+      "total_cidrs": 88,
       "chunks": 1
     },
     "TH": {
@@ -2278,8 +2399,8 @@
       "files": [
         "feeds/asia/southeast/TH.txt"
       ],
-      "raw_cidrs": 749,
-      "total_cidrs": 661,
+      "raw_cidrs": 1956,
+      "total_cidrs": 1955,
       "chunks": 1
     },
     "TJ": {
@@ -2289,8 +2410,8 @@
       "files": [
         "feeds/asia/central/TJ.txt"
       ],
-      "raw_cidrs": 54,
-      "total_cidrs": 54,
+      "raw_cidrs": 139,
+      "total_cidrs": 139,
       "chunks": 1
     },
     "TK": {
@@ -2300,8 +2421,8 @@
       "files": [
         "feeds/oceania/oceania/TK.txt"
       ],
-      "raw_cidrs": 3,
-      "total_cidrs": 3,
+      "raw_cidrs": 37,
+      "total_cidrs": 37,
       "chunks": 1
     },
     "TL": {
@@ -2311,8 +2432,8 @@
       "files": [
         "feeds/asia/southeast/TL.txt"
       ],
-      "raw_cidrs": 41,
-      "total_cidrs": 35,
+      "raw_cidrs": 99,
+      "total_cidrs": 99,
       "chunks": 1
     },
     "TM": {
@@ -2322,8 +2443,8 @@
       "files": [
         "feeds/asia/central/TM.txt"
       ],
-      "raw_cidrs": 11,
-      "total_cidrs": 11,
+      "raw_cidrs": 81,
+      "total_cidrs": 81,
       "chunks": 1
     },
     "TN": {
@@ -2333,8 +2454,8 @@
       "files": [
         "feeds/africa/africa/TN.txt"
       ],
-      "raw_cidrs": 83,
-      "total_cidrs": 43,
+      "raw_cidrs": 205,
+      "total_cidrs": 205,
       "chunks": 1
     },
     "TO": {
@@ -2344,8 +2465,8 @@
       "files": [
         "feeds/oceania/oceania/TO.txt"
       ],
-      "raw_cidrs": 11,
-      "total_cidrs": 11,
+      "raw_cidrs": 66,
+      "total_cidrs": 66,
       "chunks": 1
     },
     "TR": {
@@ -2355,8 +2476,8 @@
       "files": [
         "feeds/asia/middle_east/TR.txt"
       ],
-      "raw_cidrs": 2002,
-      "total_cidrs": 1600,
+      "raw_cidrs": 3446,
+      "total_cidrs": 3430,
       "chunks": 1
     },
     "TT": {
@@ -2366,8 +2487,8 @@
       "files": [
         "feeds/americas/caribbean/TT.txt"
       ],
-      "raw_cidrs": 87,
-      "total_cidrs": 51,
+      "raw_cidrs": 187,
+      "total_cidrs": 187,
       "chunks": 1
     },
     "TV": {
@@ -2377,8 +2498,8 @@
       "files": [
         "feeds/oceania/oceania/TV.txt"
       ],
-      "raw_cidrs": 1,
-      "total_cidrs": 1,
+      "raw_cidrs": 57,
+      "total_cidrs": 57,
       "chunks": 1
     },
     "TW": {
@@ -2388,8 +2509,8 @@
       "files": [
         "feeds/asia/east/TW.txt"
       ],
-      "raw_cidrs": 1057,
-      "total_cidrs": 721,
+      "raw_cidrs": 2443,
+      "total_cidrs": 2443,
       "chunks": 1
     },
     "TZ": {
@@ -2399,8 +2520,8 @@
       "files": [
         "feeds/africa/africa/TZ.txt"
       ],
-      "raw_cidrs": 199,
-      "total_cidrs": 188,
+      "raw_cidrs": 326,
+      "total_cidrs": 326,
       "chunks": 1
     },
     "UA": {
@@ -2410,8 +2531,8 @@
       "files": [
         "feeds/europe/eastern/UA.txt"
       ],
-      "raw_cidrs": 5295,
-      "total_cidrs": 2659,
+      "raw_cidrs": 5515,
+      "total_cidrs": 5463,
       "chunks": 1
     },
     "UG": {
@@ -2421,8 +2542,19 @@
       "files": [
         "feeds/africa/africa/UG.txt"
       ],
-      "raw_cidrs": 105,
-      "total_cidrs": 103,
+      "raw_cidrs": 234,
+      "total_cidrs": 234,
+      "chunks": 1
+    },
+    "UM": {
+      "name": "US Minor Outlying Islands",
+      "continent": "oceania",
+      "subregion": "oceania",
+      "files": [
+        "feeds/oceania/oceania/UM.txt"
+      ],
+      "raw_cidrs": 36,
+      "total_cidrs": 36,
       "chunks": 1
     },
     "US": {
@@ -2433,8 +2565,8 @@
         "feeds/americas/north/US_1.txt",
         "feeds/americas/north/US_2.txt"
       ],
-      "raw_cidrs": 296558,
-      "total_cidrs": 96675,
+      "raw_cidrs": 184107,
+      "total_cidrs": 182462,
       "chunks": 2
     },
     "UY": {
@@ -2444,8 +2576,8 @@
       "files": [
         "feeds/americas/south/UY.txt"
       ],
-      "raw_cidrs": 70,
-      "total_cidrs": 70,
+      "raw_cidrs": 289,
+      "total_cidrs": 289,
       "chunks": 1
     },
     "UZ": {
@@ -2455,8 +2587,8 @@
       "files": [
         "feeds/asia/central/UZ.txt"
       ],
-      "raw_cidrs": 168,
-      "total_cidrs": 156,
+      "raw_cidrs": 526,
+      "total_cidrs": 519,
       "chunks": 1
     },
     "VA": {
@@ -2466,8 +2598,8 @@
       "files": [
         "feeds/europe/southern/VA.txt"
       ],
-      "raw_cidrs": 4,
-      "total_cidrs": 4,
+      "raw_cidrs": 49,
+      "total_cidrs": 49,
       "chunks": 1
     },
     "VC": {
@@ -2477,8 +2609,8 @@
       "files": [
         "feeds/americas/caribbean/VC.txt"
       ],
-      "raw_cidrs": 12,
-      "total_cidrs": 12,
+      "raw_cidrs": 94,
+      "total_cidrs": 94,
       "chunks": 1
     },
     "VE": {
@@ -2488,8 +2620,8 @@
       "files": [
         "feeds/americas/south/VE.txt"
       ],
-      "raw_cidrs": 241,
-      "total_cidrs": 216,
+      "raw_cidrs": 919,
+      "total_cidrs": 919,
       "chunks": 1
     },
     "VG": {
@@ -2499,8 +2631,8 @@
       "files": [
         "feeds/americas/caribbean/VG.txt"
       ],
-      "raw_cidrs": 374,
-      "total_cidrs": 205,
+      "raw_cidrs": 219,
+      "total_cidrs": 219,
       "chunks": 1
     },
     "VI": {
@@ -2510,8 +2642,8 @@
       "files": [
         "feeds/americas/caribbean/VI.txt"
       ],
-      "raw_cidrs": 30,
-      "total_cidrs": 26,
+      "raw_cidrs": 170,
+      "total_cidrs": 170,
       "chunks": 1
     },
     "VN": {
@@ -2521,8 +2653,8 @@
       "files": [
         "feeds/asia/southeast/VN.txt"
       ],
-      "raw_cidrs": 1335,
-      "total_cidrs": 1248,
+      "raw_cidrs": 2157,
+      "total_cidrs": 2157,
       "chunks": 1
     },
     "VU": {
@@ -2532,8 +2664,8 @@
       "files": [
         "feeds/oceania/oceania/VU.txt"
       ],
-      "raw_cidrs": 24,
-      "total_cidrs": 20,
+      "raw_cidrs": 77,
+      "total_cidrs": 77,
       "chunks": 1
     },
     "WF": {
@@ -2543,8 +2675,8 @@
       "files": [
         "feeds/oceania/oceania/WF.txt"
       ],
-      "raw_cidrs": 3,
-      "total_cidrs": 3,
+      "raw_cidrs": 34,
+      "total_cidrs": 34,
       "chunks": 1
     },
     "WS": {
@@ -2554,8 +2686,8 @@
       "files": [
         "feeds/oceania/oceania/WS.txt"
       ],
-      "raw_cidrs": 16,
-      "total_cidrs": 16,
+      "raw_cidrs": 74,
+      "total_cidrs": 74,
       "chunks": 1
     },
     "YE": {
@@ -2565,8 +2697,8 @@
       "files": [
         "feeds/asia/middle_east/YE.txt"
       ],
-      "raw_cidrs": 29,
-      "total_cidrs": 29,
+      "raw_cidrs": 129,
+      "total_cidrs": 129,
       "chunks": 1
     },
     "YT": {
@@ -2576,8 +2708,8 @@
       "files": [
         "feeds/africa/africa/YT.txt"
       ],
-      "raw_cidrs": 1,
-      "total_cidrs": 1,
+      "raw_cidrs": 70,
+      "total_cidrs": 70,
       "chunks": 1
     },
     "ZA": {
@@ -2587,8 +2719,8 @@
       "files": [
         "feeds/africa/africa/ZA.txt"
       ],
-      "raw_cidrs": 2763,
-      "total_cidrs": 1583,
+      "raw_cidrs": 4019,
+      "total_cidrs": 4009,
       "chunks": 1
     },
     "ZM": {
@@ -2598,8 +2730,8 @@
       "files": [
         "feeds/africa/africa/ZM.txt"
       ],
-      "raw_cidrs": 91,
-      "total_cidrs": 41,
+      "raw_cidrs": 185,
+      "total_cidrs": 185,
       "chunks": 1
     },
     "ZW": {
@@ -2609,8 +2741,8 @@
       "files": [
         "feeds/africa/africa/ZW.txt"
       ],
-      "raw_cidrs": 46,
-      "total_cidrs": 43,
+      "raw_cidrs": 205,
+      "total_cidrs": 205,
       "chunks": 1
     }
   }

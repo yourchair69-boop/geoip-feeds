@@ -132,8 +132,8 @@ def parse_geolite2(csv_dir: Path) -> dict:
         for row in csv.DictReader(f):
             network = row.get("network", "").strip()
             geoname_id = (
-                row.get("registered_country_geoname_id", "").strip()
-                or row.get("geoname_id", "").strip()
+                row.get("geoname_id", "").strip()
+                or row.get("registered_country_geoname_id", "").strip()
             )
             iso = geoname_to_iso.get(geoname_id)
             if not iso:
