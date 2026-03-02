@@ -1,5 +1,5 @@
 # GeoIP Feed: Macao (MO)
-# Part 1/1 | 31 CIDRs | Generated: 2026-03-02T18:47:24Z
+# Part 1/1 | 31 CIDRs | Generated: 2026-03-02T18:49:15Z
 # Source: MaxMind GeoLite2 | Aggregated from 54 -> 31 CIDRs
 23.148.24.0/24
 27.109.128.0/17

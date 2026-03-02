@@ -1,5 +1,5 @@
 # GeoIP Feed: Guyana (GY)
-# Part 1/1 | 13 CIDRs | Generated: 2026-03-02T18:47:23Z
+# Part 1/1 | 13 CIDRs | Generated: 2026-03-02T18:49:14Z
 # Source: MaxMind GeoLite2 | Aggregated from 13 -> 13 CIDRs
 138.94.248.0/22
 168.232.144.0/22

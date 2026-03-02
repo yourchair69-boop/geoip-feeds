@@ -1,5 +1,5 @@
 # GeoIP Feed: Argentina (AR)
-# Part 1/1 | 1610 CIDRs | Generated: 2026-03-02T18:47:19Z
+# Part 1/1 | 1610 CIDRs | Generated: 2026-03-02T18:49:10Z
 # Source: MaxMind GeoLite2 | Aggregated from 3070 -> 1610 CIDRs
 24.152.57.0/24
 24.232.0.0/16

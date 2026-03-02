@@ -1,5 +1,5 @@
 # GeoIP Feed: Belgium (BE)
-# Part 1/1 | 914 CIDRs | Generated: 2026-03-02T18:47:19Z
+# Part 1/1 | 914 CIDRs | Generated: 2026-03-02T18:49:11Z
 # Source: MaxMind GeoLite2 | Aggregated from 1564 -> 914 CIDRs
 2.56.171.0/24
 2.57.40.0/22

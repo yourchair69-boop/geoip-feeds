@@ -1,5 +1,5 @@
 # GeoIP Feed: Nigeria (NG)
-# Part 1/1 | 383 CIDRs | Generated: 2026-03-02T18:47:24Z
+# Part 1/1 | 383 CIDRs | Generated: 2026-03-02T18:49:15Z
 # Source: MaxMind GeoLite2 | Aggregated from 553 -> 383 CIDRs
 41.57.120.0/22
 41.58.0.0/16

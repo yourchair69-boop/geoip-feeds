@@ -1,5 +1,5 @@
 # GeoIP Feed: Barbados (BB)
-# Part 1/1 | 30 CIDRs | Generated: 2026-03-02T18:47:19Z
+# Part 1/1 | 30 CIDRs | Generated: 2026-03-02T18:49:11Z
 # Source: MaxMind GeoLite2 | Aggregated from 201 -> 30 CIDRs
 23.236.0.0/20
 64.119.192.0/20

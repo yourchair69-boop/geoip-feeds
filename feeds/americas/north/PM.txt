@@ -1,5 +1,5 @@
 # GeoIP Feed: Saint Pierre and Miquelon (PM)
-# Part 1/1 | 2 CIDRs | Generated: 2026-03-02T18:47:25Z
+# Part 1/1 | 2 CIDRs | Generated: 2026-03-02T18:49:16Z
 # Source: MaxMind GeoLite2 | Aggregated from 2 -> 2 CIDRs
 70.36.0.0/20
 142.202.130.0/23

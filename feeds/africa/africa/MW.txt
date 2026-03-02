@@ -1,5 +1,5 @@
 # GeoIP Feed: Malawi (MW)
-# Part 1/1 | 50 CIDRs | Generated: 2026-03-02T18:47:24Z
+# Part 1/1 | 50 CIDRs | Generated: 2026-03-02T18:49:15Z
 # Source: MaxMind GeoLite2 | Aggregated from 58 -> 50 CIDRs
 41.70.0.0/17
 41.75.112.0/20

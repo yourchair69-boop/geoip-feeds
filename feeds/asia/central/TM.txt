@@ -1,5 +1,5 @@
 # GeoIP Feed: Turkmenistan (TM)
-# Part 1/1 | 11 CIDRs | Generated: 2026-03-02T18:47:26Z
+# Part 1/1 | 11 CIDRs | Generated: 2026-03-02T18:49:17Z
 # Source: MaxMind GeoLite2 | Aggregated from 11 -> 11 CIDRs
 77.83.59.0/24
 95.85.96.0/19

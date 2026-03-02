@@ -1,5 +1,5 @@
 # GeoIP Feed: Bermuda (BM)
-# Part 1/1 | 48 CIDRs | Generated: 2026-03-02T18:47:19Z
+# Part 1/1 | 48 CIDRs | Generated: 2026-03-02T18:49:11Z
 # Source: MaxMind GeoLite2 | Aggregated from 53 -> 48 CIDRs
 31.47.88.0/21
 45.42.144.0/22

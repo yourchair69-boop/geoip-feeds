@@ -1,5 +1,5 @@
 # GeoIP Feed: Virgin Islands (US) (VI)
-# Part 1/1 | 26 CIDRs | Generated: 2026-03-02T18:47:35Z
+# Part 1/1 | 26 CIDRs | Generated: 2026-03-02T18:49:25Z
 # Source: MaxMind GeoLite2 | Aggregated from 30 -> 26 CIDRs
 23.143.120.0/24
 23.177.184.0/23

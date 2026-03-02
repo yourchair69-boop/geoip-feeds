@@ -1,5 +1,5 @@
 # GeoIP Feed: Saudi Arabia (SA)
-# Part 1/1 | 577 CIDRs | Generated: 2026-03-02T18:47:25Z
+# Part 1/1 | 577 CIDRs | Generated: 2026-03-02T18:49:16Z
 # Source: MaxMind GeoLite2 | Aggregated from 667 -> 577 CIDRs
 2.88.0.0/14
 5.41.0.0/16

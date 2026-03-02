@@ -1,5 +1,5 @@
 # GeoIP Feed: Antigua and Barbuda (AG)
-# Part 1/1 | 42 CIDRs | Generated: 2026-03-02T18:47:19Z
+# Part 1/1 | 42 CIDRs | Generated: 2026-03-02T18:49:10Z
 # Source: MaxMind GeoLite2 | Aggregated from 218 -> 42 CIDRs
 23.132.144.0/24
 23.176.240.0/24

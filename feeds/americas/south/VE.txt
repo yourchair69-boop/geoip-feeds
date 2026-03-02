@@ -1,5 +1,5 @@
 # GeoIP Feed: Venezuela (VE)
-# Part 1/1 | 216 CIDRs | Generated: 2026-03-02T18:47:35Z
+# Part 1/1 | 216 CIDRs | Generated: 2026-03-02T18:49:25Z
 # Source: MaxMind GeoLite2 | Aggregated from 241 -> 216 CIDRs
 45.7.140.0/22
 45.68.88.0/22

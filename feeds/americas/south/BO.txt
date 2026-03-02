@@ -1,5 +1,5 @@
 # GeoIP Feed: Bolivia (BO)
-# Part 1/1 | 102 CIDRs | Generated: 2026-03-02T18:47:19Z
+# Part 1/1 | 102 CIDRs | Generated: 2026-03-02T18:49:11Z
 # Source: MaxMind GeoLite2 | Aggregated from 102 -> 102 CIDRs
 45.4.98.0/23
 45.5.13.0/24

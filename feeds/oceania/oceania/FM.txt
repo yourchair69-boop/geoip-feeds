@@ -1,5 +1,5 @@
 # GeoIP Feed: Micronesia (FM)
-# Part 1/1 | 5 CIDRs | Generated: 2026-03-02T18:47:21Z
+# Part 1/1 | 5 CIDRs | Generated: 2026-03-02T18:49:13Z
 # Source: MaxMind GeoLite2 | Aggregated from 5 -> 5 CIDRs
 43.248.156.0/22
 103.39.252.0/22

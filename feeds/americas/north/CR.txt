@@ -1,5 +1,5 @@
 # GeoIP Feed: Costa Rica (CR)
-# Part 1/1 | 170 CIDRs | Generated: 2026-03-02T18:47:20Z
+# Part 1/1 | 170 CIDRs | Generated: 2026-03-02T18:49:12Z
 # Source: MaxMind GeoLite2 | Aggregated from 226 -> 170 CIDRs
 45.5.60.0/22
 45.65.188.0/22

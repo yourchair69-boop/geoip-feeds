@@ -1,5 +1,5 @@
 # GeoIP Feed: Papua New Guinea (PG)
-# Part 1/1 | 64 CIDRs | Generated: 2026-03-02T18:47:25Z
+# Part 1/1 | 64 CIDRs | Generated: 2026-03-02T18:49:16Z
 # Source: MaxMind GeoLite2 | Aggregated from 65 -> 64 CIDRs
 14.192.72.0/22
 27.122.16.0/20

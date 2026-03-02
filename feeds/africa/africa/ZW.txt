@@ -1,5 +1,5 @@
 # GeoIP Feed: Zimbabwe (ZW)
-# Part 1/1 | 43 CIDRs | Generated: 2026-03-02T18:47:35Z
+# Part 1/1 | 43 CIDRs | Generated: 2026-03-02T18:49:26Z
 # Source: MaxMind GeoLite2 | Aggregated from 46 -> 43 CIDRs
 41.57.64.0/20
 41.78.76.0/22

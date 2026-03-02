@@ -1,5 +1,5 @@
 # GeoIP Feed: Malta (MT)
-# Part 1/1 | 137 CIDRs | Generated: 2026-03-02T18:47:24Z
+# Part 1/1 | 137 CIDRs | Generated: 2026-03-02T18:49:15Z
 # Source: MaxMind GeoLite2 | Aggregated from 205 -> 137 CIDRs
 37.75.32.0/19
 37.114.72.0/21

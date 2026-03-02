@@ -1,5 +1,5 @@
 # GeoIP Feed: Georgia (GE)
-# Part 1/1 | 314 CIDRs | Generated: 2026-03-02T18:47:23Z
+# Part 1/1 | 314 CIDRs | Generated: 2026-03-02T18:49:14Z
 # Source: MaxMind GeoLite2 | Aggregated from 394 -> 314 CIDRs
 2.57.60.0/22
 2.57.216.0/22

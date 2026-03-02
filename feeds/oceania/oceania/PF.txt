@@ -1,5 +1,5 @@
 # GeoIP Feed: French Polynesia (PF)
-# Part 1/1 | 19 CIDRs | Generated: 2026-03-02T18:47:25Z
+# Part 1/1 | 19 CIDRs | Generated: 2026-03-02T18:49:16Z
 # Source: MaxMind GeoLite2 | Aggregated from 24 -> 19 CIDRs
 43.249.176.0/22
 50.21.80.0/20

@@ -1,5 +1,5 @@
 # GeoIP Feed: Puerto Rico (PR)
-# Part 1/1 | 208 CIDRs | Generated: 2026-03-02T18:47:25Z
+# Part 1/1 | 208 CIDRs | Generated: 2026-03-02T18:49:16Z
 # Source: MaxMind GeoLite2 | Aggregated from 256 -> 208 CIDRs
 23.128.16.0/24
 23.128.168.0/24

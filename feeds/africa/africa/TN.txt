@@ -1,5 +1,5 @@
 # GeoIP Feed: Tunisia (TN)
-# Part 1/1 | 43 CIDRs | Generated: 2026-03-02T18:47:26Z
+# Part 1/1 | 43 CIDRs | Generated: 2026-03-02T18:49:17Z
 # Source: MaxMind GeoLite2 | Aggregated from 83 -> 43 CIDRs
 41.62.0.0/16
 41.224.0.0/13

@@ -1,5 +1,5 @@
 # GeoIP Feed: Panama (PA)
-# Part 1/1 | 138 CIDRs | Generated: 2026-03-02T18:47:25Z
+# Part 1/1 | 138 CIDRs | Generated: 2026-03-02T18:49:16Z
 # Source: MaxMind GeoLite2 | Aggregated from 289 -> 138 CIDRs
 5.252.152.0/22
 23.137.100.0/24

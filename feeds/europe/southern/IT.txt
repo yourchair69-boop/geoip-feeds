@@ -1,5 +1,5 @@
 # GeoIP Feed: Italy (IT)
-# Part 1/1 | 3325 CIDRs | Generated: 2026-03-02T18:47:24Z
+# Part 1/1 | 3325 CIDRs | Generated: 2026-03-02T18:49:15Z
 # Source: MaxMind GeoLite2 | Aggregated from 4475 -> 3325 CIDRs
 2.32.0.0/12
 2.56.92.0/22

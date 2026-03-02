@@ -1,5 +1,5 @@
 # GeoIP Feed: Palestine (PS)
-# Part 1/1 | 243 CIDRs | Generated: 2026-03-02T18:47:25Z
+# Part 1/1 | 243 CIDRs | Generated: 2026-03-02T18:49:16Z
 # Source: MaxMind GeoLite2 | Aggregated from 267 -> 243 CIDRs
 1.178.112.0/20
 1.178.128.0/20

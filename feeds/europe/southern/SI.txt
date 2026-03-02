@@ -1,5 +1,5 @@
 # GeoIP Feed: Slovenia (SI)
-# Part 1/1 | 530 CIDRs | Generated: 2026-03-02T18:47:26Z
+# Part 1/1 | 530 CIDRs | Generated: 2026-03-02T18:49:17Z
 # Source: MaxMind GeoLite2 | Aggregated from 758 -> 530 CIDRs
 2.58.48.0/22
 2.59.118.0/24

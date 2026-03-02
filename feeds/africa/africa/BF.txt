@@ -1,5 +1,5 @@
 # GeoIP Feed: Burkina Faso (BF)
-# Part 1/1 | 62 CIDRs | Generated: 2026-03-02T18:47:19Z
+# Part 1/1 | 62 CIDRs | Generated: 2026-03-02T18:49:11Z
 # Source: MaxMind GeoLite2 | Aggregated from 67 -> 62 CIDRs
 41.78.48.0/21
 41.138.96.0/19

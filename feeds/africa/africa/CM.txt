@@ -1,5 +1,5 @@
 # GeoIP Feed: Cameroon (CM)
-# Part 1/1 | 63 CIDRs | Generated: 2026-03-02T18:47:20Z
+# Part 1/1 | 63 CIDRs | Generated: 2026-03-02T18:49:12Z
 # Source: MaxMind GeoLite2 | Aggregated from 69 -> 63 CIDRs
 41.77.80.0/21
 41.77.209.47/32

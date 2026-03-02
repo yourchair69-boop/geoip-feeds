@@ -1,5 +1,5 @@
 # GeoIP Feed: Faroe Islands (FO)
-# Part 1/1 | 14 CIDRs | Generated: 2026-03-02T18:47:21Z
+# Part 1/1 | 14 CIDRs | Generated: 2026-03-02T18:49:13Z
 # Source: MaxMind GeoLite2 | Aggregated from 14 -> 14 CIDRs
 46.227.112.0/21
 80.77.128.0/20

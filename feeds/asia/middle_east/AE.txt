@@ -1,5 +1,5 @@
 # GeoIP Feed: United Arab Emirates (AE)
-# Part 1/1 | 1131 CIDRs | Generated: 2026-03-02T18:47:19Z
+# Part 1/1 | 1131 CIDRs | Generated: 2026-03-02T18:49:10Z
 # Source: MaxMind GeoLite2 | Aggregated from 5565 -> 1131 CIDRs
 2.48.0.0/14
 2.56.16.0/22

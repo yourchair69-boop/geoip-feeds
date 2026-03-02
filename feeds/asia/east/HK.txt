@@ -1,5 +1,5 @@
 # GeoIP Feed: Hong Kong (HK)
-# Part 1/1 | 2975 CIDRs | Generated: 2026-03-02T18:47:23Z
+# Part 1/1 | 2975 CIDRs | Generated: 2026-03-02T18:49:14Z
 # Source: MaxMind GeoLite2 | Aggregated from 6964 -> 2975 CIDRs
 1.36.0.0/16
 1.64.0.0/15

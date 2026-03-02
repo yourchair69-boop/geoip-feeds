@@ -1,5 +1,5 @@
 # GeoIP Feed: Liberia (LR)
-# Part 1/1 | 29 CIDRs | Generated: 2026-03-02T18:47:24Z
+# Part 1/1 | 29 CIDRs | Generated: 2026-03-02T18:49:15Z
 # Source: MaxMind GeoLite2 | Aggregated from 31 -> 29 CIDRs
 41.57.80.0/20
 41.86.0.0/19

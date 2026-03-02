@@ -1,5 +1,5 @@
 # GeoIP Feed: Aruba (AW)
-# Part 1/1 | 12 CIDRs | Generated: 2026-03-02T18:47:19Z
+# Part 1/1 | 12 CIDRs | Generated: 2026-03-02T18:49:11Z
 # Source: MaxMind GeoLite2 | Aggregated from 35 -> 12 CIDRs
 138.255.252.0/22
 170.84.254.0/24

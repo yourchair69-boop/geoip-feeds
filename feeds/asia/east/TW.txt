@@ -1,5 +1,5 @@
 # GeoIP Feed: Taiwan (TW)
-# Part 1/1 | 721 CIDRs | Generated: 2026-03-02T18:47:26Z
+# Part 1/1 | 721 CIDRs | Generated: 2026-03-02T18:49:17Z
 # Source: MaxMind GeoLite2 | Aggregated from 1057 -> 721 CIDRs
 1.34.0.0/15
 1.160.0.0/12

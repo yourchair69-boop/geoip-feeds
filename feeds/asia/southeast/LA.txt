@@ -1,5 +1,5 @@
 # GeoIP Feed: Laos (LA)
-# Part 1/1 | 61 CIDRs | Generated: 2026-03-02T18:47:24Z
+# Part 1/1 | 61 CIDRs | Generated: 2026-03-02T18:49:15Z
 # Source: MaxMind GeoLite2 | Aggregated from 73 -> 61 CIDRs
 43.224.36.0/22
 43.228.84.0/22

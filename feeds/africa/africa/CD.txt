@@ -1,5 +1,5 @@
 # GeoIP Feed: Congo (DRC) (CD)
-# Part 1/1 | 82 CIDRs | Generated: 2026-03-02T18:47:20Z
+# Part 1/1 | 82 CIDRs | Generated: 2026-03-02T18:49:11Z
 # Source: MaxMind GeoLite2 | Aggregated from 84 -> 82 CIDRs
 41.77.220.0/22
 41.78.192.0/21

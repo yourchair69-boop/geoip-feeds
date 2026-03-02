@@ -1,5 +1,5 @@
 # GeoIP Feed: Jersey (JE)
-# Part 1/1 | 42 CIDRs | Generated: 2026-03-02T18:47:24Z
+# Part 1/1 | 42 CIDRs | Generated: 2026-03-02T18:49:15Z
 # Source: MaxMind GeoLite2 | Aggregated from 60 -> 42 CIDRs
 5.35.160.0/21
 5.42.128.0/21

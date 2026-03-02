@@ -1,5 +1,5 @@
 # GeoIP Feed: Falkland Islands (FK)
-# Part 1/1 | 7 CIDRs | Generated: 2026-03-02T18:47:21Z
+# Part 1/1 | 7 CIDRs | Generated: 2026-03-02T18:49:13Z
 # Source: MaxMind GeoLite2 | Aggregated from 11 -> 7 CIDRs
 80.73.208.0/20
 91.232.129.0/24

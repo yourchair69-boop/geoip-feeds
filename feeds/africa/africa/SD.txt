@@ -1,5 +1,5 @@
 # GeoIP Feed: Sudan (SD)
-# Part 1/1 | 34 CIDRs | Generated: 2026-03-02T18:47:25Z
+# Part 1/1 | 34 CIDRs | Generated: 2026-03-02T18:49:17Z
 # Source: MaxMind GeoLite2 | Aggregated from 34 -> 34 CIDRs
 41.67.0.0/18
 41.78.108.0/22

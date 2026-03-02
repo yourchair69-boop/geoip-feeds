@@ -1,5 +1,5 @@
 # GeoIP Feed: Mauritania (MR)
-# Part 1/1 | 17 CIDRs | Generated: 2026-03-02T18:47:24Z
+# Part 1/1 | 17 CIDRs | Generated: 2026-03-02T18:49:15Z
 # Source: MaxMind GeoLite2 | Aggregated from 17 -> 17 CIDRs
 41.138.128.0/19
 41.188.64.0/18

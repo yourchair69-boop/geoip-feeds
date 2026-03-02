@@ -1,5 +1,5 @@
 # GeoIP Feed: South Korea (KR)
-# Part 1/1 | 1181 CIDRs | Generated: 2026-03-02T18:47:24Z
+# Part 1/1 | 1181 CIDRs | Generated: 2026-03-02T18:49:15Z
 # Source: MaxMind GeoLite2 | Aggregated from 1534 -> 1181 CIDRs
 1.11.0.0/16
 1.16.0.0/14

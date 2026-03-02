@@ -1,5 +1,5 @@
 # GeoIP Feed: Bosnia and Herzegovina (BA)
-# Part 1/1 | 157 CIDRs | Generated: 2026-03-02T18:47:19Z
+# Part 1/1 | 157 CIDRs | Generated: 2026-03-02T18:49:11Z
 # Source: MaxMind GeoLite2 | Aggregated from 174 -> 157 CIDRs
 5.43.64.0/18
 5.133.0.0/21

@@ -1,5 +1,5 @@
 # GeoIP Feed: Bulgaria (BG)
-# Part 1/1 | 1348 CIDRs | Generated: 2026-03-02T18:47:19Z
+# Part 1/1 | 1348 CIDRs | Generated: 2026-03-02T18:49:11Z
 # Source: MaxMind GeoLite2 | Aggregated from 2248 -> 1348 CIDRs
 2.56.12.0/22
 2.56.52.0/22

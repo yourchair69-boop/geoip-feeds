@@ -1,5 +1,5 @@
 # GeoIP Feed: Botswana (BW)
-# Part 1/1 | 52 CIDRs | Generated: 2026-03-02T18:47:20Z
+# Part 1/1 | 52 CIDRs | Generated: 2026-03-02T18:49:11Z
 # Source: MaxMind GeoLite2 | Aggregated from 59 -> 52 CIDRs
 41.74.48.0/20
 41.75.0.0/20

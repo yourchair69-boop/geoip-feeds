@@ -1,5 +1,5 @@
 # GeoIP Feed: Comoros (KM)
-# Part 1/1 | 5 CIDRs | Generated: 2026-03-02T18:47:24Z
+# Part 1/1 | 5 CIDRs | Generated: 2026-03-02T18:49:15Z
 # Source: MaxMind GeoLite2 | Aggregated from 5 -> 5 CIDRs
 102.204.47.0/24
 102.207.176.0/22

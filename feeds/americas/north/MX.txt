@@ -1,5 +1,5 @@
 # GeoIP Feed: Mexico (MX)
-# Part 1/1 | 794 CIDRs | Generated: 2026-03-02T18:47:24Z
+# Part 1/1 | 794 CIDRs | Generated: 2026-03-02T18:49:15Z
 # Source: MaxMind GeoLite2 | Aggregated from 927 -> 794 CIDRs
 45.5.52.0/22
 45.5.92.0/22

@@ -1,5 +1,5 @@
 # GeoIP Feed: Aland Islands (AX)
-# Part 1/1 | 3 CIDRs | Generated: 2026-03-02T18:47:19Z
+# Part 1/1 | 3 CIDRs | Generated: 2026-03-02T18:49:11Z
 # Source: MaxMind GeoLite2 | Aggregated from 3 -> 3 CIDRs
 91.210.154.0/24
 185.84.30.0/23

@@ -1,5 +1,5 @@
 # GeoIP Feed: Russia (RU)
-# Part 1/1 | 8595 CIDRs | Generated: 2026-03-02T18:47:25Z
+# Part 1/1 | 8595 CIDRs | Generated: 2026-03-02T18:49:16Z
 # Source: MaxMind GeoLite2 | Aggregated from 12079 -> 8595 CIDRs
 2.56.24.0/22
 2.56.88.0/22

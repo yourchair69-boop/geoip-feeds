@@ -1,5 +1,5 @@
 # GeoIP Feed: Jamaica (JM)
-# Part 1/1 | 50 CIDRs | Generated: 2026-03-02T18:47:24Z
+# Part 1/1 | 50 CIDRs | Generated: 2026-03-02T18:49:15Z
 # Source: MaxMind GeoLite2 | Aggregated from 121 -> 50 CIDRs
 23.156.32.0/24
 63.143.64.0/18

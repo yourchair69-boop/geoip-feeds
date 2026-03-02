@@ -1,5 +1,5 @@
 # GeoIP Feed: Isle of Man (IM)
-# Part 1/1 | 72 CIDRs | Generated: 2026-03-02T18:47:23Z
+# Part 1/1 | 72 CIDRs | Generated: 2026-03-02T18:49:15Z
 # Source: MaxMind GeoLite2 | Aggregated from 144 -> 72 CIDRs
 5.62.80.0/20
 5.154.182.0/24

@@ -1,5 +1,5 @@
 # GeoIP Feed: Cote d'Ivoire (CI)
-# Part 1/1 | 231 CIDRs | Generated: 2026-03-02T18:47:20Z
+# Part 1/1 | 231 CIDRs | Generated: 2026-03-02T18:49:12Z
 # Source: MaxMind GeoLite2 | Aggregated from 260 -> 231 CIDRs
 41.66.0.0/18
 41.67.64.0/20

@@ -1,5 +1,5 @@
 # GeoIP Feed: Grenada (GD)
-# Part 1/1 | 15 CIDRs | Generated: 2026-03-02T18:47:23Z
+# Part 1/1 | 15 CIDRs | Generated: 2026-03-02T18:49:14Z
 # Source: MaxMind GeoLite2 | Aggregated from 15 -> 15 CIDRs
 23.128.4.0/24
 23.130.168.0/24

@@ -1,5 +1,5 @@
 # GeoIP Feed: Albania (AL)
-# Part 1/1 | 230 CIDRs | Generated: 2026-03-02T18:47:19Z
+# Part 1/1 | 230 CIDRs | Generated: 2026-03-02T18:49:10Z
 # Source: MaxMind GeoLite2 | Aggregated from 330 -> 230 CIDRs
 5.206.232.0/21
 23.133.204.0/24

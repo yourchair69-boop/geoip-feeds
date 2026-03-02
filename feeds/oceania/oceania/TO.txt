@@ -1,5 +1,5 @@
 # GeoIP Feed: Tonga (TO)
-# Part 1/1 | 11 CIDRs | Generated: 2026-03-02T18:47:26Z
+# Part 1/1 | 11 CIDRs | Generated: 2026-03-02T18:49:17Z
 # Source: MaxMind GeoLite2 | Aggregated from 11 -> 11 CIDRs
 43.255.148.0/22
 103.54.78.0/23

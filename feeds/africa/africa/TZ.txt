@@ -1,5 +1,5 @@
 # GeoIP Feed: Tanzania (TZ)
-# Part 1/1 | 188 CIDRs | Generated: 2026-03-02T18:47:26Z
+# Part 1/1 | 188 CIDRs | Generated: 2026-03-02T18:49:17Z
 # Source: MaxMind GeoLite2 | Aggregated from 199 -> 188 CIDRs
 41.59.0.0/16
 41.73.160.0/19

@@ -1,5 +1,5 @@
 # GeoIP Feed: Guinea (GN)
-# Part 1/1 | 25 CIDRs | Generated: 2026-03-02T18:47:23Z
+# Part 1/1 | 25 CIDRs | Generated: 2026-03-02T18:49:14Z
 # Source: MaxMind GeoLite2 | Aggregated from 25 -> 25 CIDRs
 41.77.184.0/21
 41.79.200.0/22

@@ -1,5 +1,5 @@
 # GeoIP Feed: Lebanon (LB)
-# Part 1/1 | 226 CIDRs | Generated: 2026-03-02T18:47:24Z
+# Part 1/1 | 226 CIDRs | Generated: 2026-03-02T18:49:15Z
 # Source: MaxMind GeoLite2 | Aggregated from 253 -> 226 CIDRs
 5.8.128.0/19
 5.45.188.0/22

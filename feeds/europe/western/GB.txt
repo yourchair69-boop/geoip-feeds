@@ -1,5 +1,5 @@
 # GeoIP Feed: United Kingdom (GB)
-# Part 1/1 | 8301 CIDRs | Generated: 2026-03-02T18:47:23Z
+# Part 1/1 | 8301 CIDRs | Generated: 2026-03-02T18:49:14Z
 # Source: MaxMind GeoLite2 | Aggregated from 38786 -> 8301 CIDRs
 1.186.0.0/16
 2.26.0.0/15

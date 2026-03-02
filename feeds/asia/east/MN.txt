@@ -1,5 +1,5 @@
 # GeoIP Feed: Mongolia (MN)
-# Part 1/1 | 131 CIDRs | Generated: 2026-03-02T18:47:24Z
+# Part 1/1 | 131 CIDRs | Generated: 2026-03-02T18:49:15Z
 # Source: MaxMind GeoLite2 | Aggregated from 156 -> 131 CIDRs
 14.1.124.0/22
 27.123.212.0/22

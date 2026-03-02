@@ -1,5 +1,5 @@
 # GeoIP Feed: Romania (RO)
-# Part 1/1 | 2442 CIDRs | Generated: 2026-03-02T18:47:25Z
+# Part 1/1 | 2442 CIDRs | Generated: 2026-03-02T18:49:16Z
 # Source: MaxMind GeoLite2 | Aggregated from 4583 -> 2442 CIDRs
 2.56.48.0/22
 2.57.120.0/22

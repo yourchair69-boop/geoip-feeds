@@ -1,5 +1,5 @@
 # GeoIP Feed: Iran (IR)
-# Part 1/1 | 1743 CIDRs | Generated: 2026-03-02T18:47:24Z
+# Part 1/1 | 1743 CIDRs | Generated: 2026-03-02T18:49:15Z
 # Source: MaxMind GeoLite2 | Aggregated from 2071 -> 1743 CIDRs
 2.57.3.0/24
 2.144.0.0/14

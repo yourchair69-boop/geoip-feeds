@@ -1,5 +1,5 @@
 # GeoIP Feed: Central African Republic (CF)
-# Part 1/1 | 5 CIDRs | Generated: 2026-03-02T18:47:20Z
+# Part 1/1 | 5 CIDRs | Generated: 2026-03-02T18:49:11Z
 # Source: MaxMind GeoLite2 | Aggregated from 5 -> 5 CIDRs
 41.78.120.0/22
 41.223.184.0/22

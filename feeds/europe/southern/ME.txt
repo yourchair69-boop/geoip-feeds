@@ -1,5 +1,5 @@
 # GeoIP Feed: Montenegro (ME)
-# Part 1/1 | 48 CIDRs | Generated: 2026-03-02T18:47:24Z
+# Part 1/1 | 48 CIDRs | Generated: 2026-03-02T18:49:15Z
 # Source: MaxMind GeoLite2 | Aggregated from 70 -> 48 CIDRs
 31.204.192.0/18
 37.0.64.0/21

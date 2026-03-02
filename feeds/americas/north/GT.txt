@@ -1,5 +1,5 @@
 # GeoIP Feed: Guatemala (GT)
-# Part 1/1 | 136 CIDRs | Generated: 2026-03-02T18:47:23Z
+# Part 1/1 | 136 CIDRs | Generated: 2026-03-02T18:49:14Z
 # Source: MaxMind GeoLite2 | Aggregated from 244 -> 136 CIDRs
 24.152.52.0/22
 45.4.128.0/22

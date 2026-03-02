@@ -1,5 +1,5 @@
 # GeoIP Feed: Bahamas (BS)
-# Part 1/1 | 26 CIDRs | Generated: 2026-03-02T18:47:20Z
+# Part 1/1 | 26 CIDRs | Generated: 2026-03-02T18:49:11Z
 # Source: MaxMind GeoLite2 | Aggregated from 38 -> 26 CIDRs
 23.128.212.0/24
 23.185.48.0/24

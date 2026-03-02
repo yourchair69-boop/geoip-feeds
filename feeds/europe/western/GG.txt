@@ -1,5 +1,5 @@
 # GeoIP Feed: Guernsey (GG)
-# Part 1/1 | 22 CIDRs | Generated: 2026-03-02T18:47:23Z
+# Part 1/1 | 22 CIDRs | Generated: 2026-03-02T18:49:14Z
 # Source: MaxMind GeoLite2 | Aggregated from 41 -> 22 CIDRs
 45.11.144.0/22
 45.135.252.0/22

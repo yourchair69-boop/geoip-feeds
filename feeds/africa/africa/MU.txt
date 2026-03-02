@@ -1,5 +1,5 @@
 # GeoIP Feed: Mauritius (MU)
-# Part 1/1 | 104 CIDRs | Generated: 2026-03-02T18:47:24Z
+# Part 1/1 | 104 CIDRs | Generated: 2026-03-02T18:49:15Z
 # Source: MaxMind GeoLite2 | Aggregated from 477 -> 104 CIDRs
 37.139.132.0/22
 41.72.192.0/19

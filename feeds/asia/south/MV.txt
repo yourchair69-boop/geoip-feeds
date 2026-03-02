@@ -1,5 +1,5 @@
 # GeoIP Feed: Maldives (MV)
-# Part 1/1 | 44 CIDRs | Generated: 2026-03-02T18:47:24Z
+# Part 1/1 | 44 CIDRs | Generated: 2026-03-02T18:49:15Z
 # Source: MaxMind GeoLite2 | Aggregated from 44 -> 44 CIDRs
 27.114.128.0/18
 36.255.104.0/23

@@ -1,5 +1,5 @@
 # GeoIP Feed: Sweden (SE)
-# Part 1/1 | 2014 CIDRs | Generated: 2026-03-02T18:47:26Z
+# Part 1/1 | 2014 CIDRs | Generated: 2026-03-02T18:49:17Z
 # Source: MaxMind GeoLite2 | Aggregated from 9884 -> 2014 CIDRs
 2.0.0.0/15
 2.2.0.0/16

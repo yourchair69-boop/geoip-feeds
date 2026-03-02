@@ -1,5 +1,5 @@
 # GeoIP Feed: Bonaire (BQ)
-# Part 1/1 | 12 CIDRs | Generated: 2026-03-02T18:47:19Z
+# Part 1/1 | 12 CIDRs | Generated: 2026-03-02T18:49:11Z
 # Source: MaxMind GeoLite2 | Aggregated from 16 -> 12 CIDRs
 138.185.208.0/22
 143.0.32.0/22
